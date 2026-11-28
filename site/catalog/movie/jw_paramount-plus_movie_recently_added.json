@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt40163677",
+      "id": "tt29868974",
+      "type": "movie",
+      "name": "Terminator 2: Judgment Day",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301019966/s718/terminator-2-judgment-day.jpg",
+      "releaseInfo": "1991",
+      "description": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/terminator-2-judgment-day"
+        }
+      ]
+    },
+    {
+      "id": "tt0158983",
       "type": "movie",
       "name": "South Park: Bigger, Longer & Uncut",
       "posterShape": "poster",

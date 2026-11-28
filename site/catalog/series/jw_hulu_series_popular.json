@@ -241,22 +241,6 @@
       ]
     },
     {
-      "id": "tt21376524",
-      "type": "series",
-      "name": "Animal Control",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/313493617/s718/animal-control.jpg",
-      "releaseInfo": "2023",
-      "description": "A group of local animal control workers' lives are complicated by the fact that animals are simple, but humans are not. Leading the crew is Frank, an opinionated, eccentric animal control officer who may not have gone to college but is still the most well-read person in the room. In his past life as a cop, Frank tried to expose corruption in his department, but his efforts got him fired, leaving him cynical and curmudgeonly. Despite his rough exterior, he is blessed with an almost superhuman ability to understand animals.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/animal-control"
-        }
-      ]
-    },
-    {
       "id": "tt1196946",
       "type": "series",
       "name": "The Mentalist",
@@ -273,50 +257,18 @@
       ]
     },
     {
-      "id": "tt0096697",
+      "id": "tt21376524",
       "type": "series",
-      "name": "The Simpsons",
+      "name": "Animal Control",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307635545/s718/the-simpsons.jpg",
-      "releaseInfo": "1989",
-      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "poster": "https://images.justwatch.com/poster/313493617/s718/animal-control.jpg",
+      "releaseInfo": "2023",
+      "description": "A group of local animal control workers' lives are complicated by the fact that animals are simple, but humans are not. Leading the crew is Frank, an opinionated, eccentric animal control officer who may not have gone to college but is still the most well-read person in the room. In his past life as a cop, Frank tried to expose corruption in his department, but his efforts got him fired, leaving him cynical and curmudgeonly. Despite his rough exterior, he is blessed with an almost superhuman ability to understand animals.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-simpsons"
-        }
-      ]
-    },
-    {
-      "id": "tt7235466",
-      "type": "series",
-      "name": "9-1-1",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/313477940/s718/9-1-1.jpg",
-      "releaseInfo": "2018",
-      "description": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/9-1-1"
-        }
-      ]
-    },
-    {
-      "id": "tt26748321",
-      "type": "series",
-      "name": "Doc",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/337775031/s718/doc-2025.jpg",
-      "releaseInfo": "2025",
-      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/doc-2025"
+          "url": "https://justwatch.com/us/tv-show/animal-control"
         }
       ]
     },
@@ -337,6 +289,54 @@
       ]
     },
     {
+      "id": "tt7235466",
+      "type": "series",
+      "name": "9-1-1",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/313477940/s718/9-1-1.jpg",
+      "releaseInfo": "2018",
+      "description": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/9-1-1"
+        }
+      ]
+    },
+    {
+      "id": "tt0096697",
+      "type": "series",
+      "name": "The Simpsons",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307635545/s718/the-simpsons.jpg",
+      "releaseInfo": "1989",
+      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-simpsons"
+        }
+      ]
+    },
+    {
+      "id": "tt26748321",
+      "type": "series",
+      "name": "Doc",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/337775031/s718/doc-2025.jpg",
+      "releaseInfo": "2025",
+      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/doc-2025"
+        }
+      ]
+    },
+    {
       "id": "tt0285335",
       "type": "series",
       "name": "The Amazing Race",
@@ -349,6 +349,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-amazing-race"
+        }
+      ]
+    },
+    {
+      "id": "tt12324366",
+      "type": "series",
+      "name": "Percy Jackson and the Olympians",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/309999240/s718/percy-jackson-and-the-olympians.jpg",
+      "releaseInfo": "2023",
+      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/percy-jackson-and-the-olympians"
         }
       ]
     },
@@ -385,22 +401,6 @@
       ]
     },
     {
-      "id": "tt12324366",
-      "type": "series",
-      "name": "Percy Jackson and the Olympians",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/309999240/s718/percy-jackson-and-the-olympians.jpg",
-      "releaseInfo": "2023",
-      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/percy-jackson-and-the-olympians"
-        }
-      ]
-    },
-    {
       "id": "tt0098844",
       "type": "series",
       "name": "Law & Order",
@@ -417,22 +417,6 @@
       ]
     },
     {
-      "id": "tt7587890",
-      "type": "series",
-      "name": "The Rookie",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/109005818/s718/the-rookie.jpg",
-      "releaseInfo": "2018",
-      "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife crisis.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-rookie"
-        }
-      ]
-    },
-    {
       "id": "tt0238784",
       "type": "series",
       "name": "Gilmore Girls",
@@ -445,6 +429,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/gilmore-girls"
+        }
+      ]
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/109005818/s718/the-rookie.jpg",
+      "releaseInfo": "2018",
+      "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife crisis.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-rookie"
         }
       ]
     },
@@ -481,6 +481,22 @@
       ]
     },
     {
+      "id": "tt3526078",
+      "type": "series",
+      "name": "Schitt's Creek",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/162759783/s718/schitts-creek.jpg",
+      "releaseInfo": "2015",
+      "description": "Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/schitts-creek"
+        }
+      ]
+    },
+    {
       "id": "tt14452776",
       "type": "series",
       "name": "The Bear",
@@ -513,22 +529,6 @@
       ]
     },
     {
-      "id": "tt3526078",
-      "type": "series",
-      "name": "Schitt's Creek",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/162759783/s718/schitts-creek.jpg",
-      "releaseInfo": "2015",
-      "description": "Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/schitts-creek"
-        }
-      ]
-    },
-    {
       "id": "tt35855387",
       "type": "series",
       "name": "9-1-1: Nashville",
@@ -541,22 +541,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/9-1-1-nashville"
-        }
-      ]
-    },
-    {
-      "id": "tt37063558",
-      "type": "series",
-      "name": "R.J. Decker",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/341674039/s718/rj-decker.jpg",
-      "releaseInfo": "2026",
-      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/rj-decker"
         }
       ]
     },
@@ -641,6 +625,22 @@
       ]
     },
     {
+      "id": "tt37063558",
+      "type": "series",
+      "name": "R.J. Decker",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/341674039/s718/rj-decker.jpg",
+      "releaseInfo": "2026",
+      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/rj-decker"
+        }
+      ]
+    },
+    {
       "id": "tt4955642",
       "type": "series",
       "name": "The Good Place",
@@ -705,22 +705,6 @@
       ]
     },
     {
-      "id": "tt2861424",
-      "type": "series",
-      "name": "Rick and Morty",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300655827/s718/rick-and-morty.jpg",
-      "releaseInfo": "2013",
-      "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/rick-and-morty"
-        }
-      ]
-    },
-    {
       "id": "tt0388629",
       "type": "series",
       "name": "One Piece",
@@ -733,6 +717,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/one-piece"
+        }
+      ]
+    },
+    {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick and Morty",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/300655827/s718/rick-and-morty.jpg",
+      "releaseInfo": "2013",
+      "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/rick-and-morty"
         }
       ]
     },
@@ -765,22 +765,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/community"
-        }
-      ]
-    },
-    {
-      "id": "tt33049767",
-      "type": "series",
-      "name": "Adults",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/333259657/s718/adults.jpg",
-      "releaseInfo": "2025",
-      "description": "A group of twenty-somethings in New York trying to be good people, despite being neither \"good\" nor \"people\" yet.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/adults"
         }
       ]
     },
@@ -833,6 +817,22 @@
       ]
     },
     {
+      "id": "tt33049767",
+      "type": "series",
+      "name": "Adults",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/333259657/s718/adults.jpg",
+      "releaseInfo": "2025",
+      "description": "A group of twenty-somethings in New York trying to be good people, despite being neither \"good\" nor \"people\" yet.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/adults"
+        }
+      ]
+    },
+    {
       "id": "tt0496424",
       "type": "series",
       "name": "30 Rock",
@@ -849,18 +849,18 @@
       ]
     },
     {
-      "id": "tt0118276",
+      "id": "tt0445883",
       "type": "series",
-      "name": "Buffy the Vampire Slayer",
+      "name": "Koffee with Karan",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/255337038/s718/buffy-the-vampire-slayer.jpg",
-      "releaseInfo": "1997",
-      "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer.",
+      "poster": "https://images.justwatch.com/poster/301087689/s718/coffee-with-karan.jpg",
+      "releaseInfo": "2004",
+      "description": "Celebrity host Karan Johar gets up close and personal with various Bollywood personalities and discusses their major career milestones.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/buffy-the-vampire-slayer"
+          "url": "https://justwatch.com/us/tv-show/coffee-with-karan"
         }
       ]
     },
@@ -881,18 +881,18 @@
       ]
     },
     {
-      "id": "tt0445883",
+      "id": "tt0118276",
       "type": "series",
-      "name": "Koffee with Karan",
+      "name": "Buffy the Vampire Slayer",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/301087689/s718/coffee-with-karan.jpg",
-      "releaseInfo": "2004",
-      "description": "Celebrity host Karan Johar gets up close and personal with various Bollywood personalities and discusses their major career milestones.",
+      "poster": "https://images.justwatch.com/poster/255337038/s718/buffy-the-vampire-slayer.jpg",
+      "releaseInfo": "1997",
+      "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/coffee-with-karan"
+          "url": "https://justwatch.com/us/tv-show/buffy-the-vampire-slayer"
         }
       ]
     },
@@ -925,6 +925,38 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-apothecary-diaries"
+        }
+      ]
+    },
+    {
+      "id": "tt0083399",
+      "type": "series",
+      "name": "Cheers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176996781/s718/cheers-1983.jpg",
+      "releaseInfo": "1982",
+      "description": "The story about a blue-collar Boston bar run by former sports star Sam Malone and the quirky and wonderful people who worked and drank there.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/cheers-1983"
+        }
+      ]
+    },
+    {
+      "id": "tt0387764",
+      "type": "series",
+      "name": "Peep Show",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302450992/s718/peep-show.jpg",
+      "releaseInfo": "2003",
+      "description": "Two dysfunctional flatmates reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three...",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/peep-show"
         }
       ]
     },
@@ -977,18 +1009,18 @@
       ]
     },
     {
-      "id": "tt0083399",
+      "id": "tt2788316",
       "type": "series",
-      "name": "Cheers",
+      "name": "Shōgun",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/176996781/s718/cheers-1983.jpg",
-      "releaseInfo": "1982",
-      "description": "The story about a blue-collar Boston bar run by former sports star Sam Malone and the quirky and wonderful people who worked and drank there.",
+      "poster": "https://images.justwatch.com/poster/309349704/s718/shogun-2024.jpg",
+      "releaseInfo": "2024",
+      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/cheers-1983"
+          "url": "https://justwatch.com/us/tv-show/shogun-2024"
         }
       ]
     },
@@ -1025,22 +1057,6 @@
       ]
     },
     {
-      "id": "tt2788316",
-      "type": "series",
-      "name": "Shōgun",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/309349704/s718/shogun-2024.jpg",
-      "releaseInfo": "2024",
-      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/shogun-2024"
-        }
-      ]
-    },
-    {
       "id": "tt2560140",
       "type": "series",
       "name": "Shingeki no Kyojin",
@@ -1053,22 +1069,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/attack-on-titan"
-        }
-      ]
-    },
-    {
-      "id": "tt0108757",
-      "type": "series",
-      "name": "ER",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/175475578/s718/er.jpg",
-      "releaseInfo": "1994",
-      "description": "ER explores the inner workings of an urban teaching hospital and the critical issues faced by the dedicated physicians and staff of its overburdened emergency room.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/er"
         }
       ]
     },
@@ -1089,66 +1089,18 @@
       ]
     },
     {
-      "id": "tt0387764",
+      "id": "tt1561755",
       "type": "series",
-      "name": "Peep Show",
+      "name": "Bob's Burgers",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302450992/s718/peep-show.jpg",
-      "releaseInfo": "2003",
-      "description": "Two dysfunctional flatmates reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three...",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/peep-show"
-        }
-      ]
-    },
-    {
-      "id": "tt1796960",
-      "type": "series",
-      "name": "Homeland",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/46536252/s718/homeland.jpg",
+      "poster": "https://images.justwatch.com/poster/307621084/s718/bobs-burgers.jpg",
       "releaseInfo": "2011",
-      "description": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts.",
+      "description": "Bob Belcher runs a struggling burger shop with his wife and three children.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/homeland"
-        }
-      ]
-    },
-    {
-      "id": "tt1219024",
-      "type": "series",
-      "name": "Castle",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/68912261/s718/castle.jpg",
-      "releaseInfo": "2009",
-      "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/castle"
-        }
-      ]
-    },
-    {
-      "id": "tt31449991",
-      "type": "series",
-      "name": "Chad Powers",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354456393/s718/chad-powers.jpg",
-      "releaseInfo": "2025",
-      "description": "A disgraced college quarterback named Russ Holliday disguises himself as Chad Powers and walks onto a struggling southern football team to revive his football career.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/chad-powers"
+          "url": "https://justwatch.com/us/tv-show/bobs-burgers"
         }
       ]
     },
@@ -1185,6 +1137,70 @@
       ]
     },
     {
+      "id": "tt1219024",
+      "type": "series",
+      "name": "Castle",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/68912261/s718/castle.jpg",
+      "releaseInfo": "2009",
+      "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/castle"
+        }
+      ]
+    },
+    {
+      "id": "tt1796960",
+      "type": "series",
+      "name": "Homeland",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/46536252/s718/homeland.jpg",
+      "releaseInfo": "2011",
+      "description": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/homeland"
+        }
+      ]
+    },
+    {
+      "id": "tt0108757",
+      "type": "series",
+      "name": "ER",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/175475578/s718/er.jpg",
+      "releaseInfo": "1994",
+      "description": "ER explores the inner workings of an urban teaching hospital and the critical issues faced by the dedicated physicians and staff of its overburdened emergency room.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/er"
+        }
+      ]
+    },
+    {
+      "id": "tt31449991",
+      "type": "series",
+      "name": "Chad Powers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354456393/s718/chad-powers.jpg",
+      "releaseInfo": "2025",
+      "description": "A disgraced college quarterback named Russ Holliday disguises himself as Chad Powers and walks onto a struggling southern football team to revive his football career.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/chad-powers"
+        }
+      ]
+    },
+    {
       "id": "tt0303461",
       "type": "series",
       "name": "Firefly",
@@ -1201,38 +1217,6 @@
       ]
     },
     {
-      "id": "tt5114356",
-      "type": "series",
-      "name": "Legion",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/147938680/s718/legion.jpg",
-      "releaseInfo": "2017",
-      "description": "David Haller, AKA Legion, is a troubled young man who may be more than human. Diagnosed as schizophrenic, David has been in and out of psychiatric hospitals for years. But after a strange encounter with a fellow patient, he’s confronted with the possibility that the voices he hears and the visions he sees might be real.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/legion"
-        }
-      ]
-    },
-    {
-      "id": "tt1561755",
-      "type": "series",
-      "name": "Bob's Burgers",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307621084/s718/bobs-burgers.jpg",
-      "releaseInfo": "2011",
-      "description": "Bob Belcher runs a struggling burger shop with his wife and three children.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/bobs-burgers"
-        }
-      ]
-    },
-    {
       "id": "tt0106004",
       "type": "series",
       "name": "Frasier",
@@ -1245,6 +1229,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/frasier"
+        }
+      ]
+    },
+    {
+      "id": "tt5114356",
+      "type": "series",
+      "name": "Legion",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/147938680/s718/legion.jpg",
+      "releaseInfo": "2017",
+      "description": "David Haller, AKA Legion, is a troubled young man who may be more than human. Diagnosed as schizophrenic, David has been in and out of psychiatric hospitals for years. But after a strange encounter with a fellow patient, he’s confronted with the possibility that the voices he hears and the visions he sees might be real.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/legion"
         }
       ]
     },
@@ -1297,22 +1297,6 @@
       ]
     },
     {
-      "id": "tt39380586",
-      "type": "series",
-      "name": "SABAN",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356134185/s718/saban.jpg",
-      "releaseInfo": "2026",
-      "description": "The story of Nick Saban's remarkable career, highlighted by his 17 seasons at Alabama, where he led the Crimson Tide to six national championships and reestablished the program as the preeminent force in college football.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/saban"
-        }
-      ]
-    },
-    {
       "id": "tt0149460",
       "type": "series",
       "name": "Futurama",
@@ -1325,38 +1309,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/futurama"
-        }
-      ]
-    },
-    {
-      "id": "tt22248376",
-      "type": "series",
-      "name": "Frieren: Beyond Journey's End",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/308526633/s718/frieren-beyond-journeys-end.jpg",
-      "releaseInfo": "2023",
-      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/frieren-beyond-journeys-end"
-        }
-      ]
-    },
-    {
-      "id": "tt12343534",
-      "type": "series",
-      "name": "Jujutsu Kaisen",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307266835/s718/jujutsu-kaisen.jpg",
-      "releaseInfo": "2020",
-      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/jujutsu-kaisen"
         }
       ]
     },
@@ -1377,34 +1329,34 @@
       ]
     },
     {
-      "id": "tt39395275",
+      "id": "tt39380586",
       "type": "series",
-      "name": "Dragon Ball Super: Beerus",
+      "name": "SABAN",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354620109/s718/dragon-ball-super-beerus.jpg",
+      "poster": "https://images.justwatch.com/poster/356134185/s718/saban.jpg",
       "releaseInfo": "2026",
-      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
+      "description": "The story of Nick Saban's remarkable career, highlighted by his 17 seasons at Alabama, where he led the Crimson Tide to six national championships and reestablished the program as the preeminent force in college football.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/dragon-ball-super-beerus"
+          "url": "https://justwatch.com/us/tv-show/saban"
         }
       ]
     },
     {
-      "id": "tt1091909",
+      "id": "tt22248376",
       "type": "series",
-      "name": "Murdoch Mysteries",
+      "name": "Frieren: Beyond Journey's End",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348779460/s718/murdoch-mysteries.jpg",
-      "releaseInfo": "2008",
-      "description": "In the 1890s, William Murdoch uses radical forensic techniques for the time, including fingerprinting and trace evidence, to solve some of the city's most gruesome murders.",
+      "poster": "https://images.justwatch.com/poster/308526633/s718/frieren-beyond-journeys-end.jpg",
+      "releaseInfo": "2023",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/murdoch-mysteries"
+          "url": "https://justwatch.com/us/tv-show/frieren-beyond-journeys-end"
         }
       ]
     },
@@ -1425,6 +1377,54 @@
       ]
     },
     {
+      "id": "tt1091909",
+      "type": "series",
+      "name": "Murdoch Mysteries",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348779460/s718/murdoch-mysteries.jpg",
+      "releaseInfo": "2008",
+      "description": "In the 1890s, William Murdoch uses radical forensic techniques for the time, including fingerprinting and trace evidence, to solve some of the city's most gruesome murders.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/murdoch-mysteries"
+        }
+      ]
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307266835/s718/jujutsu-kaisen.jpg",
+      "releaseInfo": "2020",
+      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/jujutsu-kaisen"
+        }
+      ]
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354620109/s718/dragon-ball-super-beerus.jpg",
+      "releaseInfo": "2026",
+      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/dragon-ball-super-beerus"
+        }
+      ]
+    },
+    {
       "id": "tt9059760",
       "type": "series",
       "name": "Normal People",
@@ -1437,22 +1437,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/normal-people"
-        }
-      ]
-    },
-    {
-      "id": "tt6156584",
-      "type": "series",
-      "name": "Snowpiercer",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/165614911/s718/snowpiercer.jpg",
-      "releaseInfo": "2020",
-      "description": "More than seven years after the world has become a frozen wasteland, the remnants of humanity inhabit a gigantic, perpetually-moving train that circles the globe as class warfare, social injustice and the politics of survival play out.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/snowpiercer"
         }
       ]
     },
@@ -1473,18 +1457,18 @@
       ]
     },
     {
-      "id": "tt22003362",
+      "id": "tt6156584",
       "type": "series",
-      "name": "Special Forces: World's Toughest Test",
+      "name": "Snowpiercer",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307359529/s718/special-forces-worlds-toughest-test.jpg",
-      "releaseInfo": "2023",
-      "description": "Celebrities endure some of the harshest, most grueling challenges from the playbook of the actual special forces selection process; their goal is not to win votes and face eliminations — for them it is just about survival.",
+      "poster": "https://images.justwatch.com/poster/165614911/s718/snowpiercer.jpg",
+      "releaseInfo": "2020",
+      "description": "More than seven years after the world has become a frozen wasteland, the remnants of humanity inhabit a gigantic, perpetually-moving train that circles the globe as class warfare, social injustice and the politics of survival play out.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/special-forces-worlds-toughest-test"
+          "url": "https://justwatch.com/us/tv-show/snowpiercer"
         }
       ]
     },
@@ -1505,18 +1489,34 @@
       ]
     },
     {
-      "id": "tt0844441",
+      "id": "tt22003362",
       "type": "series",
-      "name": "True Blood",
+      "name": "Special Forces: World's Toughest Test",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/178161301/s718/true-blood.jpg",
-      "releaseInfo": "2008",
-      "description": "Thanks to a Japanese scientist's invention of synthetic blood, vampires have progressed overnight from legendary monsters to fellow citizens. And while humans have been safely removed from the menu, many remain apprehensive about these creatures \"coming out of the coffin.\" Religious leaders, government officials, and vampire fundamentalists around the world have chosen their sides.  But in the small Louisiana town of Bon Temps, the jury is still out.",
+      "poster": "https://images.justwatch.com/poster/307359529/s718/special-forces-worlds-toughest-test.jpg",
+      "releaseInfo": "2023",
+      "description": "Celebrities endure some of the harshest, most grueling challenges from the playbook of the actual special forces selection process; their goal is not to win votes and face eliminations — for them it is just about survival.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/true-blood"
+          "url": "https://justwatch.com/us/tv-show/special-forces-worlds-toughest-test"
+        }
+      ]
+    },
+    {
+      "id": "tt15791630",
+      "type": "series",
+      "name": "The Kardashians",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/324758596/s718/the-kardashians.jpg",
+      "releaseInfo": "2022",
+      "description": "The family you know and love is here with a brand new series, giving an all-access pass into their lives. Kris, Kourtney, Kim, Khloé, Kendall, and Kylie bring the cameras back to reveal the truth behind the headlines. From the intense pressures of running billion-dollar businesses to the hilarious joys of playtime and school drop-offs, this series brings viewers into the fold with a rivetingly honest story of love & life in the spotlight.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-kardashians"
         }
       ]
     },
@@ -1533,6 +1533,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/sons-of-anarchy"
+        }
+      ]
+    },
+    {
+      "id": "tt0112130",
+      "type": "series",
+      "name": "Pride and Prejudice",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/252418184/s718/pride-and-prejudice.jpg",
+      "releaseInfo": "1995",
+      "description": "Set in England in the early 19th century, Pride and Prejudice tells the story of Mr and Mrs Bennet's five unmarried daughters after the rich and eligible Mr Bingley and his status-conscious friend, Mr Darcy, have moved into their neighbourhood. While Bingley takes an immediate liking to the eldest Bennet daughter, Jane, Darcy has difficulty adapting to local society and repeatedly clashes with the second-eldest Bennet daughter, Elizabeth.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/pride-and-prejudice"
         }
       ]
     },
@@ -1569,38 +1585,6 @@
       ]
     },
     {
-      "id": "tt0112130",
-      "type": "series",
-      "name": "Pride and Prejudice",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/252418184/s718/pride-and-prejudice.jpg",
-      "releaseInfo": "1995",
-      "description": "Set in England in the early 19th century, Pride and Prejudice tells the story of Mr and Mrs Bennet's five unmarried daughters after the rich and eligible Mr Bingley and his status-conscious friend, Mr Darcy, have moved into their neighbourhood. While Bingley takes an immediate liking to the eldest Bennet daughter, Jane, Darcy has difficulty adapting to local society and repeatedly clashes with the second-eldest Bennet daughter, Elizabeth.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/pride-and-prejudice"
-        }
-      ]
-    },
-    {
-      "id": "tt15791630",
-      "type": "series",
-      "name": "The Kardashians",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/324758596/s718/the-kardashians.jpg",
-      "releaseInfo": "2022",
-      "description": "The family you know and love is here with a brand new series, giving an all-access pass into their lives. Kris, Kourtney, Kim, Khloé, Kendall, and Kylie bring the cameras back to reveal the truth behind the headlines. From the intense pressures of running billion-dollar businesses to the hilarious joys of playtime and school drop-offs, this series brings viewers into the fold with a rivetingly honest story of love & life in the spotlight.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-kardashians"
-        }
-      ]
-    },
-    {
       "id": "tt0285331",
       "type": "series",
       "name": "24",
@@ -1633,6 +1617,22 @@
       ]
     },
     {
+      "id": "tt0844441",
+      "type": "series",
+      "name": "True Blood",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178161301/s718/true-blood.jpg",
+      "releaseInfo": "2008",
+      "description": "Thanks to a Japanese scientist's invention of synthetic blood, vampires have progressed overnight from legendary monsters to fellow citizens. And while humans have been safely removed from the menu, many remain apprehensive about these creatures \"coming out of the coffin.\" Religious leaders, government officials, and vampire fundamentalists around the world have chosen their sides.  But in the small Louisiana town of Bon Temps, the jury is still out.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/true-blood"
+        }
+      ]
+    },
+    {
       "id": "tt5626028",
       "type": "series",
       "name": "My Hero Academia",
@@ -1645,310 +1645,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/my-hero-academia"
-        }
-      ]
-    },
-    {
-      "id": "tt42006761",
-      "type": "series",
-      "name": "The Secret Lives of Mormon Wives: Orange County",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356468655/s718/the-secret-lives-of-mormon-wives-orange-county.jpg",
-      "releaseInfo": "2026",
-      "description": "A new group of dynamic young mothers in Orange County collide in a community where beliefs are not just their religion; they are their identity. While some defend their way of life, fighting against modernity, others embrace change, becoming a platform to disrupt the status quo. Scandals and secrets will be revealed, facades will crumble, and families and friendships will change forever on both sides of the battlefield as this group of strong, game-changing influencers comes together to build their answer to #MomTok.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-secret-lives-of-mormon-wives-orange-county"
-        }
-      ]
-    },
-    {
-      "id": "tt36064406",
-      "type": "series",
-      "name": "Coven Academy",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348408700/s718/coven-academy.jpg",
-      "releaseInfo": "2026",
-      "description": "In the haunted heart of New Orleans, three teenage witches and their warlock peers attend an elite magic boarding school where power is currency, secrets are lethal and attraction is a liability.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/coven-academy"
-        }
-      ]
-    },
-    {
-      "id": "tt36210894",
-      "type": "series",
-      "name": "The Drop: A Snowfall Saga",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/346742033/s718/the-drop-a-snowfall-saga.jpg",
-      "releaseInfo": "2026",
-      "description": "As 1990s LA shifts from crack to rap, gang territories controlled by Bloods and Crips become ground zero for an emerging music scene in South Central.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-drop-a-snowfall-saga"
-        }
-      ]
-    },
-    {
-      "id": "tt0410975",
-      "type": "series",
-      "name": "Desperate Housewives",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/242812769/s718/desperate-housewives.jpg",
-      "releaseInfo": "2004",
-      "description": "Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/desperate-housewives"
-        }
-      ]
-    },
-    {
-      "id": "tt1305826",
-      "type": "series",
-      "name": "Adventure Time",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/178327672/s718/adventure-time.jpg",
-      "releaseInfo": "2010",
-      "description": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/adventure-time"
-        }
-      ]
-    },
-    {
-      "id": "tt5555260",
-      "type": "series",
-      "name": "This Is Us",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/83689087/s718/this-is-us.jpg",
-      "releaseInfo": "2016",
-      "description": "Follows the lives and families of three adults living and growing up in the United States of America in present and past times. As their paths cross and their life stories intertwine in curious ways, we find that several of them share the same birthday - and so much more than anyone would expect.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/this-is-us"
-        }
-      ]
-    },
-    {
-      "id": "tt5834204",
-      "type": "series",
-      "name": "The Handmaid's Tale",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/326281535/s718/the-handmaids-tale.jpg",
-      "releaseInfo": "2017",
-      "description": "Set in a dystopian future, a woman is forced to live as a concubine under a fundamentalist theocratic dictatorship.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-handmaids-tale"
-        }
-      ]
-    },
-    {
-      "id": "tt0455275",
-      "type": "series",
-      "name": "Prison Break",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/26738125/s718/prison-break.jpg",
-      "releaseInfo": "2005",
-      "description": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/prison-break"
-        }
-      ]
-    },
-    {
-      "id": "tt0118375",
-      "type": "series",
-      "name": "King of the Hill",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/333798355/s718/king-of-the-hill.jpg",
-      "releaseInfo": "1997",
-      "description": "Set in Texas, this animated series follows the life of propane salesman Hank Hill, who lives with his overly confident substitute Spanish teacher wife Peggy, wannabe comedian son Bobby, and naive niece Luanne. Hank has conservative views about God, family, and country, but his values and ethics are often challenged by the situations he, his family, and his beer-drinking neighbors/buddies find themselves in.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/king-of-the-hill"
-        }
-      ]
-    },
-    {
-      "id": "tt0810788",
-      "type": "series",
-      "name": "Burn Notice",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/10142358/s718/burn-notice.jpg",
-      "releaseInfo": "2007",
-      "description": "A formerly blacklisted spy uses his unique skills and training to help people in desperate situations.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/burn-notice"
-        }
-      ]
-    },
-    {
-      "id": "tt42007258",
-      "type": "series",
-      "name": "The Mob",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355676202/s718/the-mob.jpg",
-      "releaseInfo": "2026",
-      "description": "Celebrities compete in mob-themed challenges at an Italian villa for $250,000. They elect a don who controls eliminations and prize money. As power demands loyalty, contestants must decide whether to support the don or overthrow them.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-mob"
-        }
-      ]
-    },
-    {
-      "id": "tt0434665",
-      "type": "series",
-      "name": "Bleach",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/350642684/s718/bleach.jpg",
-      "releaseInfo": "2004",
-      "description": "High school student Ichigo Kurosaki, who has the ability to see ghosts, gains soul reaper powers from Rukia Kuchiki and sets out to save the world from \"Hollows\".",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/bleach"
-        }
-      ]
-    },
-    {
-      "id": "tt0088526",
-      "type": "series",
-      "name": "The Golden Girls",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335725337/s718/the-golden-girls.jpg",
-      "releaseInfo": "1985",
-      "description": "Four Southern Florida seniors share a house, their dreams, and a whole lot of cheesecake. Bright, promiscuous, clueless and hilarious, these lovely, mismatched ladies form the perfect circle of friends.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-golden-girls"
-        }
-      ]
-    },
-    {
-      "id": "tt48356732",
-      "type": "series",
-      "name": "Swipe Right on the Devil",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355273561/s718/swipe-right-on-the-devil.jpg",
-      "releaseInfo": "2026",
-      "description": "Revisits the 2017 murder of 24-year-old Sydney Loofe, who disappeared and was later found dead after going on a Tinder date with Bailey Boswell.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/swipe-right-on-the-devil"
-        }
-      ]
-    },
-    {
-      "id": "tt8467296",
-      "type": "series",
-      "name": "Love Island Australia",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/333552168/s718/love-island-australia.jpg",
-      "releaseInfo": "2018",
-      "description": "The Australian version of the hit UK's reality show, Love Island. In Mallorca, Spain, 10 Aussie singles will play the ultimate game of love. After finding their match, they must stay together while surviving temptations as new singles enter the villa.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/love-island-australia"
-        }
-      ]
-    },
-    {
-      "id": "tt1721666",
-      "type": "series",
-      "name": "Sister Wives",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/316378523/s718/sister-wives.jpg",
-      "releaseInfo": "2010",
-      "description": "Kody Brown, his four wives Meri, Janelle, Robyn and Christine, and their 17 children try to live as a \"normal\" family despite looks of disdain.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/sister-wives"
-        }
-      ]
-    },
-    {
-      "id": "tt2191671",
-      "type": "series",
-      "name": "Elementary",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/8536713/s718/elementary.jpg",
-      "releaseInfo": "2012",
-      "description": "A modern-day drama about a crime-solving duo that cracks the NYPD's most impossible cases. Following his fall from grace in London and a stint in rehab, eccentric Sherlock escapes to Manhattan where his wealthy father forces him to live with his worst nightmare - a sober companion, Dr. Watson.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/elementary"
-        }
-      ]
-    },
-    {
-      "id": "tt0212671",
-      "type": "series",
-      "name": "Malcolm in the Middle",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/304859945/s718/malcolm-in-the-middle.jpg",
-      "releaseInfo": "2000",
-      "description": "A gifted young teen tries to survive life with his dimwitted, dysfunctional family.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/malcolm-in-the-middle"
-        }
-      ]
-    },
-    {
-      "id": "tt1358522",
-      "type": "series",
-      "name": "White Collar",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/177881551/s718/white-collar.jpg",
-      "releaseInfo": "2009",
-      "description": "In exchange for his freedom, charming con artist Neal Caffrey provides his expertise to help straight-man FBI agent Peter Burke catch elusive white-collar criminals.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/white-collar"
         }
       ]
     },
@@ -1969,6 +1665,246 @@
       ]
     },
     {
+      "id": "tt36064406",
+      "type": "series",
+      "name": "Coven Academy",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348408700/s718/coven-academy.jpg",
+      "releaseInfo": "2026",
+      "description": "In the haunted heart of New Orleans, three teenage witches and their warlock peers attend an elite magic boarding school where power is currency, secrets are lethal and attraction is a liability.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/coven-academy"
+        }
+      ]
+    },
+    {
+      "id": "tt42006761",
+      "type": "series",
+      "name": "The Secret Lives of Mormon Wives: Orange County",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356468655/s718/the-secret-lives-of-mormon-wives-orange-county.jpg",
+      "releaseInfo": "2026",
+      "description": "A new group of dynamic young mothers in Orange County collide in a community where beliefs are not just their religion; they are their identity. While some defend their way of life, fighting against modernity, others embrace change, becoming a platform to disrupt the status quo. Scandals and secrets will be revealed, facades will crumble, and families and friendships will change forever on both sides of the battlefield as this group of strong, game-changing influencers comes together to build their answer to #MomTok.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-secret-lives-of-mormon-wives-orange-county"
+        }
+      ]
+    },
+    {
+      "id": "tt0088526",
+      "type": "series",
+      "name": "The Golden Girls",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/335725337/s718/the-golden-girls.jpg",
+      "releaseInfo": "1985",
+      "description": "Four Southern Florida seniors share a house, their dreams, and a whole lot of cheesecake. Bright, promiscuous, clueless and hilarious, these lovely, mismatched ladies form the perfect circle of friends.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-golden-girls"
+        }
+      ]
+    },
+    {
+      "id": "tt1358522",
+      "type": "series",
+      "name": "White Collar",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/177881551/s718/white-collar.jpg",
+      "releaseInfo": "2009",
+      "description": "In exchange for his freedom, charming con artist Neal Caffrey provides his expertise to help straight-man FBI agent Peter Burke catch elusive white-collar criminals.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/white-collar"
+        }
+      ]
+    },
+    {
+      "id": "tt0118375",
+      "type": "series",
+      "name": "King of the Hill",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/333798355/s718/king-of-the-hill.jpg",
+      "releaseInfo": "1997",
+      "description": "Set in Texas, this animated series follows the life of propane salesman Hank Hill, who lives with his overly confident substitute Spanish teacher wife Peggy, wannabe comedian son Bobby, and naive niece Luanne. Hank has conservative views about God, family, and country, but his values and ethics are often challenged by the situations he, his family, and his beer-drinking neighbors/buddies find themselves in.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/king-of-the-hill"
+        }
+      ]
+    },
+    {
+      "id": "tt0455275",
+      "type": "series",
+      "name": "Prison Break",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/26738125/s718/prison-break.jpg",
+      "releaseInfo": "2005",
+      "description": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/prison-break"
+        }
+      ]
+    },
+    {
+      "id": "tt5834204",
+      "type": "series",
+      "name": "The Handmaid's Tale",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/326281535/s718/the-handmaids-tale.jpg",
+      "releaseInfo": "2017",
+      "description": "Set in a dystopian future, a woman is forced to live as a concubine under a fundamentalist theocratic dictatorship.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-handmaids-tale"
+        }
+      ]
+    },
+    {
+      "id": "tt0410975",
+      "type": "series",
+      "name": "Desperate Housewives",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/242812769/s718/desperate-housewives.jpg",
+      "releaseInfo": "2004",
+      "description": "Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/desperate-housewives"
+        }
+      ]
+    },
+    {
+      "id": "tt36210894",
+      "type": "series",
+      "name": "The Drop: A Snowfall Saga",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346742033/s718/the-drop-a-snowfall-saga.jpg",
+      "releaseInfo": "2026",
+      "description": "As 1990s LA shifts from crack to rap, gang territories controlled by Bloods and Crips become ground zero for an emerging music scene in South Central.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-drop-a-snowfall-saga"
+        }
+      ]
+    },
+    {
+      "id": "tt0810788",
+      "type": "series",
+      "name": "Burn Notice",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/10142358/s718/burn-notice.jpg",
+      "releaseInfo": "2007",
+      "description": "A formerly blacklisted spy uses his unique skills and training to help people in desperate situations.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/burn-notice"
+        }
+      ]
+    },
+    {
+      "id": "tt1305826",
+      "type": "series",
+      "name": "Adventure Time",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178327672/s718/adventure-time.jpg",
+      "releaseInfo": "2010",
+      "description": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/adventure-time"
+        }
+      ]
+    },
+    {
+      "id": "tt0212671",
+      "type": "series",
+      "name": "Malcolm in the Middle",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/304859945/s718/malcolm-in-the-middle.jpg",
+      "releaseInfo": "2000",
+      "description": "A gifted young teen tries to survive life with his dimwitted, dysfunctional family.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/malcolm-in-the-middle"
+        }
+      ]
+    },
+    {
+      "id": "tt5555260",
+      "type": "series",
+      "name": "This Is Us",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/83689087/s718/this-is-us.jpg",
+      "releaseInfo": "2016",
+      "description": "Follows the lives and families of three adults living and growing up in the United States of America in present and past times. As their paths cross and their life stories intertwine in curious ways, we find that several of them share the same birthday - and so much more than anyone would expect.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/this-is-us"
+        }
+      ]
+    },
+    {
+      "id": "tt48356732",
+      "type": "series",
+      "name": "Swipe Right on the Devil",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/355273561/s718/swipe-right-on-the-devil.jpg",
+      "releaseInfo": "2026",
+      "description": "Revisits the 2017 murder of 24-year-old Sydney Loofe, who disappeared and was later found dead after going on a Tinder date with Bailey Boswell.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/swipe-right-on-the-devil"
+        }
+      ]
+    },
+    {
+      "id": "tt42007258",
+      "type": "series",
+      "name": "The Mob",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/355676202/s718/the-mob.jpg",
+      "releaseInfo": "2026",
+      "description": "Celebrities compete in mob-themed challenges at an Italian villa for $250,000. They elect a don who controls eliminations and prize money. As power demands loyalty, contestants must decide whether to support the don or overthrow them.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-mob"
+        }
+      ]
+    },
+    {
       "id": "tt0247082",
       "type": "series",
       "name": "CSI: Crime Scene Investigation",
@@ -1981,6 +1917,54 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/csi-crime-scene-investigation"
+        }
+      ]
+    },
+    {
+      "id": "tt2191671",
+      "type": "series",
+      "name": "Elementary",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/8536713/s718/elementary.jpg",
+      "releaseInfo": "2012",
+      "description": "A modern-day drama about a crime-solving duo that cracks the NYPD's most impossible cases. Following his fall from grace in London and a stint in rehab, eccentric Sherlock escapes to Manhattan where his wealthy father forces him to live with his worst nightmare - a sober companion, Dr. Watson.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/elementary"
+        }
+      ]
+    },
+    {
+      "id": "tt0434665",
+      "type": "series",
+      "name": "Bleach",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/350642684/s718/bleach.jpg",
+      "releaseInfo": "2004",
+      "description": "High school student Ichigo Kurosaki, who has the ability to see ghosts, gains soul reaper powers from Rukia Kuchiki and sets out to save the world from \"Hollows\".",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/bleach"
+        }
+      ]
+    },
+    {
+      "id": "tt1721666",
+      "type": "series",
+      "name": "Sister Wives",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/316378523/s718/sister-wives.jpg",
+      "releaseInfo": "2010",
+      "description": "Kody Brown, his four wives Meri, Janelle, Robyn and Christine, and their 17 children try to live as a \"normal\" family despite looks of disdain.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/sister-wives"
         }
       ]
     },
@@ -2001,6 +1985,22 @@
       ]
     },
     {
+      "id": "tt8467296",
+      "type": "series",
+      "name": "Love Island Australia",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/333552168/s718/love-island-australia.jpg",
+      "releaseInfo": "2018",
+      "description": "The Australian version of the hit UK's reality show, Love Island. In Mallorca, Spain, 10 Aussie singles will play the ultimate game of love. After finding their match, they must stay together while surviving temptations as new singles enter the villa.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/love-island-australia"
+        }
+      ]
+    },
+    {
       "id": "tt0460627",
       "type": "series",
       "name": "Bones",
@@ -2013,22 +2013,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/bones"
-        }
-      ]
-    },
-    {
-      "id": "tt0877057",
-      "type": "series",
-      "name": "Death Note",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/210194718/s718/death-note.jpg",
-      "releaseInfo": "2006",
-      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/death-note"
         }
       ]
     },
@@ -2049,6 +2033,22 @@
       ]
     },
     {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/210194718/s718/death-note.jpg",
+      "releaseInfo": "2006",
+      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/death-note"
+        }
+      ]
+    },
+    {
       "id": "tt13623632",
       "type": "series",
       "name": "Alien: Earth",
@@ -2061,54 +2061,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/alien-earth"
-        }
-      ]
-    },
-    {
-      "id": "tt0412253",
-      "type": "series",
-      "name": "Veronica Mars",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/127575662/s718/veronica-mars.jpg",
-      "releaseInfo": "2004",
-      "description": "After her best friend is murdered, her father is removed as county sheriff, and her mother abruptly leaves town, Veronica Mars dedicates her life to cracking the toughest mysteries in the mostly affluent town of Neptune.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/veronica-mars"
-        }
-      ]
-    },
-    {
-      "id": "tt39602642",
-      "type": "series",
-      "name": "The Golden Life",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356523920/s718/the-golden-life.jpg",
-      "releaseInfo": "2026",
-      "description": "Bound by decades of shared history, fallouts and friendship, this fan-favorite group of New Yorkers are starting fresh together in the Sunshine State. In this new ‘golden’ era of life, the longtime friends are thriving in and around Palm Beach with fabulous second homes and a bustling social scene. With their signature humor and non-stop hijinks, the group navigates dating, family, and career milestones. Though skies are bright in Florida, unresolved drama looms as they reconnect after years of highs and lows.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-golden-life"
-        }
-      ]
-    },
-    {
-      "id": "tt0286486",
-      "type": "series",
-      "name": "The Shield",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/76544091/s718/the-shield.jpg",
-      "releaseInfo": "2002",
-      "description": "The story of an inner-city Los Angeles police precinct where some of the cops aren't above breaking the rules or working against their associates to both keep the streets safe and their self-interests intact.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-shield"
         }
       ]
     },
@@ -2129,50 +2081,34 @@
       ]
     },
     {
-      "id": "tt1480684",
+      "id": "tt0412253",
       "type": "series",
-      "name": "The League",
+      "name": "Veronica Mars",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340633064/s718/the-league.jpg",
-      "releaseInfo": "2009",
-      "description": "The League is an American sitcom and semi-improvised comedy about a about a fantasy football league and its members and their everyday lives.",
+      "poster": "https://images.justwatch.com/poster/127575662/s718/veronica-mars.jpg",
+      "releaseInfo": "2004",
+      "description": "After her best friend is murdered, her father is removed as county sheriff, and her mother abruptly leaves town, Veronica Mars dedicates her life to cracking the toughest mysteries in the mostly affluent town of Neptune.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-league"
+          "url": "https://justwatch.com/us/tv-show/veronica-mars"
         }
       ]
     },
     {
-      "id": "tt0159881",
+      "id": "tt0286486",
       "type": "series",
-      "name": "Jeopardy!",
+      "name": "The Shield",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/319948308/s718/jeopardy.jpg",
-      "releaseInfo": "1984",
-      "description": "A returning champion and two challengers test their buzzer skills and their knowledge in a wide range of academic and popular categories.",
+      "poster": "https://images.justwatch.com/poster/76544091/s718/the-shield.jpg",
+      "releaseInfo": "2002",
+      "description": "The story of an inner-city Los Angeles police precinct where some of the cops aren't above breaking the rules or working against their associates to both keep the streets safe and their self-interests intact.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/jeopardy"
-        }
-      ]
-    },
-    {
-      "id": "tt0092400",
-      "type": "series",
-      "name": "Married... with Children",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/177517935/s718/married-with-children.jpg",
-      "releaseInfo": "1987",
-      "description": "Al Bundy is an unsuccessful middle aged shoe salesman with a miserable life and an equally dysfunctional family. He hates his job, his wife is lazy, his son is dysfunctional (especially with women), and his daughter is dim-witted and promiscuous.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/married-with-children"
+          "url": "https://justwatch.com/us/tv-show/the-shield"
         }
       ]
     },
@@ -2209,50 +2145,34 @@
       ]
     },
     {
-      "id": "tt0098800",
+      "id": "tt13623580",
       "type": "series",
-      "name": "The Fresh Prince of Bel-Air",
+      "name": "Reservation Dogs",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/30851452/s718/the-fresh-prince-of-bel-air.jpg",
-      "releaseInfo": "1990",
-      "description": "Will, a street-smart teenager, moves from the tough streets of West Philly to posh Bel-Air to live with his Uncle Philip, Aunt Vivian, his cousins — spoiled Hilary, preppy Carlton and young Ashley — and their sophisticated British butler, Geoffrey. Though Will’s antics and upbringing contrast greatly with the upper-class lifestyle of his extended relatives, he soon finds himself right at home as a loved part of the family.",
+      "poster": "https://images.justwatch.com/poster/306764133/s718/reservation-dogs.jpg",
+      "releaseInfo": "2021",
+      "description": "Comedy series about four Native American teenagers growing up on a reservation in eastern Oklahoma.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-fresh-prince-of-bel-air"
+          "url": "https://justwatch.com/us/tv-show/reservation-dogs"
         }
       ]
     },
     {
-      "id": "tt1486217",
+      "id": "tt39602642",
       "type": "series",
-      "name": "Archer",
+      "name": "The Golden Life",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/249127012/s718/archer.jpg",
-      "releaseInfo": "2009",
-      "description": "Suave, confident and devastatingly handsome Sterling Archer, the world's greatest spy, and his misguided cohorts navigate the spy world.",
+      "poster": "https://images.justwatch.com/poster/356523920/s718/the-golden-life.jpg",
+      "releaseInfo": "2026",
+      "description": "Bound by decades of shared history, fallouts and friendship, this fan-favorite group of New Yorkers are starting fresh together in the Sunshine State. In this new ‘golden’ era of life, the longtime friends are thriving in and around Palm Beach with fabulous second homes and a bustling social scene. With their signature humor and non-stop hijinks, the group navigates dating, family, and career milestones. Though skies are bright in Florida, unresolved drama looms as they reconnect after years of highs and lows.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/archer"
-        }
-      ]
-    },
-    {
-      "id": "tt1355642",
-      "type": "series",
-      "name": "Fullmetal Alchemist: Brotherhood",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/81962622/s718/gang-nolian-jin-shu-shi-fullmetal-alchemist.jpg",
-      "releaseInfo": "2009",
-      "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/gang-nolian-jin-shu-shi-fullmetal-alchemist"
+          "url": "https://justwatch.com/us/tv-show/the-golden-life"
         }
       ]
     },
@@ -2273,146 +2193,66 @@
       ]
     },
     {
-      "id": "tt0092359",
+      "id": "tt1480684",
       "type": "series",
-      "name": "Full House",
+      "name": "The League",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/253627689/s718/full-house.jpg",
-      "releaseInfo": "1987",
-      "description": "A widowed sportscaster raises his three daughters with assistance from his rock and roll brother-in-law and madcap best friend.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/full-house"
-        }
-      ]
-    },
-    {
-      "id": "tt0088509",
-      "type": "series",
-      "name": "Dragon Ball",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/178627048/s718/dragon-ball.jpg",
-      "releaseInfo": "1986",
-      "description": "A young martial artist named Goku teams up with inventor Bulma and other quirky allies on a globe-trotting quest to find the seven Dragon Balls, mystical orbs that can summon a wish-granting dragon.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/dragon-ball"
-        }
-      ]
-    },
-    {
-      "id": "tt13623580",
-      "type": "series",
-      "name": "Reservation Dogs",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/306764133/s718/reservation-dogs.jpg",
-      "releaseInfo": "2021",
-      "description": "Comedy series about four Native American teenagers growing up on a reservation in eastern Oklahoma.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/reservation-dogs"
-        }
-      ]
-    },
-    {
-      "id": "tt9140560",
-      "type": "series",
-      "name": "WandaVision",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/206863394/s718/wandavision.jpg",
-      "releaseInfo": "2021",
-      "description": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/wandavision"
-        }
-      ]
-    },
-    {
-      "id": "tt1837576",
-      "type": "series",
-      "name": "Scandal",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/284091449/s718/scandal.jpg",
-      "releaseInfo": "2012",
-      "description": "Everyone has secrets and Olivia Pope has dedicated her life to protecting and defending the public images of the elite by keeping those secrets under wraps. Pope and her team are at the top of their game when it comes to getting the job done for their clients, but it becomes apparent that these \"gladiators in suits,\" who specialize in fixing the lives of other people, have trouble fixing those closest at hand -- their own.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/scandal"
-        }
-      ]
-    },
-    {
-      "id": "tt1442550",
-      "type": "series",
-      "name": "Shark Tank",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/251546288/s718/shark-tank.jpg",
+      "poster": "https://images.justwatch.com/poster/340633064/s718/the-league.jpg",
       "releaseInfo": "2009",
-      "description": "Entrepreneurs pitch innovative products and businesses to a panel of wealthy investors, hoping to win funding, guidance, and a life-changing deal.",
+      "description": "The League is an American sitcom and semi-improvised comedy about a about a fantasy football league and its members and their everyday lives.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/shark-tank"
+          "url": "https://justwatch.com/us/tv-show/the-league"
         }
       ]
     },
     {
-      "id": "tt18249282",
+      "id": "tt0092400",
       "type": "series",
-      "name": "Shoresy",
+      "name": "Married... with Children",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/308576572/s718/shoresy.jpg",
-      "releaseInfo": "2022",
-      "description": "The foul-mouthed, chirp-serving, mother-loving, fan favorite character Shoresy joins a senior AAA hockey team in Sudbury to never lose again.",
+      "poster": "https://images.justwatch.com/poster/177517935/s718/married-with-children.jpg",
+      "releaseInfo": "1987",
+      "description": "Al Bundy is an unsuccessful middle aged shoe salesman with a miserable life and an equally dysfunctional family. He hates his job, his wife is lazy, his son is dysfunctional (especially with women), and his daughter is dim-witted and promiscuous.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/shoresy"
+          "url": "https://justwatch.com/us/tv-show/married-with-children"
         }
       ]
     },
     {
-      "id": "tt4288182",
+      "id": "tt1355642",
       "type": "series",
-      "name": "Atlanta",
+      "name": "Fullmetal Alchemist: Brotherhood",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/178477958/s718/atlanta.jpg",
-      "releaseInfo": "2016",
-      "description": "Two cousins work through the Atlanta music scene in order to better their lives and the lives of their families.",
+      "poster": "https://images.justwatch.com/poster/81962622/s718/gang-nolian-jin-shu-shi-fullmetal-alchemist.jpg",
+      "releaseInfo": "2009",
+      "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/atlanta"
+          "url": "https://justwatch.com/us/tv-show/gang-nolian-jin-shu-shi-fullmetal-alchemist"
         }
       ]
     },
     {
-      "id": "tt14734548",
+      "id": "tt0098800",
       "type": "series",
-      "name": "9/11: One Day in America",
+      "name": "The Fresh Prince of Bel-Air",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/253248954/s718/9-11-one-day-in-america.jpg",
-      "releaseInfo": "2021",
-      "description": "In official collaboration with the 9/11 Memorial & Museum, this documentary series takes viewers through harrowing moments of the historic morning of September 11, 2001.",
+      "poster": "https://images.justwatch.com/poster/30851452/s718/the-fresh-prince-of-bel-air.jpg",
+      "releaseInfo": "1990",
+      "description": "Will, a street-smart teenager, moves from the tough streets of West Philly to posh Bel-Air to live with his Uncle Philip, Aunt Vivian, his cousins — spoiled Hilary, preppy Carlton and young Ashley — and their sophisticated British butler, Geoffrey. Though Will’s antics and upbringing contrast greatly with the upper-class lifestyle of his extended relatives, he soon finds himself right at home as a loved part of the family.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/9-11-one-day-in-america"
+          "url": "https://justwatch.com/us/tv-show/the-fresh-prince-of-bel-air"
         }
       ]
     },
@@ -2433,466 +2273,66 @@
       ]
     },
     {
-      "id": "tt9170070",
+      "id": "tt1486217",
       "type": "series",
-      "name": "90 Day Fiancé: The Other Way",
+      "name": "Archer",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305793341/s718/90-day-fiance-the-other-way.jpg",
-      "releaseInfo": "2019",
-      "description": "Americans move to a foreign country all in the name of love. Will uprooting their lives in the United States pay off, or will they be packing up and moving back to America brokenhearted?",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/90-day-fiance-the-other-way"
-        }
-      ]
-    },
-    {
-      "id": "tt29722955",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/19530374/s718/jojos-bizarre-adventure-1993.jpg",
-      "releaseInfo": "2012",
-      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/jojos-bizarre-adventure-1993"
-        }
-      ]
-    },
-    {
-      "id": "tt2618986",
-      "type": "series",
-      "name": "Wayward Pines",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/177842727/s718/wayward-pines.jpg",
-      "releaseInfo": "2015",
-      "description": "Imagine the perfect American town... beautiful homes, manicured lawns, children playing safely in the streets. Now imagine never being able to leave. You have no communication with the outside world. You think you're going insane. You must be in Wayward Pines.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/wayward-pines"
-        }
-      ]
-    },
-    {
-      "id": "tt9335498",
-      "type": "series",
-      "name": "Kimetsu no Yaiba",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/255390803/s718/demon-slayer-kimetsu-no-yaiba.jpg",
-      "releaseInfo": "2019",
-      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/demon-slayer-kimetsu-no-yaiba"
-        }
-      ]
-    },
-    {
-      "id": "tt0158552",
-      "type": "series",
-      "name": "Charmed",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/158247345/s718/charmed.jpg",
-      "releaseInfo": "1998",
-      "description": "Three sisters (Prue, Piper and Phoebe) reunite and unlock their powers to become the Charmed Ones, the most powerful good witches of all time, whose prophesied destiny is to protect innocent lives from evil beings such as demons and warlocks. Each sister possesses unique magical powers that grow and evolve, while they attempt to maintain normal lives in modern day San Francisco. ",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/charmed"
-        }
-      ]
-    },
-    {
-      "id": "tt1235099",
-      "type": "series",
-      "name": "Lie to Me",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344333300/s718/lie-to-me.jpg",
+      "poster": "https://images.justwatch.com/poster/249127012/s718/archer.jpg",
       "releaseInfo": "2009",
-      "description": "The world's leading deception researcher, Dr. Cal Lightman, studies facial expression, body language and tone of voice to determine when a person is lying and why, which helps law enforcement and government agencies uncover the truth. But his skills also make it easier for him to deceive others.",
+      "description": "Suave, confident and devastatingly handsome Sterling Archer, the world's greatest spy, and his misguided cohorts navigate the spy world.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/lie-to-me"
+          "url": "https://justwatch.com/us/tv-show/archer"
         }
       ]
     },
     {
-      "id": "tt0423652",
+      "id": "tt3228420",
       "type": "series",
-      "name": "The First 48",
+      "name": "You're the Worst",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/210384681/s718/the-first-48.jpg",
-      "releaseInfo": "2004",
-      "description": "The series follows detectives during the hours immediately following a homicide.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-first-48"
-        }
-      ]
-    },
-    {
-      "id": "tt6439752",
-      "type": "series",
-      "name": "Snowfall",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302908123/s718/snowfall.jpg",
-      "releaseInfo": "2017",
-      "description": "Los Angeles. 1983. A storm is coming and its name is crack. Set against the infancy of the crack cocaine epidemic and its ultimate radical impact on the culture as we know it, the story follows numerous characters on a violent collision course.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/snowfall"
-        }
-      ]
-    },
-    {
-      "id": "tt2100976",
-      "type": "series",
-      "name": "Impractical Jokers",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/342783825/s718/impractical-jokers.jpg",
-      "releaseInfo": "2011",
-      "description": "This hidden-camera series follows four lifelong friends -- Brian \"Q\"' Quinn, James \"Murr\"' Murray, Joe Gatto and Sal Vulcano -- who take dares to an outrageous level. To find out who is best under pressure, the guys compete in awkward and outrageous hidden-camera hijinks with the loser performing what is deemed to be the most-mortifying challenge yet.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/impractical-jokers"
-        }
-      ]
-    },
-    {
-      "id": "tt0437741",
-      "type": "series",
-      "name": "Project Runway",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
-      "releaseInfo": "2004",
-      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/project-runway"
-        }
-      ]
-    },
-    {
-      "id": "tt11617414",
-      "type": "series",
-      "name": "1000-lb Sisters",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/323753649/s718/1000-lb-sisters.jpg",
-      "releaseInfo": "2020",
-      "description": "The Slaton sisters, averaging over 1,000 pounds, have always depended on each other for support. Now in their 30s, Amy wants to have children but cannot due to her weight, while her older sister Tammy is almost bedridden.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/1000-lb-sisters"
-        }
-      ]
-    },
-    {
-      "id": "tt0368530",
-      "type": "series",
-      "name": "One Tree Hill",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/304523732/s718/one-tree-hill.jpg",
-      "releaseInfo": "2003",
-      "description": "In Tree Hill, North Carolina two half brothers share a last name and nothing else. Brooding, blue-collar Lucas is a talented street-side basketball player, but his skills are appreciated only by his friends at the river court. Popular, affluent Nathan basks in the hero-worship of the town, as the star of his high school team. And both boys are the son of former college ball player Dan Scott whose long ago choice to abandon Lucas and his mother Karen, will haunt him long into his life with wife Deb and their son Nathan.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/one-tree-hill"
-        }
-      ]
-    },
-    {
-      "id": "tt29353885",
-      "type": "series",
-      "name": "Invisible Boys",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/327138510/s718/invisible-boys.jpg",
-      "releaseInfo": "2025",
-      "description": "A group of tangentially-connected gay teenagers in the remote coastal town of Geraldton encounter the thrills and devastations of first love and sexual discovery set against the backdrop of Australia voting to legalise same-sex marriage in 2017.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/invisible-boys"
-        }
-      ]
-    },
-    {
-      "id": "tt0988824",
-      "type": "series",
-      "name": "Naruto: Shippûden",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/245251537/s718/naruto-shippuden.jpg",
-      "releaseInfo": "2007",
-      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/naruto-shippuden"
-        }
-      ]
-    },
-    {
-      "id": "tt0101120",
-      "type": "series",
-      "name": "Home Improvement",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344485726/s718/home-improvement.jpg",
-      "releaseInfo": "1991",
-      "description": "The daily trials and tribulations of handyman Tim Taylor, a TV show host raising three boys with help from his loyal co-host, domineering wife, and unseen neighbor.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/home-improvement"
-        }
-      ]
-    },
-    {
-      "id": "tt27543562",
-      "type": "series",
-      "name": "The Shards",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/347382936/s718/the-shards.jpg",
-      "releaseInfo": "2026",
-      "description": "The Shards is part teenage coming of age, erotic thriller and exploration of the untamed and mysterious era of Los Angeles 1981, tracking a group of privileged high school friends as a serial killer strikes across the city.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-shards"
-        }
-      ]
-    },
-    {
-      "id": "tt3868860",
-      "type": "series",
-      "name": "Married at First Sight",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/309087014/s718/married-at-first-sight.jpg",
+      "poster": "https://images.justwatch.com/poster/113520867/s718/youre-the-worst.jpg",
       "releaseInfo": "2014",
-      "description": "A reality show that follows singles yearning for a life-long partnership as they agree to a provocative proposal: getting legally married to a stranger the moment they first meet.",
+      "description": "Narcissistic, brash, and self-destructive Jimmy Shive-Overly thinks all relationships are doomed. Cynical, people-pleasing, and stubborn Gretchen Cutler knows that relationships aren't for her. So when they meet at a wedding, it's only natural that the two of them go home together.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/married-at-first-sight"
+          "url": "https://justwatch.com/us/tv-show/youre-the-worst"
         }
       ]
     },
     {
-      "id": "tt10589968",
+      "id": "tt0159881",
       "type": "series",
-      "name": "The Secret of Skinwalker Ranch",
+      "name": "Jeopardy!",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/320936205/s718/the-secret-of-skinwalker-ranch.jpg",
-      "releaseInfo": "2020",
-      "description": "A team of experts and scientists undertakes exhaustive research at Skinwalker Ranch, an infamous location for paranormal activity and UFO sightings.",
+      "poster": "https://images.justwatch.com/poster/319948308/s718/jeopardy.jpg",
+      "releaseInfo": "1984",
+      "description": "A returning champion and two challengers test their buzzer skills and their knowledge in a wide range of academic and popular categories.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-secret-of-skinwalker-ranch"
+          "url": "https://justwatch.com/us/tv-show/jeopardy"
         }
       ]
     },
     {
-      "id": "tt2578560",
+      "id": "tt0088509",
       "type": "series",
-      "name": "Broad City",
+      "name": "Dragon Ball",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/266632811/s718/broad-city.jpg",
-      "releaseInfo": "2014",
-      "description": "Broad City follows two women throughout their daily lives in New York City, making the smallest and mundane events hysterical and disturbing to watch all at the same time.",
+      "poster": "https://images.justwatch.com/poster/178627048/s718/dragon-ball.jpg",
+      "releaseInfo": "1986",
+      "description": "A young martial artist named Goku teams up with inventor Bulma and other quirky allies on a globe-trotting quest to find the seven Dragon Balls, mystical orbs that can summon a wish-granting dragon.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/broad-city"
-        }
-      ]
-    },
-    {
-      "id": "tt4477976",
-      "type": "series",
-      "name": "Superstore",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/157132094/s718/superstore.jpg",
-      "releaseInfo": "2015",
-      "description": "A hilarious workplace comedy about a unique family of employees at a super-sized mega store. From the bright-eyed newbies and the seen-it-all veterans to the clueless summer hires and the in-it-for-life managers, together they hilariously tackle the day-to-day grind of rabid bargain hunters, riot-causing sales and nap-worthy training sessions.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/superstore"
-        }
-      ]
-    },
-    {
-      "id": "tt2647544",
-      "type": "series",
-      "name": "Sleepy Hollow",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/320677874/s718/sleepy-hollow.jpg",
-      "releaseInfo": "2013",
-      "description": "Ichabod Crane is resurrected and pulled two and a half centuries through time to unravel a mystery that dates all the way back to the founding fathers.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/sleepy-hollow"
-        }
-      ]
-    },
-    {
-      "id": "tt5435008",
-      "type": "series",
-      "name": "Gilmore Girls: A Year in the Life",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/253057133/s718/gilmore-girls-a-year-in-the-life.jpg",
-      "releaseInfo": "2016",
-      "description": "Set nearly a decade after the finale of the original series, this revival follows Lorelai, Rory and Emily Gilmore through four seasons of change.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/gilmore-girls-a-year-in-the-life"
-        }
-      ]
-    },
-    {
-      "id": "tt0383126",
-      "type": "series",
-      "name": "MythBusters",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/180955319/s718/mythbusters.jpg",
-      "releaseInfo": "2003",
-      "description": "MythBusters is a science entertainment television program created and produced by Australia's Beyond Television Productions for the Discovery Channel. The show's hosts, special effects experts Adam Savage and Jamie Hyneman, use elements of the scientific method to test the validity of rumors, myths, movie scenes, adages, Internet videos, and news stories.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mythbusters"
-        }
-      ]
-    },
-    {
-      "id": "tt0247882",
-      "type": "series",
-      "name": "Forensic Files",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/242326618/s718/forensic-files.jpg",
-      "releaseInfo": "1996",
-      "description": "Real crimes, disease outbreaks and accidents around the world are solved by experts using scientific laboratory analysis which helps them find previously undetectable evidence. Brilliant scientific work helps convict the guilty and free the innocent.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/forensic-files"
-        }
-      ]
-    },
-    {
-      "id": "tt5227038",
-      "type": "series",
-      "name": "Halloween Baking Championship",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307605639/s718/halloween-baking-championship.jpg",
-      "releaseInfo": "2015",
-      "description": "The country's top bakers battle it out to create Halloween's spookiest and most-irresistible treats. From spider cupcakes, cheesecake coffins and witch finger cookies to towering confections of terror, these bakers must prove their skills to the judges to land the $25,000 prize and the title of Halloween Baking Champion!",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/halloween-baking-championship"
-        }
-      ]
-    },
-    {
-      "id": "tt0362359",
-      "type": "series",
-      "name": "The O.C.",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/178180982/s718/the-o-c.jpg",
-      "releaseInfo": "2003",
-      "description": "Ryan Atwood, a teen from the wrong side of the tracks, moves in with a wealthy family willing to give him a chance. But Ryan's arrival disturbs the status quo of the affluent, privileged community of Newport Beach, California.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-o-c"
-        }
-      ]
-    },
-    {
-      "id": "tt1578873",
-      "type": "series",
-      "name": "Pretty Little Liars",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/8596264/s718/pretty-little-liars.jpg",
-      "releaseInfo": "2010",
-      "description": "Based on the Pretty Little Liars series of young adult novels by Sara Shepard, the series follows the lives of four girls — Spencer, Hanna, Aria, and Emily — whose clique falls apart after the disappearance of their queen bee, Alison. One year later, they begin receiving messages from someone using the name \"A\" who threatens to expose their secrets — including long-hidden ones they thought only Alison knew.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/pretty-little-liars"
-        }
-      ]
-    },
-    {
-      "id": "tt5691552",
-      "type": "series",
-      "name": "The Orville",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/279128009/s718/the-orville.jpg",
-      "releaseInfo": "2017",
-      "description": "Follow the crew of the not-so-functional exploratory ship in the Earth's interstellar fleet, 400 years in the future.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-orville"
-        }
-      ]
-    },
-    {
-      "id": "tt3061046",
-      "type": "series",
-      "name": "Steven Universe",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307756914/s718/steven-universe.jpg",
-      "releaseInfo": "2013",
-      "description": "A young boy takes his mother's place in a group of gemstone-based beings, and must learn to control his powers.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/steven-universe"
+          "url": "https://justwatch.com/us/tv-show/dragon-ball"
         }
       ]
     },
@@ -2913,18 +2353,562 @@
       ]
     },
     {
-      "id": "tt0157246",
+      "id": "tt29353885",
       "type": "series",
-      "name": "Will & Grace",
+      "name": "Invisible Boys",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/167705718/s718/will-and-grace.jpg",
-      "releaseInfo": "1998",
-      "description": "Will Truman and Grace Adler are best friends living in New York, and when Grace's engagement falls apart, she moves in with Will. Together, along with their friends, they go through the trials of dating, sex, relationships and their careers, butting heads at times but ultimately supporting one another while exchanging plenty of witty banter along the way.",
+      "poster": "https://images.justwatch.com/poster/327138510/s718/invisible-boys.jpg",
+      "releaseInfo": "2025",
+      "description": "A group of tangentially-connected gay teenagers in the remote coastal town of Geraldton encounter the thrills and devastations of first love and sexual discovery set against the backdrop of Australia voting to legalise same-sex marriage in 2017.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/will-and-grace"
+          "url": "https://justwatch.com/us/tv-show/invisible-boys"
+        }
+      ]
+    },
+    {
+      "id": "tt1442550",
+      "type": "series",
+      "name": "Shark Tank",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/251546288/s718/shark-tank.jpg",
+      "releaseInfo": "2009",
+      "description": "Entrepreneurs pitch innovative products and businesses to a panel of wealthy investors, hoping to win funding, guidance, and a life-changing deal.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/shark-tank"
+        }
+      ]
+    },
+    {
+      "id": "tt29722955",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/19530374/s718/jojos-bizarre-adventure-1993.jpg",
+      "releaseInfo": "2012",
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/jojos-bizarre-adventure-1993"
+        }
+      ]
+    },
+    {
+      "id": "tt1837576",
+      "type": "series",
+      "name": "Scandal",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/284091449/s718/scandal.jpg",
+      "releaseInfo": "2012",
+      "description": "Everyone has secrets and Olivia Pope has dedicated her life to protecting and defending the public images of the elite by keeping those secrets under wraps. Pope and her team are at the top of their game when it comes to getting the job done for their clients, but it becomes apparent that these \"gladiators in suits,\" who specialize in fixing the lives of other people, have trouble fixing those closest at hand -- their own.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/scandal"
+        }
+      ]
+    },
+    {
+      "id": "tt2578560",
+      "type": "series",
+      "name": "Broad City",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/266632811/s718/broad-city.jpg",
+      "releaseInfo": "2014",
+      "description": "Broad City follows two women throughout their daily lives in New York City, making the smallest and mundane events hysterical and disturbing to watch all at the same time.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/broad-city"
+        }
+      ]
+    },
+    {
+      "id": "tt0092359",
+      "type": "series",
+      "name": "Full House",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/253627689/s718/full-house.jpg",
+      "releaseInfo": "1987",
+      "description": "A widowed sportscaster raises his three daughters with assistance from his rock and roll brother-in-law and madcap best friend.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/full-house"
+        }
+      ]
+    },
+    {
+      "id": "tt18249282",
+      "type": "series",
+      "name": "Shoresy",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/308576572/s718/shoresy.jpg",
+      "releaseInfo": "2022",
+      "description": "The foul-mouthed, chirp-serving, mother-loving, fan favorite character Shoresy joins a senior AAA hockey team in Sudbury to never lose again.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/shoresy"
+        }
+      ]
+    },
+    {
+      "id": "tt14734548",
+      "type": "series",
+      "name": "9/11: One Day in America",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/253248954/s718/9-11-one-day-in-america.jpg",
+      "releaseInfo": "2021",
+      "description": "In official collaboration with the 9/11 Memorial & Museum, this documentary series takes viewers through harrowing moments of the historic morning of September 11, 2001.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/9-11-one-day-in-america"
+        }
+      ]
+    },
+    {
+      "id": "tt0158552",
+      "type": "series",
+      "name": "Charmed",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/158247345/s718/charmed.jpg",
+      "releaseInfo": "1998",
+      "description": "Three sisters (Prue, Piper and Phoebe) reunite and unlock their powers to become the Charmed Ones, the most powerful good witches of all time, whose prophesied destiny is to protect innocent lives from evil beings such as demons and warlocks. Each sister possesses unique magical powers that grow and evolve, while they attempt to maintain normal lives in modern day San Francisco. ",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/charmed"
+        }
+      ]
+    },
+    {
+      "id": "tt0437741",
+      "type": "series",
+      "name": "Project Runway",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
+      "releaseInfo": "2004",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/project-runway"
+        }
+      ]
+    },
+    {
+      "id": "tt4288182",
+      "type": "series",
+      "name": "Atlanta",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178477958/s718/atlanta.jpg",
+      "releaseInfo": "2016",
+      "description": "Two cousins work through the Atlanta music scene in order to better their lives and the lives of their families.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/atlanta"
+        }
+      ]
+    },
+    {
+      "id": "tt2100976",
+      "type": "series",
+      "name": "Impractical Jokers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/342783825/s718/impractical-jokers.jpg",
+      "releaseInfo": "2011",
+      "description": "This hidden-camera series follows four lifelong friends -- Brian \"Q\"' Quinn, James \"Murr\"' Murray, Joe Gatto and Sal Vulcano -- who take dares to an outrageous level. To find out who is best under pressure, the guys compete in awkward and outrageous hidden-camera hijinks with the loser performing what is deemed to be the most-mortifying challenge yet.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/impractical-jokers"
+        }
+      ]
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Kimetsu no Yaiba",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/255390803/s718/demon-slayer-kimetsu-no-yaiba.jpg",
+      "releaseInfo": "2019",
+      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/demon-slayer-kimetsu-no-yaiba"
+        }
+      ]
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippûden",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/245251537/s718/naruto-shippuden.jpg",
+      "releaseInfo": "2007",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/naruto-shippuden"
+        }
+      ]
+    },
+    {
+      "id": "tt9140560",
+      "type": "series",
+      "name": "WandaVision",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/206863394/s718/wandavision.jpg",
+      "releaseInfo": "2021",
+      "description": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/wandavision"
+        }
+      ]
+    },
+    {
+      "id": "tt9170070",
+      "type": "series",
+      "name": "90 Day Fiancé: The Other Way",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305793341/s718/90-day-fiance-the-other-way.jpg",
+      "releaseInfo": "2019",
+      "description": "Americans move to a foreign country all in the name of love. Will uprooting their lives in the United States pay off, or will they be packing up and moving back to America brokenhearted?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/90-day-fiance-the-other-way"
+        }
+      ]
+    },
+    {
+      "id": "tt1235099",
+      "type": "series",
+      "name": "Lie to Me",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344333300/s718/lie-to-me.jpg",
+      "releaseInfo": "2009",
+      "description": "The world's leading deception researcher, Dr. Cal Lightman, studies facial expression, body language and tone of voice to determine when a person is lying and why, which helps law enforcement and government agencies uncover the truth. But his skills also make it easier for him to deceive others.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/lie-to-me"
+        }
+      ]
+    },
+    {
+      "id": "tt2618986",
+      "type": "series",
+      "name": "Wayward Pines",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/177842727/s718/wayward-pines.jpg",
+      "releaseInfo": "2015",
+      "description": "Imagine the perfect American town... beautiful homes, manicured lawns, children playing safely in the streets. Now imagine never being able to leave. You have no communication with the outside world. You think you're going insane. You must be in Wayward Pines.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/wayward-pines"
+        }
+      ]
+    },
+    {
+      "id": "tt0368530",
+      "type": "series",
+      "name": "One Tree Hill",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/304523732/s718/one-tree-hill.jpg",
+      "releaseInfo": "2003",
+      "description": "In Tree Hill, North Carolina two half brothers share a last name and nothing else. Brooding, blue-collar Lucas is a talented street-side basketball player, but his skills are appreciated only by his friends at the river court. Popular, affluent Nathan basks in the hero-worship of the town, as the star of his high school team. And both boys are the son of former college ball player Dan Scott whose long ago choice to abandon Lucas and his mother Karen, will haunt him long into his life with wife Deb and their son Nathan.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/one-tree-hill"
+        }
+      ]
+    },
+    {
+      "id": "tt3868860",
+      "type": "series",
+      "name": "Married at First Sight",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/309087014/s718/married-at-first-sight.jpg",
+      "releaseInfo": "2014",
+      "description": "A reality show that follows singles yearning for a life-long partnership as they agree to a provocative proposal: getting legally married to a stranger the moment they first meet.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/married-at-first-sight"
+        }
+      ]
+    },
+    {
+      "id": "tt6439752",
+      "type": "series",
+      "name": "Snowfall",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302908123/s718/snowfall.jpg",
+      "releaseInfo": "2017",
+      "description": "Los Angeles. 1983. A storm is coming and its name is crack. Set against the infancy of the crack cocaine epidemic and its ultimate radical impact on the culture as we know it, the story follows numerous characters on a violent collision course.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/snowfall"
+        }
+      ]
+    },
+    {
+      "id": "tt0423652",
+      "type": "series",
+      "name": "The First 48",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/210384681/s718/the-first-48.jpg",
+      "releaseInfo": "2004",
+      "description": "The series follows detectives during the hours immediately following a homicide.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-first-48"
+        }
+      ]
+    },
+    {
+      "id": "tt11617414",
+      "type": "series",
+      "name": "1000-lb Sisters",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/323753649/s718/1000-lb-sisters.jpg",
+      "releaseInfo": "2020",
+      "description": "The Slaton sisters, averaging over 1,000 pounds, have always depended on each other for support. Now in their 30s, Amy wants to have children but cannot due to her weight, while her older sister Tammy is almost bedridden.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/1000-lb-sisters"
+        }
+      ]
+    },
+    {
+      "id": "tt27543562",
+      "type": "series",
+      "name": "The Shards",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/347382936/s718/the-shards.jpg",
+      "releaseInfo": "2026",
+      "description": "The Shards is part teenage coming of age, erotic thriller and exploration of the untamed and mysterious era of Los Angeles 1981, tracking a group of privileged high school friends as a serial killer strikes across the city.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-shards"
+        }
+      ]
+    },
+    {
+      "id": "tt0101120",
+      "type": "series",
+      "name": "Home Improvement",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344485726/s718/home-improvement.jpg",
+      "releaseInfo": "1991",
+      "description": "The daily trials and tribulations of handyman Tim Taylor, a TV show host raising three boys with help from his loyal co-host, domineering wife, and unseen neighbor.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/home-improvement"
+        }
+      ]
+    },
+    {
+      "id": "tt5435008",
+      "type": "series",
+      "name": "Gilmore Girls: A Year in the Life",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/253057133/s718/gilmore-girls-a-year-in-the-life.jpg",
+      "releaseInfo": "2016",
+      "description": "Set nearly a decade after the finale of the original series, this revival follows Lorelai, Rory and Emily Gilmore through four seasons of change.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/gilmore-girls-a-year-in-the-life"
+        }
+      ]
+    },
+    {
+      "id": "tt10589968",
+      "type": "series",
+      "name": "The Secret of Skinwalker Ranch",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/320936205/s718/the-secret-of-skinwalker-ranch.jpg",
+      "releaseInfo": "2020",
+      "description": "A team of experts and scientists undertakes exhaustive research at Skinwalker Ranch, an infamous location for paranormal activity and UFO sightings.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-secret-of-skinwalker-ranch"
+        }
+      ]
+    },
+    {
+      "id": "tt2647544",
+      "type": "series",
+      "name": "Sleepy Hollow",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/320677874/s718/sleepy-hollow.jpg",
+      "releaseInfo": "2013",
+      "description": "Ichabod Crane is resurrected and pulled two and a half centuries through time to unravel a mystery that dates all the way back to the founding fathers.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/sleepy-hollow"
+        }
+      ]
+    },
+    {
+      "id": "tt4477976",
+      "type": "series",
+      "name": "Superstore",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/157132094/s718/superstore.jpg",
+      "releaseInfo": "2015",
+      "description": "A hilarious workplace comedy about a unique family of employees at a super-sized mega store. From the bright-eyed newbies and the seen-it-all veterans to the clueless summer hires and the in-it-for-life managers, together they hilariously tackle the day-to-day grind of rabid bargain hunters, riot-causing sales and nap-worthy training sessions.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/superstore"
+        }
+      ]
+    },
+    {
+      "id": "tt5227038",
+      "type": "series",
+      "name": "Halloween Baking Championship",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307605639/s718/halloween-baking-championship.jpg",
+      "releaseInfo": "2015",
+      "description": "The country's top bakers battle it out to create Halloween's spookiest and most-irresistible treats. From spider cupcakes, cheesecake coffins and witch finger cookies to towering confections of terror, these bakers must prove their skills to the judges to land the $25,000 prize and the title of Halloween Baking Champion!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/halloween-baking-championship"
+        }
+      ]
+    },
+    {
+      "id": "tt0247882",
+      "type": "series",
+      "name": "Forensic Files",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/242326618/s718/forensic-files.jpg",
+      "releaseInfo": "1996",
+      "description": "Real crimes, disease outbreaks and accidents around the world are solved by experts using scientific laboratory analysis which helps them find previously undetectable evidence. Brilliant scientific work helps convict the guilty and free the innocent.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/forensic-files"
+        }
+      ]
+    },
+    {
+      "id": "tt0103369",
+      "type": "series",
+      "name": "Sailor Moon",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301749599/s718/sailor-moon.jpg",
+      "releaseInfo": "1992",
+      "description": "One day, Usagi Tsukino, clumsy 2nd-year middle school student, stumbles upon a talking cat named Luna. Luna tells her that she is destined to be Sailor Moon, \"champion of love and justice\", and she must search for the fabled Moon Princess. Usagi finds friends that turn out to be destined senshi as well, and together they fight to save the world from the certain doom brought upon by the Dark Kingdom.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/sailor-moon"
+        }
+      ]
+    },
+    {
+      "id": "tt0362359",
+      "type": "series",
+      "name": "The O.C.",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178180982/s718/the-o-c.jpg",
+      "releaseInfo": "2003",
+      "description": "Ryan Atwood, a teen from the wrong side of the tracks, moves in with a wealthy family willing to give him a chance. But Ryan's arrival disturbs the status quo of the affluent, privileged community of Newport Beach, California.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-o-c"
+        }
+      ]
+    },
+    {
+      "id": "tt5691552",
+      "type": "series",
+      "name": "The Orville",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/279128009/s718/the-orville.jpg",
+      "releaseInfo": "2017",
+      "description": "Follow the crew of the not-so-functional exploratory ship in the Earth's interstellar fleet, 400 years in the future.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-orville"
+        }
+      ]
+    },
+    {
+      "id": "tt1578873",
+      "type": "series",
+      "name": "Pretty Little Liars",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/8596264/s718/pretty-little-liars.jpg",
+      "releaseInfo": "2010",
+      "description": "Based on the Pretty Little Liars series of young adult novels by Sara Shepard, the series follows the lives of four girls — Spencer, Hanna, Aria, and Emily — whose clique falls apart after the disappearance of their queen bee, Alison. One year later, they begin receiving messages from someone using the name \"A\" who threatens to expose their secrets — including long-hidden ones they thought only Alison knew.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/pretty-little-liars"
         }
       ]
     },
@@ -2945,6 +2929,38 @@
       ]
     },
     {
+      "id": "tt3061046",
+      "type": "series",
+      "name": "Steven Universe",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307756914/s718/steven-universe.jpg",
+      "releaseInfo": "2013",
+      "description": "A young boy takes his mother's place in a group of gemstone-based beings, and must learn to control his powers.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/steven-universe"
+        }
+      ]
+    },
+    {
+      "id": "tt0157246",
+      "type": "series",
+      "name": "Will & Grace",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/167705718/s718/will-and-grace.jpg",
+      "releaseInfo": "1998",
+      "description": "Will Truman and Grace Adler are best friends living in New York, and when Grace's engagement falls apart, she moves in with Will. Together, along with their friends, they go through the trials of dating, sex, relationships and their careers, butting heads at times but ultimately supporting one another while exchanging plenty of witty banter along the way.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/will-and-grace"
+        }
+      ]
+    },
+    {
       "id": "tt33184638",
       "type": "series",
       "name": "Has Fallen",
@@ -2961,18 +2977,18 @@
       ]
     },
     {
-      "id": "tt6470478",
+      "id": "tt0383126",
       "type": "series",
-      "name": "The Good Doctor",
+      "name": "MythBusters",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300727661/s718/the-good-doctor.jpg",
-      "releaseInfo": "2017",
-      "description": "Shaun Murphy, a young surgeon with autism and savant syndrome, relocates from a quiet country life to join a prestigious hospital's surgical unit. Unable to personally connect with those around him, Shaun uses his extraordinary medical gifts to save lives and challenge the skepticism of his colleagues.",
+      "poster": "https://images.justwatch.com/poster/180955319/s718/mythbusters.jpg",
+      "releaseInfo": "2003",
+      "description": "MythBusters is a science entertainment television program created and produced by Australia's Beyond Television Productions for the Discovery Channel. The show's hosts, special effects experts Adam Savage and Jamie Hyneman, use elements of the scientific method to test the validity of rumors, myths, movie scenes, adages, Internet videos, and news stories.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-good-doctor"
+          "url": "https://justwatch.com/us/tv-show/mythbusters"
         }
       ]
     },
@@ -3009,6 +3025,22 @@
       ]
     },
     {
+      "id": "tt6470478",
+      "type": "series",
+      "name": "The Good Doctor",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/300727661/s718/the-good-doctor.jpg",
+      "releaseInfo": "2017",
+      "description": "Shaun Murphy, a young surgeon with autism and savant syndrome, relocates from a quiet country life to join a prestigious hospital's surgical unit. Unable to personally connect with those around him, Shaun uses his extraordinary medical gifts to save lives and challenge the skepticism of his colleagues.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-good-doctor"
+        }
+      ]
+    },
+    {
       "id": "tt14674086",
       "type": "series",
       "name": "Welcome to Wrexham",
@@ -3021,22 +3053,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/welcome-to-wrexham"
-        }
-      ]
-    },
-    {
-      "id": "tt32642114",
-      "type": "series",
-      "name": "City of Blood",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354524217/s718/city-of-blood.jpg",
-      "releaseInfo": "2026",
-      "description": "In climate-ravaged Berlin, two sisters separated since childhood reunite as elections loom. One grew up sheltered under a dome, the other survived the violent streets—where they discover vampires control the underworld.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/city-of-blood"
         }
       ]
     },
@@ -3057,6 +3073,38 @@
       ]
     },
     {
+      "id": "tt32642114",
+      "type": "series",
+      "name": "City of Blood",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354524217/s718/city-of-blood.jpg",
+      "releaseInfo": "2026",
+      "description": "In climate-ravaged Berlin, two sisters separated since childhood reunite as elections loom. One grew up sheltered under a dome, the other survived the violent streets—where they discover vampires control the underworld.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/city-of-blood"
+        }
+      ]
+    },
+    {
+      "id": "tt1086761",
+      "type": "series",
+      "name": "Keeping Up with the Kardashians",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/243647342/s718/keeping-up-with-the-kardashians.jpg",
+      "releaseInfo": "2007",
+      "description": "A peek inside the exploits and privileged private lives of the blended Kardashian-Jenner family, including sisters Kim, Kourtney and Khloé.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/keeping-up-with-the-kardashians"
+        }
+      ]
+    },
+    {
       "id": "tt2301643",
       "type": "series",
       "name": "Halloween Wars",
@@ -3069,6 +3117,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/halloween-wars"
+        }
+      ]
+    },
+    {
+      "id": "tt5978570",
+      "type": "series",
+      "name": "Nirvanna the Band the Show",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302451351/s718/nirvanna-the-band-the-show.jpg",
+      "releaseInfo": "2017",
+      "description": "Two lifelong best friends and roommates are planning the greatest musical act in the history of the modern world.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/nirvanna-the-band-the-show"
         }
       ]
     },
@@ -3133,6 +3197,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/dawsons-creek"
+        }
+      ]
+    },
+    {
+      "id": "tt10970762",
+      "type": "series",
+      "name": "The Testaments",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/342788348/s718/the-testaments.jpg",
+      "releaseInfo": "2026",
+      "description": "This sequel to \"The Handmaid's Tale\" follows Agnes and Daisy, two teens in Gilead who must navigate an elite preparatory school where obedience is brutally enforced. Their bond becomes the catalyst that will transform their lives.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-testaments"
         }
       ]
     },
@@ -3217,22 +3297,6 @@
       ]
     },
     {
-      "id": "tt10970762",
-      "type": "series",
-      "name": "The Testaments",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/342788348/s718/the-testaments.jpg",
-      "releaseInfo": "2026",
-      "description": "This sequel to \"The Handmaid's Tale\" follows Agnes and Daisy, two teens in Gilead who must navigate an elite preparatory school where obedience is brutally enforced. Their bond becomes the catalyst that will transform their lives.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-testaments"
-        }
-      ]
-    },
-    {
       "id": "tt50135019",
       "type": "series",
       "name": "Get Huge: Looksmaxxing to Death",
@@ -3249,18 +3313,34 @@
       ]
     },
     {
-      "id": "tt5978570",
+      "id": "tt35823838",
       "type": "series",
-      "name": "Nirvanna the Band the Show",
+      "name": "Not Suitable for Work",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302451351/s718/nirvanna-the-band-the-show.jpg",
-      "releaseInfo": "2017",
-      "description": "Two lifelong best friends and roommates are planning the greatest musical act in the history of the modern world.",
+      "poster": "https://images.justwatch.com/poster/345631440/s718/not-suitable-for-work.jpg",
+      "releaseInfo": "2026",
+      "description": "Explores the next stage in young people's lives after college. Five work-obsessed twenty-somethings professionals living in Manhattan's Murray Hill neighborhood focused on achieving career success and find time for personal happiness.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/nirvanna-the-band-the-show"
+          "url": "https://justwatch.com/us/tv-show/not-suitable-for-work"
+        }
+      ]
+    },
+    {
+      "id": "tt13196080",
+      "type": "series",
+      "name": "Tôkyô Ribenjâzu",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/251128847/s718/tokyo-revengers.jpg",
+      "releaseInfo": "2021",
+      "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/tokyo-revengers"
         }
       ]
     },
@@ -3313,66 +3393,18 @@
       ]
     },
     {
-      "id": "tt3228420",
+      "id": "tt8593252",
       "type": "series",
-      "name": "You're the Worst",
+      "name": "Coroner",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/113520867/s718/youre-the-worst.jpg",
-      "releaseInfo": "2014",
-      "description": "Narcissistic, brash, and self-destructive Jimmy Shive-Overly thinks all relationships are doomed. Cynical, people-pleasing, and stubborn Gretchen Cutler knows that relationships aren't for her. So when they meet at a wedding, it's only natural that the two of them go home together.",
+      "poster": "https://images.justwatch.com/poster/267121713/s718/coroner.jpg",
+      "releaseInfo": "2019",
+      "description": "Jenny Cooper investigates unexplained or sudden deaths in the city of Toronto. Fierce and quick-witted, Jenny is a newly-widowed single mother with secrets of her own to unearth.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/youre-the-worst"
-        }
-      ]
-    },
-    {
-      "id": "tt35823838",
-      "type": "series",
-      "name": "Not Suitable for Work",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/345631440/s718/not-suitable-for-work.jpg",
-      "releaseInfo": "2026",
-      "description": "Explores the next stage in young people's lives after college. Five work-obsessed twenty-somethings professionals living in Manhattan's Murray Hill neighborhood focused on achieving career success and find time for personal happiness.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/not-suitable-for-work"
-        }
-      ]
-    },
-    {
-      "id": "tt1086761",
-      "type": "series",
-      "name": "Keeping Up with the Kardashians",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/243647342/s718/keeping-up-with-the-kardashians.jpg",
-      "releaseInfo": "2007",
-      "description": "A peek inside the exploits and privileged private lives of the blended Kardashian-Jenner family, including sisters Kim, Kourtney and Khloé.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/keeping-up-with-the-kardashians"
-        }
-      ]
-    },
-    {
-      "id": "tt27458866",
-      "type": "series",
-      "name": "High Country",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/318611757/s718/high-country.jpg",
-      "releaseInfo": "2024",
-      "description": "When detective Andrea 'Andie' Whitford is transferred to the Victorian High Country, she is thrust into a baffling mystery of five missing persons who have vanished into the wilderness. Through an edge-of-the-seat, high-stakes investigation, Andie uncovers a complex web involving murder, deceit and revenge.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/high-country"
+          "url": "https://justwatch.com/us/tv-show/coroner"
         }
       ]
     },
@@ -3409,6 +3441,38 @@
       ]
     },
     {
+      "id": "tt27458866",
+      "type": "series",
+      "name": "High Country",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/318611757/s718/high-country.jpg",
+      "releaseInfo": "2024",
+      "description": "When detective Andrea 'Andie' Whitford is transferred to the Victorian High Country, she is thrust into a baffling mystery of five missing persons who have vanished into the wilderness. Through an edge-of-the-seat, high-stakes investigation, Andie uncovers a complex web involving murder, deceit and revenge.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/high-country"
+        }
+      ]
+    },
+    {
+      "id": "tt38642046",
+      "type": "series",
+      "name": "Next Level Baker",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338999201/s718/next-level-baking.jpg",
+      "releaseInfo": "2025",
+      "description": "Talented bakers compete through three challenging rounds, crafting spectacular seasonal treats. Only one will emerge victorious and be crowned the ultimate holiday champion.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/next-level-baking"
+        }
+      ]
+    },
+    {
       "id": "tt0094582",
       "type": "series",
       "name": "The Wonder Years",
@@ -3421,22 +3485,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-wonder-years"
-        }
-      ]
-    },
-    {
-      "id": "tt8593252",
-      "type": "series",
-      "name": "Coroner",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/267121713/s718/coroner.jpg",
-      "releaseInfo": "2019",
-      "description": "Jenny Cooper investigates unexplained or sudden deaths in the city of Toronto. Fierce and quick-witted, Jenny is a newly-widowed single mother with secrets of her own to unearth.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/coroner"
         }
       ]
     },
@@ -3537,38 +3585,6 @@
       ]
     },
     {
-      "id": "tt0397306",
-      "type": "series",
-      "name": "American Dad!",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/270840333/s718/american-dad.jpg",
-      "releaseInfo": "2005",
-      "description": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith family, there are three additional main characters, including Hayley's boyfriend turned husband, Jeff Fischer; the family's man-in-a-goldfish-body pet, Klaus; and most notably the family's zany alien, Roger, who is \"full of masquerades, brazenness, and shocking antics.\"",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/american-dad"
-        }
-      ]
-    },
-    {
-      "id": "tt13196080",
-      "type": "series",
-      "name": "Tôkyô Ribenjâzu",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/251128847/s718/tokyo-revengers.jpg",
-      "releaseInfo": "2021",
-      "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/tokyo-revengers"
-        }
-      ]
-    },
-    {
       "id": "tt1319900",
       "type": "series",
       "name": "Ghost Adventures",
@@ -3581,6 +3597,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/ghost-adventures"
+        }
+      ]
+    },
+    {
+      "id": "tt0397306",
+      "type": "series",
+      "name": "American Dad!",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/270840333/s718/american-dad.jpg",
+      "releaseInfo": "2005",
+      "description": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith family, there are three additional main characters, including Hayley's boyfriend turned husband, Jeff Fischer; the family's man-in-a-goldfish-body pet, Klaus; and most notably the family's zany alien, Roger, who is \"full of masquerades, brazenness, and shocking antics.\"",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/american-dad"
         }
       ]
     },
@@ -3601,6 +3633,22 @@
       ]
     },
     {
+      "id": "tt0442632",
+      "type": "series",
+      "name": "Bleak House",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/324983803/s718/bleak-house.jpg",
+      "releaseInfo": "2005",
+      "description": "The generous John Jarndyce, struggling with his own past, and his two young wards Richard and Ada, are all caught up, like Lady Dedlock, in the infamous case of Jarndyce vs. Jarndyce, which will make one of them rich beyond imagination if it can ever be brought to a conclusion. As Tulkinghorn digs deeper into Lady Dedlock's past, he unearths a secret that will change their lives forever, and which is almost as astounding as the final outcome of the Jarndyce case.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/bleak-house"
+        }
+      ]
+    },
+    {
       "id": "tt0460091",
       "type": "series",
       "name": "My Name Is Earl",
@@ -3613,22 +3661,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/my-name-is-earl"
-        }
-      ]
-    },
-    {
-      "id": "tt38652227",
-      "type": "series",
-      "name": "The Terrors of Jordan Mendoza",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356441097/s718/the-terrors-of-jordan-mendoza.jpg",
-      "releaseInfo": "2026",
-      "description": "A very scared man navigates a barrage of absurd, terrifying, and hilarious dreamscapes, exploring fears that are both deeply personal and strikingly universal.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-terrors-of-jordan-mendoza"
         }
       ]
     },
@@ -3665,6 +3697,22 @@
       ]
     },
     {
+      "id": "tt38652227",
+      "type": "series",
+      "name": "The Terrors of Jordan Mendoza",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356441097/s718/the-terrors-of-jordan-mendoza.jpg",
+      "releaseInfo": "2026",
+      "description": "A very scared man navigates a barrage of absurd, terrifying, and hilarious dreamscapes, exploring fears that are both deeply personal and strikingly universal.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-terrors-of-jordan-mendoza"
+        }
+      ]
+    },
+    {
       "id": "tt2712740",
       "type": "series",
       "name": "The Goldbergs",
@@ -3677,22 +3725,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-goldbergs"
-        }
-      ]
-    },
-    {
-      "id": "tt38866811",
-      "type": "series",
-      "name": "Tournament of Champions: All-Star Christmas",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/338591092/s718/tournament-of-champions-all-star-christmas.jpg",
-      "releaseInfo": "2025",
-      "description": "Guy Fieri is combining everyone's favorite culinary competition with the most wonderful time of the year by delivering the ultimate holiday present — Tournament of Champions: All-Star Christmas. For the first time ever, 32 jingle-bell-rock-star chefs are teaming up as duos to make both sweet and savory dishes in a one-of-a-kind, holly-jolly tournament. These chefs will try to \"sleigh\" the competition for a shot at the $100,000 prize and some seriously sweet cash for charity. With festive flavors, fierce battles and enough Christmas spirit to stuff a stocking, the holidays have never been this delicious",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/tournament-of-champions-all-star-christmas"
         }
       ]
     },
@@ -3793,22 +3825,6 @@
       ]
     },
     {
-      "id": "tt1179817",
-      "type": "series",
-      "name": "The Secret Life of the American Teenager",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/115083303/s718/the-secret-life-of-the-american-teenager.jpg",
-      "releaseInfo": "2008",
-      "description": "Amy and her friends at Grant High learn to define themselves while they navigate the perilous waters of contemporary adolescence. Between their love triangles, secrets, drama, accusations, gossip, confusion, and scandalous rumors, there's never a dull moment.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-secret-life-of-the-american-teenager"
-        }
-      ]
-    },
-    {
       "id": "tt38865342",
       "type": "series",
       "name": "Nation's Dumbest",
@@ -3825,18 +3841,34 @@
       ]
     },
     {
-      "id": "tt0106080",
+      "id": "tt38866811",
       "type": "series",
-      "name": "The Nanny",
+      "name": "Tournament of Champions: All-Star Christmas",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300963190/s718/the-nanny.jpg",
-      "releaseInfo": "1993",
-      "description": "That flashy girl from Flushing with the heart of an angel (and the voice of a slighty more nasal angel). The comic misadventures of the sweet and sassy Fran Fine, her sophisticated employer, Broadway producer Mr. Sheffield, his boisterous brood and his wisecracking staff.",
+      "poster": "https://images.justwatch.com/poster/338591092/s718/tournament-of-champions-all-star-christmas.jpg",
+      "releaseInfo": "2025",
+      "description": "Guy Fieri is combining everyone's favorite culinary competition with the most wonderful time of the year by delivering the ultimate holiday present — Tournament of Champions: All-Star Christmas. For the first time ever, 32 jingle-bell-rock-star chefs are teaming up as duos to make both sweet and savory dishes in a one-of-a-kind, holly-jolly tournament. These chefs will try to \"sleigh\" the competition for a shot at the $100,000 prize and some seriously sweet cash for charity. With festive flavors, fierce battles and enough Christmas spirit to stuff a stocking, the holidays have never been this delicious",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-nanny"
+          "url": "https://justwatch.com/us/tv-show/tournament-of-champions-all-star-christmas"
+        }
+      ]
+    },
+    {
+      "id": "tt1179817",
+      "type": "series",
+      "name": "The Secret Life of the American Teenager",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/115083303/s718/the-secret-life-of-the-american-teenager.jpg",
+      "releaseInfo": "2008",
+      "description": "Amy and her friends at Grant High learn to define themselves while they navigate the perilous waters of contemporary adolescence. Between their love triangles, secrets, drama, accusations, gossip, confusion, and scandalous rumors, there's never a dull moment.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-secret-life-of-the-american-teenager"
         }
       ]
     },
@@ -3857,6 +3889,22 @@
       ]
     },
     {
+      "id": "tt0106080",
+      "type": "series",
+      "name": "The Nanny",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/300963190/s718/the-nanny.jpg",
+      "releaseInfo": "1993",
+      "description": "That flashy girl from Flushing with the heart of an angel (and the voice of a slighty more nasal angel). The comic misadventures of the sweet and sassy Fran Fine, her sophisticated employer, Broadway producer Mr. Sheffield, his boisterous brood and his wisecracking staff.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-nanny"
+        }
+      ]
+    },
+    {
       "id": "tt0057733",
       "type": "series",
       "name": "Bewitched",
@@ -3873,7 +3921,7 @@
       ]
     },
     {
-      "id": "tt1303337",
+      "id": "tt1319260",
       "type": "series",
       "name": "Deadly Women",
       "posterShape": "poster",
@@ -3885,54 +3933,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/deadly-women"
-        }
-      ]
-    },
-    {
-      "id": "tt13293588",
-      "type": "series",
-      "name": "Mushoku Tensei: Jobless Reincarnation",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/256818336/s718/mushoku-tensei-jobless-reincarnation.jpg",
-      "releaseInfo": "2021",
-      "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mushoku-tensei-jobless-reincarnation"
-        }
-      ]
-    },
-    {
-      "id": "tt1643266",
-      "type": "series",
-      "name": "Ancient Aliens",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/320936797/s718/ancient-aliens.jpg",
-      "releaseInfo": "2009",
-      "description": "Science and mythology - and how they are the same thing.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/ancient-aliens"
-        }
-      ]
-    },
-    {
-      "id": "tt1782352",
-      "type": "series",
-      "name": "Upstairs Downstairs",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/175878704/s718/upstairs-downstairs.jpg",
-      "releaseInfo": "2010",
-      "description": "Set in 1936, the show takes viewers, old and new, back to the lavish world of Belgravia, London. A new set of occupants reside at 165 Eaton Place and viewers see how external and internal influences of the tumultuous pre-war period shape and mould the lives of this wealthy family and their servants.‬",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/upstairs-downstairs"
         }
       ]
     }
