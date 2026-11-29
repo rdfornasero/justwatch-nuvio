@@ -1,3 +1,20 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tt0112281",
+      "type": "movie",
+      "name": "Ace Ventura: When Nature Calls",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/137251797/s718/ace-ventura-when-nature-calls.jpg",
+      "releaseInfo": "1995",
+      "description": "Summoned from an ashram in Tibet, Ace finds himself on a perilous journey into the jungles of Africa to find Shikaka, the missing sacred animal of the friendly Wachati tribe. He must accomplish this before the wedding of the Wachati's Princess to the prince of the warrior Wachootoos. If Ace fails, the result will be a vicious tribal war.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/ace-ventura-when-nature-calls"
+        }
+      ]
+    }
+  ]
 }

@@ -1,7 +1,39 @@
 {
   "metas": [
     {
-      "id": "tt5441526",
+      "id": "tt38574829",
+      "type": "series",
+      "name": "Everybody Loves Raymond",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/174941603/s718/everybody-loves-raymond.jpg",
+      "releaseInfo": "1996",
+      "description": "Ray Barone is a successful sportswriter living on Long Island with his wife Debra, daughter Ally, and twin sons, Geoffrey and Michael. Ray's meddling parents, Frank and Marie, and brother, Robert, live directly across the street.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/everybody-loves-raymond"
+        }
+      ]
+    },
+    {
+      "id": "tt28981044",
+      "type": "series",
+      "name": "Happy Days",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/249164125/s718/happy-days.jpg",
+      "releaseInfo": "1974",
+      "description": "In Milwaukee Wisconsin, hardware store owner Howard Cunningham, his wife Marion, and their children Richard and Joanie live through the 1950s with help and guidance from lovable and almost superhuman greaser Fonzie.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/happy-days"
+        }
+      ]
+    },
+    {
+      "id": "tt1797404",
       "type": "series",
       "name": "House of Lies",
       "posterShape": "poster",
@@ -13,38 +45,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/house-of-lies"
-        }
-      ]
-    },
-    {
-      "id": "tt28083160",
-      "type": "series",
-      "name": "Acapulco Shore",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307689571/s718/acapulco-shore.jpg",
-      "releaseInfo": "2014",
-      "description": "A reality-based look at the vapid lives of several Mexican 20-somethings and their respective friends and/or hook-ups during their stay in Acapulco for a Summer vacation.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/acapulco-shore"
-        }
-      ]
-    },
-    {
-      "id": "tt8680948",
-      "type": "series",
-      "name": "68 Whiskey",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/159297369/s718/68-whiskey.jpg",
-      "releaseInfo": "2020",
-      "description": "A dark comedy following a multicultural mix of men and women deployed as Army medics to a forward operating base in Afghanistan nicknamed “The Orphanage.” Together, they endure a dangerous and Kafkaesque world that leads to self-destructive appetites, outrageous behavior, intense camaraderie and occasionally, a profound sense of purpose.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/68-whiskey"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt0094517",
+      "id": "tt42934023",
       "type": "series",
       "name": "Mystery Science Theater 3000",
       "posterShape": "poster",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "id": "tt0098898",
+      "id": "tt0106104",
       "type": "series",
       "name": "Prime Suspect",
       "posterShape": "poster",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "id": "tt1319260",
+      "id": "tt44065346",
       "type": "series",
       "name": "Deadly Women",
       "posterShape": "poster",
@@ -45,6 +45,38 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/deadly-women"
+        }
+      ]
+    },
+    {
+      "id": "tt38682184",
+      "type": "series",
+      "name": "The Real Housewives Ultimate Girls Trip",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348347031/s718/the-real-housewives-ultimate-girls-trip.jpg",
+      "releaseInfo": "2021",
+      "description": "Bravo universes collide as iconic Housewives from different cities come together for the ultimate girls' trip to beautiful Turks and Caicos.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-real-housewives-ultimate-girls-trip"
+        }
+      ]
+    },
+    {
+      "id": "tt37181161",
+      "type": "series",
+      "name": "Love After Lockup",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302895018/s718/love-after-lockup.jpg",
+      "releaseInfo": "2018",
+      "description": "Couples finally meet their fiancé upon prison release. Once the bars are gone, will their love survive after lockup on the rocky road to the altar? Will the inmates ditch their mate as they face shocking \"firsts\", fights & family drama! Is it true love or just a con?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/love-after-lockup"
         }
       ]
     }
