@@ -1,34 +1,82 @@
 {
   "metas": [
     {
-      "id": "tt32105531",
+      "id": "tt0106064",
       "type": "series",
-      "name": "WWE Raw",
+      "name": "Power Rangers",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/327354552/s718/wwe-raw.jpg",
+      "poster": "https://images.justwatch.com/poster/272248864/s718/power-rangers.jpg",
       "releaseInfo": "1993",
-      "description": "The superstars of World Wrestling Entertainment's \"RAW\" brand collide each and every week on WWE Monday Night.",
+      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/wwe-raw"
+          "url": "https://justwatch.com/us/tv-show/power-rangers"
         }
       ]
     },
     {
-      "id": "tt37532356",
+      "id": "tt10834220",
       "type": "series",
-      "name": "Daemons of the Shadow Realm",
+      "name": "The Chestnut Man",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354197036/s718/daemons-of-the-shadow-realm.jpg",
-      "releaseInfo": "2026",
-      "description": "Yuru, a young hunter, lives in a small village deep in the mountains, hunting wild game and leading a humble life with Asa, his younger twin sister. Their peaceful lives are torn apart when a dragon’s roar echoes across the sky. What secrets lurk within their village? What fate awaits them?",
+      "poster": "https://images.justwatch.com/poster/247789689/s718/the-chestnut-man.jpg",
+      "releaseInfo": "2021",
+      "description": "At a grisly murder scene sits a figurine made of chestnuts. From this creepy clue, two detectives hunt a killer linked to a politician's missing child.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/daemons-of-the-shadow-realm"
+          "url": "https://justwatch.com/us/tv-show/the-chestnut-man"
+        }
+      ]
+    },
+    {
+      "id": "tt41082351",
+      "type": "series",
+      "name": "Should I Marry a Murderer?",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/345836969/s718/should-i-marry-a-murderer.jpg",
+      "releaseInfo": "2026",
+      "description": "In 2020, pathologist Caroline Muirhead's fiancé, Scottish farmer Alexander 'Sandy' McKellar, confessed to her that he and his twin brother Robert had killed cyclist Tony Parsons in a 2017 hit-and-run on the A82 near Bridge of Orchy and buried the body on the Auch Estate.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/should-i-marry-a-murderer"
+        }
+      ]
+    },
+    {
+      "id": "tt27427326",
+      "type": "series",
+      "name": "Wayward",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/334584292/s718/wayward.jpg",
+      "releaseInfo": "2025",
+      "description": "A small-town cop suspects that the local school for troubled teens — and its dangerously charismatic founder — may not be all it seems.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/wayward"
+        }
+      ]
+    },
+    {
+      "id": "tt43357366",
+      "type": "series",
+      "name": "The Apartment Job",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348328035/s718/the-apartment-job.jpg",
+      "releaseInfo": "2026",
+      "description": "Desperate for cash, a former gang boss teams up with an aspiring lawyer to steal an apartment complex's reserve fund — only to uncover deep corruption.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-apartment-job"
         }
       ]
     }

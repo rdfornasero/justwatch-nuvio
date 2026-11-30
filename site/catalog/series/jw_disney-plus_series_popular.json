@@ -17,22 +17,6 @@
       ]
     },
     {
-      "id": "tt3718778",
-      "type": "series",
-      "name": "Over the Garden Wall",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/86693805/s718/over-the-garden-wall.jpg",
-      "releaseInfo": "2014",
-      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/over-the-garden-wall"
-        }
-      ]
-    },
-    {
       "id": "tt0413573",
       "type": "series",
       "name": "Grey's Anatomy",
@@ -45,6 +29,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/greys-anatomy"
+        }
+      ]
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/86693805/s718/over-the-garden-wall.jpg",
+      "releaseInfo": "2014",
+      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/over-the-garden-wall"
         }
       ]
     },
@@ -161,6 +161,22 @@
       ]
     },
     {
+      "id": "tt15571732",
+      "type": "series",
+      "name": "Agatha All Along",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/321682628/s718/agatha-house-of-harkness.jpg",
+      "releaseInfo": "2024",
+      "description": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/agatha-house-of-harkness"
+        }
+      ]
+    },
+    {
       "id": "tt0285403",
       "type": "series",
       "name": "Scrubs",
@@ -177,18 +193,18 @@
       ]
     },
     {
-      "id": "tt15571732",
+      "id": "tt9140554",
       "type": "series",
-      "name": "Agatha All Along",
+      "name": "Loki",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/321682628/s718/agatha-house-of-harkness.jpg",
-      "releaseInfo": "2024",
-      "description": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
+      "poster": "https://images.justwatch.com/poster/245222645/s718/loki.jpg",
+      "releaseInfo": "2021",
+      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/agatha-house-of-harkness"
+          "url": "https://justwatch.com/us/tv-show/loki"
         }
       ]
     },
@@ -225,38 +241,6 @@
       ]
     },
     {
-      "id": "tt9140554",
-      "type": "series",
-      "name": "Loki",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/245222645/s718/loki.jpg",
-      "releaseInfo": "2021",
-      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/loki"
-        }
-      ]
-    },
-    {
-      "id": "tt1327801",
-      "type": "series",
-      "name": "Glee",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/127748117/s718/glee.jpg",
-      "releaseInfo": "2009",
-      "description": "In this musical comedy, optimistic high school teacher Will Schuester tries to refuel his own passion while reinventing the high school's glee club and challenging a group of outcasts to realize their star potential as they strive to outshine their singing competition while navigating the cruel halls of McKinley High.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/glee"
-        }
-      ]
-    },
-    {
       "id": "tt5675620",
       "type": "series",
       "name": "Marvel's The Punisher",
@@ -285,6 +269,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/andor"
+        }
+      ]
+    },
+    {
+      "id": "tt1327801",
+      "type": "series",
+      "name": "Glee",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/127748117/s718/glee.jpg",
+      "releaseInfo": "2009",
+      "description": "In this musical comedy, optimistic high school teacher Will Schuester tries to refuel his own passion while reinventing the high school's glee club and challenging a group of outcasts to realize their star potential as they strive to outshine their singing competition while navigating the cruel halls of McKinley High.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/glee"
         }
       ]
     },
@@ -321,22 +321,6 @@
       ]
     },
     {
-      "id": "tt0410975",
-      "type": "series",
-      "name": "Desperate Housewives",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/242812769/s718/desperate-housewives.jpg",
-      "releaseInfo": "2004",
-      "description": "Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/desperate-housewives"
-        }
-      ]
-    },
-    {
       "id": "tt0088526",
       "type": "series",
       "name": "The Golden Girls",
@@ -369,66 +353,18 @@
       ]
     },
     {
-      "id": "tt21066182",
+      "id": "tt0410975",
       "type": "series",
-      "name": "Wonder Man",
+      "name": "Desperate Housewives",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340676641/s718/wonder-man-0.jpg",
-      "releaseInfo": "2026",
-      "description": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/wonder-man-0"
-        }
-      ]
-    },
-    {
-      "id": "tt0437741",
-      "type": "series",
-      "name": "Project Runway",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
+      "poster": "https://images.justwatch.com/poster/242812769/s718/desperate-housewives.jpg",
       "releaseInfo": "2004",
-      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
+      "description": "Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/project-runway"
-        }
-      ]
-    },
-    {
-      "id": "tt16026746",
-      "type": "series",
-      "name": "X-Men '97",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348484453/s718/x-men-97.jpg",
-      "releaseInfo": "2024",
-      "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/x-men-97"
-        }
-      ]
-    },
-    {
-      "id": "tt8111088",
-      "type": "series",
-      "name": "The Mandalorian",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/205853143/s718/the-mandalorian.jpg",
-      "releaseInfo": "2019",
-      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-mandalorian"
+          "url": "https://justwatch.com/us/tv-show/desperate-housewives"
         }
       ]
     },
@@ -449,18 +385,50 @@
       ]
     },
     {
-      "id": "tt0101120",
+      "id": "tt21066182",
       "type": "series",
-      "name": "Home Improvement",
+      "name": "Wonder Man",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344485726/s718/home-improvement.jpg",
-      "releaseInfo": "1991",
-      "description": "The daily trials and tribulations of handyman Tim Taylor, a TV show host raising three boys with help from his loyal co-host, domineering wife, and unseen neighbor.",
+      "poster": "https://images.justwatch.com/poster/340676641/s718/wonder-man-0.jpg",
+      "releaseInfo": "2026",
+      "description": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/home-improvement"
+          "url": "https://justwatch.com/us/tv-show/wonder-man-0"
+        }
+      ]
+    },
+    {
+      "id": "tt16026746",
+      "type": "series",
+      "name": "X-Men '97",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348484453/s718/x-men-97.jpg",
+      "releaseInfo": "2024",
+      "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/x-men-97"
+        }
+      ]
+    },
+    {
+      "id": "tt0437741",
+      "type": "series",
+      "name": "Project Runway",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
+      "releaseInfo": "2004",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/project-runway"
         }
       ]
     },
@@ -477,6 +445,70 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/marvels-daredevil"
+        }
+      ]
+    },
+    {
+      "id": "tt0101120",
+      "type": "series",
+      "name": "Home Improvement",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344485726/s718/home-improvement.jpg",
+      "releaseInfo": "1991",
+      "description": "The daily trials and tribulations of handyman Tim Taylor, a TV show host raising three boys with help from his loyal co-host, domineering wife, and unseen neighbor.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/home-improvement"
+        }
+      ]
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Gravity Falls",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305385570/s718/gravity-falls.jpg",
+      "releaseInfo": "2012",
+      "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/gravity-falls"
+        }
+      ]
+    },
+    {
+      "id": "tt8111088",
+      "type": "series",
+      "name": "The Mandalorian",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/205853143/s718/the-mandalorian.jpg",
+      "releaseInfo": "2019",
+      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-mandalorian"
+        }
+      ]
+    },
+    {
+      "id": "tt13622776",
+      "type": "series",
+      "name": "Ahsoka",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307121806/s718/ahsoka.jpg",
+      "releaseInfo": "2023",
+      "description": "After the fall of the Galactic Empire, former Jedi Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ahsoka"
         }
       ]
     },
@@ -509,22 +541,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/30-for-30"
-        }
-      ]
-    },
-    {
-      "id": "tt1865718",
-      "type": "series",
-      "name": "Gravity Falls",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305385570/s718/gravity-falls.jpg",
-      "releaseInfo": "2012",
-      "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/gravity-falls"
         }
       ]
     },
@@ -625,22 +641,6 @@
       ]
     },
     {
-      "id": "tt13622776",
-      "type": "series",
-      "name": "Ahsoka",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307121806/s718/ahsoka.jpg",
-      "releaseInfo": "2023",
-      "description": "After the fall of the Galactic Empire, former Jedi Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/ahsoka"
-        }
-      ]
-    },
-    {
       "id": "tt23052950",
       "type": "series",
       "name": "Deli Boys",
@@ -737,7 +737,7 @@
       ]
     },
     {
-      "id": "tt0101084",
+      "id": "tt0122815",
       "type": "series",
       "name": "Doug",
       "posterShape": "poster",
@@ -1009,7 +1009,7 @@
       ]
     },
     {
-      "id": "tt13157618",
+      "id": "tt13158566",
       "type": "series",
       "name": "Secret Invasion",
       "posterShape": "poster",
@@ -1025,7 +1025,7 @@
       ]
     },
     {
-      "id": "tt6956952",
+      "id": "tt41094283",
       "type": "series",
       "name": "America's Funniest Home Videos",
       "posterShape": "poster",
@@ -1169,22 +1169,6 @@
       ]
     },
     {
-      "id": "tt13622982",
-      "type": "series",
-      "name": "Star Wars: Visions",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335854361/s718/star-wars-visions.jpg",
-      "releaseInfo": "2021",
-      "description": "This anthology of animated shorts from around the world celebrates the mythos of Star Wars through unique cultural lenses.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/star-wars-visions"
-        }
-      ]
-    },
-    {
       "id": "tt17047510",
       "type": "series",
       "name": "The Santa Clauses",
@@ -1197,6 +1181,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-santa-clauses"
+        }
+      ]
+    },
+    {
+      "id": "tt13622982",
+      "type": "series",
+      "name": "Star Wars: Visions",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/335854361/s718/star-wars-visions.jpg",
+      "releaseInfo": "2021",
+      "description": "This anthology of animated shorts from around the world celebrates the mythos of Star Wars through unique cultural lenses.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/star-wars-visions"
         }
       ]
     },
@@ -1297,22 +1297,6 @@
       ]
     },
     {
-      "id": "tt38776655",
-      "type": "series",
-      "name": "Seventeen: Our Chapter",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/336996624/s718/seventeen-our-chapter.jpg",
-      "releaseInfo": "2025",
-      "description": "After 10 years together, Seventeen look back at where they've been to uncover where they'll go next.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/seventeen-our-chapter"
-        }
-      ]
-    },
-    {
       "id": "tt38514634",
       "type": "series",
       "name": "Armorsaurs",
@@ -1325,6 +1309,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/armorsaurs"
+        }
+      ]
+    },
+    {
+      "id": "tt38776655",
+      "type": "series",
+      "name": "Seventeen: Our Chapter",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/336996624/s718/seventeen-our-chapter.jpg",
+      "releaseInfo": "2025",
+      "description": "After 10 years together, Seventeen look back at where they've been to uncover where they'll go next.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/seventeen-our-chapter"
         }
       ]
     },
@@ -1505,22 +1505,6 @@
       ]
     },
     {
-      "id": "tt8466564",
-      "type": "series",
-      "name": "Obi-Wan Kenobi",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/273736910/s718/obi-wan-kenobi.jpg",
-      "releaseInfo": "2022",
-      "description": "During the reign of the Galactic Empire, former Jedi Master, Obi-Wan Kenobi, embarks on a crucial mission to confront allies turned enemies and face the wrath of the Empire.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/obi-wan-kenobi"
-        }
-      ]
-    },
-    {
       "id": "tt32306451",
       "type": "series",
       "name": "LEGO Star Wars: Rebuild the Galaxy",
@@ -1537,18 +1521,18 @@
       ]
     },
     {
-      "id": "tt1765622",
+      "id": "tt8466564",
       "type": "series",
-      "name": "Kickin' It",
+      "name": "Obi-Wan Kenobi",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/323206865/s718/kickin-it.jpg",
-      "releaseInfo": "2011",
-      "description": "Run by Sensei Rudy, the Bobby Wasabi Martial Arts Academy is the worst dojo in the nationwide Bobby Wasabi chain and is in danger of closing. But things change when Jack reluctantly joins the dojo and meets his new crew, including tough guy slacker Jerry and confident martial arts expert Kim. The crew teaches a group of neighborhood goofballs about life, karate, and how to \"kick it.\" Jack and the gang quickly realize their newfound friendship will take them places they've never imagined and, united, they can become unstoppable.",
+      "poster": "https://images.justwatch.com/poster/273736910/s718/obi-wan-kenobi.jpg",
+      "releaseInfo": "2022",
+      "description": "During the reign of the Galactic Empire, former Jedi Master, Obi-Wan Kenobi, embarks on a crucial mission to confront allies turned enemies and face the wrath of the Empire.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/kickin-it"
+          "url": "https://justwatch.com/us/tv-show/obi-wan-kenobi"
         }
       ]
     },
@@ -1565,6 +1549,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/locker-diaries-descendants"
+        }
+      ]
+    },
+    {
+      "id": "tt1765622",
+      "type": "series",
+      "name": "Kickin' It",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/323206865/s718/kickin-it.jpg",
+      "releaseInfo": "2011",
+      "description": "Run by Sensei Rudy, the Bobby Wasabi Martial Arts Academy is the worst dojo in the nationwide Bobby Wasabi chain and is in danger of closing. But things change when Jack reluctantly joins the dojo and meets his new crew, including tough guy slacker Jerry and confident martial arts expert Kim. The crew teaches a group of neighborhood goofballs about life, karate, and how to \"kick it.\" Jack and the gang quickly realize their newfound friendship will take them places they've never imagined and, united, they can become unstoppable.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/kickin-it"
         }
       ]
     },
@@ -1649,6 +1649,22 @@
       ]
     },
     {
+      "id": "tt26713948",
+      "type": "series",
+      "name": "Ishura",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/310515512/s718/ishura.jpg",
+      "releaseInfo": "2024",
+      "description": "A host of demigods have inherited the world after the Demon King has died, and a battle to determine the mightiest ensues.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ishura"
+        }
+      ]
+    },
+    {
       "id": "tt1044418",
       "type": "series",
       "name": "JONAS L.A.",
@@ -1713,7 +1729,7 @@
       ]
     },
     {
-      "id": "tt43904969",
+      "id": "tt21057046",
       "type": "series",
       "name": "The Doomies",
       "posterShape": "poster",
@@ -1761,6 +1777,22 @@
       ]
     },
     {
+      "id": "tt0096569",
+      "type": "series",
+      "name": "Doogie Howser, M.D.",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302124602/s718/doogie-howser-m-d.jpg",
+      "releaseInfo": "1989",
+      "description": "Doogie Howser is a doctor. He is also a 16-year-old genius who graduated college at age 10 and finished medical school at age 14. But he is still a teenager, with normal teenage friends and problems. But unlike a normal teenager, he is just learning to drive while also consulting on serious medical cases like heart transplants.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/doogie-howser-m-d"
+        }
+      ]
+    },
+    {
       "id": "tt3816666",
       "type": "series",
       "name": "Running Wild with Bear Grylls",
@@ -1789,38 +1821,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/travis-japan-summer-vacation-in-the-usa"
-        }
-      ]
-    },
-    {
-      "id": "tt0096569",
-      "type": "series",
-      "name": "Doogie Howser, M.D.",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302124602/s718/doogie-howser-m-d.jpg",
-      "releaseInfo": "1989",
-      "description": "Doogie Howser is a doctor. He is also a 16-year-old genius who graduated college at age 10 and finished medical school at age 14. But he is still a teenager, with normal teenage friends and problems. But unlike a normal teenager, he is just learning to drive while also consulting on serious medical cases like heart transplants.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/doogie-howser-m-d"
-        }
-      ]
-    },
-    {
-      "id": "tt5568740",
-      "type": "series",
-      "name": "MECH-X4",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/274974772/s718/mech-x4.jpg",
-      "releaseInfo": "2016",
-      "description": "Ryan Walker mysteriously awakens MECH-X4, a giant robot built to defend Bay City against impending doom. When monsters begin to descend, Ryan recruits his two best friends and his brother to help pilot the robot that is their only hope of saving their town from mass destruction.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mech-x4"
         }
       ]
     },
@@ -1949,6 +1949,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/secrets-of-the-elephants"
+        }
+      ]
+    },
+    {
+      "id": "tt5568740",
+      "type": "series",
+      "name": "MECH-X4",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/274974772/s718/mech-x4.jpg",
+      "releaseInfo": "2016",
+      "description": "Ryan Walker mysteriously awakens MECH-X4, a giant robot built to defend Bay City against impending doom. When monsters begin to descend, Ryan recruits his two best friends and his brother to help pilot the robot that is their only hope of saving their town from mass destruction.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/mech-x4"
         }
       ]
     },
@@ -2113,6 +2129,22 @@
       ]
     },
     {
+      "id": "tt3322314",
+      "type": "series",
+      "name": "Marvel's Luke Cage",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/9637472/s718/marvels-luke-cage.jpg",
+      "releaseInfo": "2016",
+      "description": "Given superstrength and durability by a sabotaged experiment, a wrongly accused man escapes prison to become a superhero for hire.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/marvels-luke-cage"
+        }
+      ]
+    },
+    {
       "id": "tt38673133",
       "type": "series",
       "name": "The End of an Era",
@@ -2141,22 +2173,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/once-nueva-generacion"
-        }
-      ]
-    },
-    {
-      "id": "tt3322314",
-      "type": "series",
-      "name": "Marvel's Luke Cage",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/9637472/s718/marvels-luke-cage.jpg",
-      "releaseInfo": "2016",
-      "description": "Given superstrength and durability by a sabotaged experiment, a wrongly accused man escapes prison to become a superhero for hire.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/marvels-luke-cage"
         }
       ]
     },
@@ -2225,22 +2241,6 @@
       ]
     },
     {
-      "id": "tt0805669",
-      "type": "series",
-      "name": "Ugly Betty",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/241512940/s718/ugly-betty.jpg",
-      "releaseInfo": "2006",
-      "description": "Wannabe writer Betty Suarez is a plain girl from Queens, who is smart, hardworking and savvy but lacks a fashionable sense of style. When publishing mogul Bradford Meade puts his son Daniel in charge of Mode magazine, he hires Betty to be Daniel's new assistant -- mostly because he knows that she may be the only woman in Manhattan with whom the younger man won't sleep.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/ugly-betty"
-        }
-      ]
-    },
-    {
       "id": "tt12580982",
       "type": "series",
       "name": "National Treasure: Edge of History",
@@ -2269,6 +2269,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/spider-man-and-his-amazing-friends"
+        }
+      ]
+    },
+    {
+      "id": "tt0805669",
+      "type": "series",
+      "name": "Ugly Betty",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/241512940/s718/ugly-betty.jpg",
+      "releaseInfo": "2006",
+      "description": "Wannabe writer Betty Suarez is a plain girl from Queens, who is smart, hardworking and savvy but lacks a fashionable sense of style. When publishing mogul Bradford Meade puts his son Daniel in charge of Mode magazine, he hires Betty to be Daniel's new assistant -- mostly because he knows that she may be the only woman in Manhattan with whom the younger man won't sleep.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ugly-betty"
         }
       ]
     },
@@ -2305,22 +2321,6 @@
       ]
     },
     {
-      "id": "tt18069838",
-      "type": "series",
-      "name": "Rennervations",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305200248/s718/rennervations.jpg",
-      "releaseInfo": "2023",
-      "description": "This four-part series embraces Jeremy Renner's lifelong passion for giving back to communities around the world by reimagining unique purpose-built vehicles to meet a community’s needs.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/rennervations"
-        }
-      ]
-    },
-    {
       "id": "tt15551300",
       "type": "series",
       "name": "Mila in the Multiverse",
@@ -2333,6 +2333,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/mila-in-the-multiverse"
+        }
+      ]
+    },
+    {
+      "id": "tt18069838",
+      "type": "series",
+      "name": "Rennervations",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305200248/s718/rennervations.jpg",
+      "releaseInfo": "2023",
+      "description": "This four-part series embraces Jeremy Renner's lifelong passion for giving back to communities around the world by reimagining unique purpose-built vehicles to meet a community’s needs.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/rennervations"
         }
       ]
     },
@@ -2353,22 +2369,6 @@
       ]
     },
     {
-      "id": "tt38691521",
-      "type": "series",
-      "name": "Fire and Water: Making the Avatar Films",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/337957265/s718/fire-and-water-making-the-avatar-films.jpg",
-      "releaseInfo": "2025",
-      "description": "This two-part documentary provides a fascinating glimpse into the making of the Oscar-winning box office phenomenon \"Avatar: The Way of Water\" and features exclusive behind-the-scenes footage, concept art, and interviews with cast and filmmakers.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/fire-and-water-making-the-avatar-films"
-        }
-      ]
-    },
-    {
       "id": "tt13968252",
       "type": "series",
       "name": "Eyes of Wakanda",
@@ -2381,6 +2381,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/eyes-of-wakanda"
+        }
+      ]
+    },
+    {
+      "id": "tt38691521",
+      "type": "series",
+      "name": "Fire and Water: Making the Avatar Films",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/337957265/s718/fire-and-water-making-the-avatar-films.jpg",
+      "releaseInfo": "2025",
+      "description": "This two-part documentary provides a fascinating glimpse into the making of the Oscar-winning box office phenomenon \"Avatar: The Way of Water\" and features exclusive behind-the-scenes footage, concept art, and interviews with cast and filmmakers.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/fire-and-water-making-the-avatar-films"
         }
       ]
     },
@@ -2433,6 +2449,22 @@
       ]
     },
     {
+      "id": "tt36414431",
+      "type": "series",
+      "name": "Star Wars: Tales of the Underworld",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/331358066/s718/star-wars-tales-of-the-underworld.jpg",
+      "releaseInfo": "2025",
+      "description": "Two outlaws must navigate the galaxy's dangerous underworld as they chart their destinies.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/star-wars-tales-of-the-underworld"
+        }
+      ]
+    },
+    {
       "id": "tt0098924",
       "type": "series",
       "name": "TaleSpin",
@@ -2461,22 +2493,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/echo"
-        }
-      ]
-    },
-    {
-      "id": "tt36414431",
-      "type": "series",
-      "name": "Star Wars: Tales of the Underworld",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/331358066/s718/star-wars-tales-of-the-underworld.jpg",
-      "releaseInfo": "2025",
-      "description": "Two outlaws must navigate the galaxy's dangerous underworld as they chart their destinies.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/star-wars-tales-of-the-underworld"
         }
       ]
     },
@@ -2641,22 +2657,6 @@
       ]
     },
     {
-      "id": "tt7018644",
-      "type": "series",
-      "name": "Grown-ish",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/316555682/s718/grown-ish.jpg",
-      "releaseInfo": "2018",
-      "description": "In this spinoff of ABC's \"Black-ish,\" Zoey Johnson is off to college and must live outside the nest, dealing with drugs, relationships, sex, and planning her future.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/grown-ish"
-        }
-      ]
-    },
-    {
       "id": "tt4475060",
       "type": "series",
       "name": "Goldie & Bear",
@@ -2669,6 +2669,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/goldie-and-bear"
+        }
+      ]
+    },
+    {
+      "id": "tt7018644",
+      "type": "series",
+      "name": "Grown-ish",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/316555682/s718/grown-ish.jpg",
+      "releaseInfo": "2018",
+      "description": "In this spinoff of ABC's \"Black-ish,\" Zoey Johnson is off to college and must live outside the nest, dealing with drugs, relationships, sex, and planning her future.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/grown-ish"
         }
       ]
     },
@@ -2753,7 +2769,7 @@
       ]
     },
     {
-      "id": "tt5195114",
+      "id": "tt1931635",
       "type": "series",
       "name": "Andi Mack",
       "posterShape": "poster",
@@ -2977,7 +2993,7 @@
       ]
     },
     {
-      "id": "tt4622776",
+      "id": "tt16120322",
       "type": "series",
       "name": "Breakthrough",
       "posterShape": "poster",
@@ -3137,22 +3153,6 @@
       ]
     },
     {
-      "id": "tt2802008",
-      "type": "series",
-      "name": "Once Upon a Time in Wonderland",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/304526274/s718/once-upon-a-time-in-wonderland.jpg",
-      "releaseInfo": "2013",
-      "description": "In Victorian England, the young and beautiful Alice tells a tale of a strange new land that exists on the other side of a rabbit hole. Thinking Alice insane, her doctors aim to make her forget everything. While Alice is ready to put it all behind her, she knows this world is real. In the nick of time, the Knave of Hearts and the White Rabbit save her from a doomed fate. Together, the trio tumble down the rabbit hole to Wonderland, where nothing is impossible.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/once-upon-a-time-in-wonderland"
-        }
-      ]
-    },
-    {
       "id": "tt13624052",
       "type": "series",
       "name": "Win or Lose",
@@ -3169,18 +3169,18 @@
       ]
     },
     {
-      "id": "tt32751696",
+      "id": "tt2802008",
       "type": "series",
-      "name": "The Best Heart Attack of My Life",
+      "name": "Once Upon a Time in Wonderland",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/324505150/s718/the-best-heart-attack-of-my-life.jpg",
-      "releaseInfo": "2025",
-      "description": "Ariel, a ghostwriter with a scandalous life, falls into crisis when his wife leaves him. A compulsive smoker, overweight, and with a sense of humor as dark as his underwear, he suffers a heart attack while staying in a rented house in another country, alongside a girl he has just met. This emotional event begins to bring new meaning to his life and the lives of many people around him.",
+      "poster": "https://images.justwatch.com/poster/304526274/s718/once-upon-a-time-in-wonderland.jpg",
+      "releaseInfo": "2013",
+      "description": "In Victorian England, the young and beautiful Alice tells a tale of a strange new land that exists on the other side of a rabbit hole. Thinking Alice insane, her doctors aim to make her forget everything. While Alice is ready to put it all behind her, she knows this world is real. In the nick of time, the Knave of Hearts and the White Rabbit save her from a doomed fate. Together, the trio tumble down the rabbit hole to Wonderland, where nothing is impossible.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-best-heart-attack-of-my-life"
+          "url": "https://justwatch.com/us/tv-show/once-upon-a-time-in-wonderland"
         }
       ]
     },
@@ -3197,6 +3197,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/marvels-moon-girl-and-devil-dinosaur"
+        }
+      ]
+    },
+    {
+      "id": "tt32751696",
+      "type": "series",
+      "name": "The Best Heart Attack of My Life",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/324505150/s718/the-best-heart-attack-of-my-life.jpg",
+      "releaseInfo": "2025",
+      "description": "Ariel, a ghostwriter with a scandalous life, falls into crisis when his wife leaves him. A compulsive smoker, overweight, and with a sense of humor as dark as his underwear, he suffers a heart attack while staying in a rented house in another country, alongside a girl he has just met. This emotional event begins to bring new meaning to his life and the lives of many people around him.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-best-heart-attack-of-my-life"
         }
       ]
     },
@@ -3233,22 +3249,6 @@
       ]
     },
     {
-      "id": "tt13891870",
-      "type": "series",
-      "name": "Disney Intertwined",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305625536/s718/disney-intertwined.jpg",
-      "releaseInfo": "2021",
-      "description": "Allegra dreams of joining the Eleven O' Clock music hall company, but her mother, Caterina, won't accept that. Allegra's life changes drastically when she finds a mysterious bracelet that takes her to 1994, the year Caterina was her age and was starting her career in Eleven O' Clock while she lived in Coco's shadow. Cocó is Allegra's grandmother. Will Allegra be able to change the past?",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/disney-intertwined"
-        }
-      ]
-    },
-    {
       "id": "tt0830298",
       "type": "series",
       "name": "Fantastic Four: World's Greatest Heroes",
@@ -3265,18 +3265,18 @@
       ]
     },
     {
-      "id": "tt4939064",
+      "id": "tt13891870",
       "type": "series",
-      "name": "Mars",
+      "name": "Disney Intertwined",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/85359878/s718/mars-2016.jpg",
-      "releaseInfo": "2016",
-      "description": "The maiden crew of the Daedalus spacecraft must push itself to the brink of human capability in order to successfully establish the first sustainable colony on Mars. Set both in the future and in the present day, this series blends scripted elements set in the future with documentary vérité interviews with today’s best and brightest minds in modern science and innovation, illuminating how research and development is creating the space technology that will enable our first attempt at a mission to Mars.",
+      "poster": "https://images.justwatch.com/poster/305625536/s718/disney-intertwined.jpg",
+      "releaseInfo": "2021",
+      "description": "Allegra dreams of joining the Eleven O' Clock music hall company, but her mother, Caterina, won't accept that. Allegra's life changes drastically when she finds a mysterious bracelet that takes her to 1994, the year Caterina was her age and was starting her career in Eleven O' Clock while she lived in Coco's shadow. Cocó is Allegra's grandmother. Will Allegra be able to change the past?",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mars-2016"
+          "url": "https://justwatch.com/us/tv-show/disney-intertwined"
         }
       ]
     },
@@ -3293,6 +3293,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/secrets-of-the-whales"
+        }
+      ]
+    },
+    {
+      "id": "tt4939064",
+      "type": "series",
+      "name": "Mars",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/85359878/s718/mars-2016.jpg",
+      "releaseInfo": "2016",
+      "description": "The maiden crew of the Daedalus spacecraft must push itself to the brink of human capability in order to successfully establish the first sustainable colony on Mars. Set both in the future and in the present day, this series blends scripted elements set in the future with documentary vérité interviews with today’s best and brightest minds in modern science and innovation, illuminating how research and development is creating the space technology that will enable our first attempt at a mission to Mars.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/mars-2016"
         }
       ]
     },
@@ -3457,22 +3473,6 @@
       ]
     },
     {
-      "id": "tt15552018",
-      "type": "series",
-      "name": "American Born Chinese",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305370962/s718/american-born-chinese.jpg",
-      "releaseInfo": "2023",
-      "description": "Average teenager Jin Wang juggles his high school social life with his immigrant home life. When he meets a new foreign student on the first day of the school year, even more worlds collide as Jin is unwittingly entangled in a battle of Chinese mythological gods.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/american-born-chinese"
-        }
-      ]
-    },
-    {
       "id": "tt13983342",
       "type": "series",
       "name": "Drain the Oceans",
@@ -3485,6 +3485,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/drain-the-ocean"
+        }
+      ]
+    },
+    {
+      "id": "tt15552018",
+      "type": "series",
+      "name": "American Born Chinese",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305370962/s718/american-born-chinese.jpg",
+      "releaseInfo": "2023",
+      "description": "Average teenager Jin Wang juggles his high school social life with his immigrant home life. When he meets a new foreign student on the first day of the school year, even more worlds collide as Jin is unwittingly entangled in a battle of Chinese mythological gods.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/american-born-chinese"
         }
       ]
     },
@@ -3837,22 +3853,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/puppy-dog-pals"
-        }
-      ]
-    },
-    {
-      "id": "tt32421227",
-      "type": "series",
-      "name": "World Eats Bread",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/320017257/s718/world-eats-bread.jpg",
-      "releaseInfo": "2024",
-      "description": "Delectable documentary chronicling bread's roots across cultures. Each episode unveils a staple loaf's origins, mirroring homelands' history and identity.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/world-eats-bread"
         }
       ]
     }
