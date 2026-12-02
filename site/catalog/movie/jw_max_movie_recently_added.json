@@ -1,7 +1,327 @@
 {
   "metas": [
     {
-      "id": "tt7908802",
+      "id": "tt0075148",
+      "type": "movie",
+      "name": "Rocky",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/256434747/s718/rocky.jpg",
+      "releaseInfo": "1976",
+      "description": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/rocky"
+        }
+      ]
+    },
+    {
+      "id": "tt0212338",
+      "type": "movie",
+      "name": "Meet the Parents",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176910854/s718/meet-the-parents-2000.jpg",
+      "releaseInfo": "2000",
+      "description": "Greg Focker is ready to marry his girlfriend, Pam, but before he pops the question, he must win over her formidable father, humorless former CIA agent Jack Byrnes, at the wedding of Pam's sister. As Greg bends over backward to make a good impression, his visit to the Byrnes home turns into a hilarious series of disasters, and everything that can go wrong does, all under Jack's critical, hawklike gaze.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/meet-the-parents-2000"
+        }
+      ]
+    },
+    {
+      "id": "tt1392214",
+      "type": "movie",
+      "name": "Prisoners",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/65363270/s718/prisoners.jpg",
+      "releaseInfo": "2013",
+      "description": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/prisoners"
+        }
+      ]
+    },
+    {
+      "id": "tt0290002",
+      "type": "movie",
+      "name": "Meet the Fockers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/243203551/s718/meet-the-fockers.jpg",
+      "releaseInfo": "2004",
+      "description": "Hard-to-crack ex-CIA man Jack Byrnes and his wife Dina head for the warmer climes of Florida to meet the parents of their son-in-law-to-be, Greg Focker. Unlike their happily matched offspring, the future in-laws find themselves in a situation of opposites that definitely do not attract.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/meet-the-fockers"
+        }
+      ]
+    },
+    {
+      "id": "tt1262416",
+      "type": "movie",
+      "name": "Scream 4",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/141701881/s718/scream-4.jpg",
+      "releaseInfo": "2011",
+      "description": "Fifteen years after the original Woodsboro murders, Sidney Prescott returns home to promote her new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/scream-4"
+        }
+      ]
+    },
+    {
+      "id": "tt0089218",
+      "type": "movie",
+      "name": "The Goonies",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/126227165/s718/the-goonies.jpg",
+      "releaseInfo": "1985",
+      "description": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-goonies"
+        }
+      ]
+    },
+    {
+      "id": "tt0088323",
+      "type": "movie",
+      "name": "The NeverEnding Story",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/219343057/s718/the-neverending-story.jpg",
+      "releaseInfo": "1984",
+      "description": "While hiding from bullies in his school's attic, a young boy discovers the extraordinary land of Fantasia, through a magical book called The Neverending Story. The book tells the tale of Atreyu, a young warrior who, with the help of a luck dragon named Falkor, must save Fantasia from the destruction of The Nothing.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-neverending-story"
+        }
+      ]
+    },
+    {
+      "id": "tt1109624",
+      "type": "movie",
+      "name": "Paddington",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/250097559/s718/paddington.jpg",
+      "releaseInfo": "2014",
+      "description": "A young Peruvian bear travels to London in search of a home. Finding himself lost and alone at Paddington Station, he meets the kindly Brown family, who offer him a temporary haven.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/paddington"
+        }
+      ]
+    },
+    {
+      "id": "tt0129167",
+      "type": "movie",
+      "name": "The Iron Giant",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/250882778/s718/the-iron-giant.jpg",
+      "releaseInfo": "1999",
+      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-iron-giant"
+        }
+      ]
+    },
+    {
+      "id": "tt0117008",
+      "type": "movie",
+      "name": "Matilda",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301989456/s718/matilda.jpg",
+      "releaseInfo": "1996",
+      "description": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/matilda"
+        }
+      ]
+    },
+    {
+      "id": "tt0116996",
+      "type": "movie",
+      "name": "Mars Attacks!",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/175639483/s718/mars-attacks.jpg",
+      "releaseInfo": "1996",
+      "description": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/mars-attacks"
+        }
+      ]
+    },
+    {
+      "id": "tt0120082",
+      "type": "movie",
+      "name": "Scream 2",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/260510593/s718/scream-2.jpg",
+      "releaseInfo": "1997",
+      "description": "Two years after the Woodsboro murders, Sidney Prescott acclimates to college life while someone donning the Ghostface costume begins a new string of killings.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/scream-2"
+        }
+      ]
+    },
+    {
+      "id": "tt0212346",
+      "type": "movie",
+      "name": "Miss Congeniality",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178180811/s718/miss-congeniality.jpg",
+      "releaseInfo": "2000",
+      "description": "When the local FBI office receives a letter from a terrorist known only as 'The Citizen', it's quickly determined that he's planning his next act at the Miss America beauty pageant. Because tough-as-nails Gracie Hart is the only female agent at the office, she's chosen to go undercover as the contestant from New Jersey.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/miss-congeniality"
+        }
+      ]
+    },
+    {
+      "id": "tt0107614",
+      "type": "movie",
+      "name": "Mrs. Doubtfire",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/168705838/s718/mrs-doubtfire.jpg",
+      "releaseInfo": "1993",
+      "description": "Loving but irresponsible dad Daniel Hillard, estranged from his exasperated spouse, is crushed by a court order allowing only weekly visits with his kids. When Daniel learns his ex needs a housekeeper, he gets the job -- disguised as a British nanny. Soon he becomes not only his children's best pal but the kind of parent he should have been from the start.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/mrs-doubtfire"
+        }
+      ]
+    },
+    {
+      "id": "tt1517451",
+      "type": "movie",
+      "name": "A Star Is Born",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/139006430/s718/a-star-is-born-2018.jpg",
+      "releaseInfo": "2018",
+      "description": "Seasoned musician Jackson Maine discovers — and falls in love with — struggling artist Ally. She has just about given up on her dream to make it big as a singer — until Jack coaxes her into the spotlight. But even as Ally's career takes off, the personal side of their relationship is breaking down, as Jack fights an ongoing battle with his own internal demons.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/a-star-is-born-2018"
+        }
+      ]
+    },
+    {
+      "id": "tt0066999",
+      "type": "movie",
+      "name": "Dirty Harry",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/175729548/s718/dirty-harry.jpg",
+      "releaseInfo": "1971",
+      "description": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/dirty-harry"
+        }
+      ]
+    },
+    {
+      "id": "tt0295297",
+      "type": "movie",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/8706746/s718/harry-potter-and-the-chamber-of-secrets.jpg",
+      "releaseInfo": "2002",
+      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/harry-potter-and-the-chamber-of-secrets"
+        }
+      ]
+    },
+    {
+      "id": "tt6628394",
+      "type": "movie",
+      "name": "Bad Times at the El Royale",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/86850806/s718/bad-times-at-the-el-royale.jpg",
+      "releaseInfo": "2018",
+      "description": "1969. Four strangers check in at the El Royale Hotel. The hotel is deserted, staffed by a single desk clerk. Some of the new guests' reasons for being there are less than innocent and some are not who they appear to be.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/bad-times-at-the-el-royale"
+        }
+      ]
+    },
+    {
+      "id": "tt7349662",
+      "type": "movie",
+      "name": "BlacKkKlansman",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/87870778/s718/blackkklansman.jpg",
+      "releaseInfo": "2018",
+      "description": "Colorado Springs, late 1970s. Ron Stallworth, an African American police officer, and Flip Zimmerman, his Jewish colleague, run an undercover operation to infiltrate the Ku Klux Klan.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/blackkklansman"
+        }
+      ]
+    },
+    {
+      "id": "tt0099700",
+      "type": "movie",
+      "name": "Gremlins 2: The New Batch",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/283536685/s718/gremlins-2.jpg",
+      "releaseInfo": "1990",
+      "description": "Young sweethearts Billy and Kate move to the Big Apple, land jobs in a high-tech office park and soon reunite with the friendly and lovable Gizmo. But a series of accidents creates a whole new generation of Gremlins. The situation worsens when the devilish green creatures invade a top-secret laboratory and develop genetically altered powers, making them even harder to destroy!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/gremlins-2"
+        }
+      ]
+    },
+    {
+      "id": "tt5726086",
       "type": "movie",
       "name": "Insidious: The Last Key",
       "posterShape": "poster",
@@ -17,18 +337,50 @@
       ]
     },
     {
-      "id": "tt1365519",
+      "id": "tt4761916",
       "type": "movie",
-      "name": "Tomb Raider",
+      "name": "Unfriended: Dark Web",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/64515358/s718/tomb-raider.jpg",
+      "poster": "https://images.justwatch.com/poster/111798753/s718/unfriended-dark-web.jpg",
       "releaseInfo": "2018",
-      "description": "Lara Croft, the fiercely independent daughter of a missing adventurer, must push herself beyond her limits when she finds herself on the island where her father disappeared.",
+      "description": "​When a 20-something finds a cache of hidden files on his new laptop, he and his friends are unwittingly thrust into the depths of the dark web. They soon discover someone has been watching their every move and will go to unimaginable lengths to protect the dark web.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/tomb-raider"
+          "url": "https://justwatch.com/us/movie/unfriended-dark-web"
+        }
+      ]
+    },
+    {
+      "id": "tt39132432",
+      "type": "movie",
+      "name": "Seized",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/357574744/s718/seized-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/seized-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt3076658",
+      "type": "movie",
+      "name": "Creed",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/111200801/s718/creed.jpg",
+      "releaseInfo": "2015",
+      "description": "The former World Heavyweight Champion Rocky Balboa serves as a trainer and mentor to Adonis Johnson, the son of his late friend and former rival Apollo Creed.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/creed"
         }
       ]
     }

@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0086197",
-      "type": "movie",
-      "name": "The Right Stuff",
-      "posterShape": "poster",
-      "links": [
-        {
-          "name": "Blu-ray.com",
-          "category": "other",
-          "url": "https://www.blu-ray.com/movies/The-Right-Stuff-4K-Blu-ray/418900/"
-        }
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/htEr0vyHbU7FMr8qvTguTmaTvES.jpg",
-      "releaseInfo": "1983",
-      "description": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges."
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
@@ -31,6 +15,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "releaseInfo": "2026",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point."
+    },
+    {
+      "id": "tt0086197",
+      "type": "movie",
+      "name": "The Right Stuff",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/The-Right-Stuff-4K-Blu-ray/418900/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/htEr0vyHbU7FMr8qvTguTmaTvES.jpg",
+      "releaseInfo": "1983",
+      "description": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges."
     },
     {
       "id": "tt37287335",
@@ -81,20 +81,84 @@
       "description": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation."
     },
     {
-      "id": "tt15047880",
+      "id": "tt14205554",
       "type": "movie",
-      "name": "Disclosure Day",
+      "name": "KPop Demon Hunters",
       "posterShape": "poster",
       "links": [
         {
           "name": "Blu-ray.com",
           "category": "other",
-          "url": "https://www.blu-ray.com/movies/Disclosure-Day-4K-Blu-ray/414167/"
+          "url": "https://www.blu-ray.com/movies/KPop-Demon-Hunters-4K-Blu-ray/407234/"
         }
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+      "releaseInfo": "2025",
+      "description": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats."
+    },
+    {
+      "id": "tt0093185",
+      "type": "movie",
+      "name": "The Hidden",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/The-Hidden-4K-Blu-ray/425909/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pCoFtULUIebq13EU9glcZjfdC1a.jpg",
+      "releaseInfo": "1987",
+      "description": "When average, law-abiding citizens suddenly turn to a life of hedonistic behavior and violent crime, Detective Tom Beck is tasked with helping young FBI agent Lloyd Gallagher determine the cause."
+    },
+    {
+      "id": "tt27165187",
+      "type": "movie",
+      "name": "The End of Oak Street",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/The-End-of-Oak-Street-4K-Blu-ray/418862/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
       "releaseInfo": "2026",
-      "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding."
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
+    },
+    {
+      "id": "tt0088889",
+      "type": "movie",
+      "name": "Cat's Eye",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/Cats-Eye-4K-Blu-ray/425896/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gfVsyiKEDpXzoRhdYRvT0Iw9ALk.jpg",
+      "releaseInfo": "1985",
+      "description": "Three short stories linked by a stray cat that roams from one tale to the next, in this creepy triptych that begins as Dick tries to quit smoking by any means necessary. Next, we meet Johnny, an adulterous man who's forced by his lover's husband onto a building's hazardous ledge. Finally, Amanda is threatened by an evil gnome who throws suspicion on the family cat."
+    },
+    {
+      "id": "tt0071809",
+      "type": "movie",
+      "name": "Manhunter",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/Manhunter-4K-Blu-ray/309338/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jkVpV6Crjc6i7sf5EjezAqam5oY.jpg",
+      "releaseInfo": "1974",
+      "description": "Pilot movie for the short-lived TV series set in the 1930's about a World War I ex-marine-turned-bounty-hunter, named Dave Barrett, who goes after two Bonnie-and-Clyde style bank robbers who murdered his former girlfriend."
     },
     {
       "id": "tt0811080",
@@ -129,100 +193,36 @@
       "description": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past."
     },
     {
-      "id": "tt14205554",
+      "id": "tt15047880",
       "type": "movie",
-      "name": "KPop Demon Hunters",
+      "name": "Disclosure Day",
       "posterShape": "poster",
       "links": [
         {
           "name": "Blu-ray.com",
           "category": "other",
-          "url": "https://www.blu-ray.com/movies/KPop-Demon-Hunters-4K-Blu-ray/407234/"
+          "url": "https://www.blu-ray.com/movies/Disclosure-Day-4K-Blu-ray/414167/"
         }
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
-      "releaseInfo": "2025",
-      "description": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats."
-    },
-    {
-      "id": "tt8814476",
-      "type": "movie",
-      "name": "Supergirl",
-      "posterShape": "poster",
-      "links": [
-        {
-          "name": "Blu-ray.com",
-          "category": "other",
-          "url": "https://www.blu-ray.com/movies/Supergirl-4K-Blu-ray/415523/"
-        }
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
       "releaseInfo": "2026",
-      "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice."
+      "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding."
     },
     {
-      "id": "tt0478311",
+      "id": "tt1756855",
       "type": "movie",
-      "name": "Knocked Up",
+      "name": "Coyote vs. Acme",
       "posterShape": "poster",
       "links": [
         {
           "name": "Blu-ray.com",
           "category": "other",
-          "url": "https://www.blu-ray.com/movies/Knocked-Up-4K-Blu-ray/425659/"
+          "url": "https://www.blu-ray.com/movies/Coyote-vs-Acme-4K-Blu-ray/420786/"
         }
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/b4OaXw2MW97VvIiZE0Sbn1NfxSh.jpg",
-      "releaseInfo": "2007",
-      "description": "A slacker and a career-driven woman accidentally conceive a child after a one-night stand. As they try to make the relationship work, they must navigate the challenges of parenthood and their differences in lifestyle and maturity."
-    },
-    {
-      "id": "tt0051554",
-      "type": "movie",
-      "name": "Dracula",
-      "posterShape": "poster",
-      "links": [
-        {
-          "name": "Blu-ray.com",
-          "category": "other",
-          "url": "https://www.blu-ray.com/movies/Horror-of-Dracula-4K-Blu-ray/420305/"
-        }
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/9UHOATvzXQWbElSGygOY1ar3vpp.jpg",
-      "releaseInfo": "1958",
-      "description": "After Jonathan Harker attacks Dracula at his castle, the vampire travels to a nearby city, where he preys on the family of Harker's fiancée. The only one who may be able to protect them is Dr. van Helsing, Harker's friend and fellow-student of vampires, who is determined to destroy Dracula, whatever the cost."
-    },
-    {
-      "id": "tt17490712",
-      "type": "movie",
-      "name": "Mortal Kombat II",
-      "posterShape": "poster",
-      "links": [
-        {
-          "name": "Blu-ray.com",
-          "category": "other",
-          "url": "https://www.blu-ray.com/movies/Mortal-Kombat-II-4K-Blu-ray/412349/"
-        }
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
       "releaseInfo": "2026",
-      "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
-    },
-    {
-      "id": "tt0116996",
-      "type": "movie",
-      "name": "Mars Attacks!",
-      "posterShape": "poster",
-      "links": [
-        {
-          "name": "Blu-ray.com",
-          "category": "other",
-          "url": "https://www.blu-ray.com/movies/Mars-Attacks-4K-Blu-ray/414818/"
-        }
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg",
-      "releaseInfo": "1996",
-      "description": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
+      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation."
     }
   ]
 }
