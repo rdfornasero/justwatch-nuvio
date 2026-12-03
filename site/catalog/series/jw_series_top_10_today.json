@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338524770/s718/bad-monkey.jpg",
+      "releaseInfo": "2024",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
+        }
+      ]
+    },
+    {
       "id": "tt18224594",
       "type": "series",
       "name": "Blade Runner 2099",
@@ -31,6 +46,21 @@
       ]
     },
     {
+      "id": "tt37433759",
+      "type": "series",
+      "name": "Trinity",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356696020/s718/trinity-2026.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/trinity-2026"
+        }
+      ]
+    },
+    {
       "id": "tt36843594",
       "type": "series",
       "name": "Dig",
@@ -46,17 +76,17 @@
       ]
     },
     {
-      "id": "tt21952924",
+      "id": "tt31710249",
       "type": "series",
-      "name": "Phony",
+      "name": "Stick",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355252671/s718/phony.jpg",
-      "releaseInfo": "2026",
+      "poster": "https://images.justwatch.com/poster/332253389/s718/stick.jpg",
+      "releaseInfo": "2025",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/phony"
+          "url": "https://www.justwatch.com/us/tv-show/stick"
         }
       ]
     },
@@ -91,36 +121,6 @@
       ]
     },
     {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/nocturne"
-        }
-      ]
-    },
-    {
-      "id": "tt31510819",
-      "type": "series",
-      "name": "MobLand",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354739547/s718/mobland.jpg",
-      "releaseInfo": "2025",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/mobland"
-        }
-      ]
-    },
-    {
       "id": "tt31038430",
       "type": "series",
       "name": "The Hunting Wives",
@@ -136,17 +136,17 @@
       ]
     },
     {
-      "id": "tt4406178",
+      "id": "tt26598805",
       "type": "series",
-      "name": "The Gilded Age",
+      "name": "Nocturne",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356995562/s718/the-gilded-age.jpg",
-      "releaseInfo": "2022",
+      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
+      "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/the-gilded-age"
+          "url": "https://www.justwatch.com/us/tv-show/nocturne"
         }
       ]
     }
