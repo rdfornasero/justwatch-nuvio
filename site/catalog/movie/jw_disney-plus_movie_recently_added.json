@@ -1,23 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt1872181",
-      "type": "movie",
-      "name": "The Amazing Spider-Man 2",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/205404664/s718/the-amazing-spider-man-2-rise-of-electro.jpg",
-      "releaseInfo": "2014",
-      "description": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-amazing-spider-man-2-rise-of-electro"
-        }
-      ]
-    },
-    {
-      "id": "tt32640028",
+      "id": "tt0076759",
       "type": "movie",
       "name": "Star Wars",
       "posterShape": "poster",
@@ -33,7 +17,55 @@
       ]
     },
     {
-      "id": "tt14055868",
+      "id": "tt42148506",
+      "type": "movie",
+      "name": "Up",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302310503/s718/up-2009.jpg",
+      "releaseInfo": "2009",
+      "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/up-2009"
+        }
+      ]
+    },
+    {
+      "id": "tt35600079",
+      "type": "movie",
+      "name": "A Very Jonas Christmas Movie",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338288311/s718/a-very-jonas-christmas-movie.jpg",
+      "releaseInfo": "2025",
+      "description": "Kevin, Nick, and Joe Jonas face a series of escalating obstacles as they struggle to make it from London to New York in time to spend Christmas with their families.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/a-very-jonas-christmas-movie"
+        }
+      ]
+    },
+    {
+      "id": "tt14602326",
+      "type": "movie",
+      "name": "Muppets Haunted Mansion",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/280925843/s718/muppets-haunted-mansion.jpg",
+      "releaseInfo": "2021",
+      "description": "On Halloween night, Gonzo and Pepe are challenged to face their fears and stay in The Haunted Mansion until sunrise, encountering many frightening, funny, and perhaps a little familiar, phantoms over the course of their stay.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/muppets-haunted-mansion"
+        }
+      ]
+    },
+    {
+      "id": "tt0910970",
       "type": "movie",
       "name": "WALL·E",
       "posterShape": "poster",
@@ -49,18 +81,50 @@
       ]
     },
     {
-      "id": "tt1935859",
+      "id": "tt48503221",
       "type": "movie",
-      "name": "Miss Peregrine's Home for Peculiar Children",
+      "name": "Diary of a Wimpy Kid Christmas: The Getaway",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/249682500/s718/miss-peregrines-home-for-peculiar-children.jpg",
-      "releaseInfo": "2016",
-      "description": "A teenager finds himself transported to an island where he must help protect a group of orphans with special powers from creatures intent on destroying them.",
+      "poster": "https://images.justwatch.com/poster/357269006/s718/diary-of-a-wimpy-kid-christmas-the-getaway.jpg",
+      "releaseInfo": "2026",
+      "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/miss-peregrines-home-for-peculiar-children"
+          "url": "https://justwatch.com/us/movie/diary-of-a-wimpy-kid-christmas-the-getaway"
+        }
+      ]
+    },
+    {
+      "id": "tt1660383",
+      "type": "movie",
+      "name": "The Last Song",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/175815506/s718/the-last-song-2010.jpg",
+      "releaseInfo": "2010",
+      "description": "A drama centered on a rebellious girl who is sent to a Southern beach town for the summer to stay with her father. Through their mutual love of music, the estranged duo learn to reconnect.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-last-song-2010"
+        }
+      ]
+    },
+    {
+      "id": "tt0368933",
+      "type": "movie",
+      "name": "The Princess Diaries 2: Royal Engagement",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344476053/s718/the-princess-diaries-2-royal-engagement.jpg",
+      "releaseInfo": "2004",
+      "description": "Mia Thermopolis is now a college graduate and on her way to Genovia to take up her duties as princess. Accompanied by her friend Lilly, Mia continues her 'princess lessons', like riding horses side-saddle and archery. But her already complicated life is turned upside down once again when she learns that she is to take the crown as queen earlier than expected, all while she meets a mysteriously charming young man.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-princess-diaries-2-royal-engagement"
         }
       ]
     }
