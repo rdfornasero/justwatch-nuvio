@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt42934023",
+      "id": "tt34493866",
+      "type": "series",
+      "name": "Grimm",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/49637074/s718/grimm.jpg",
+      "releaseInfo": "2011",
+      "description": "After Portland homicide detective Nick Burkhardt discovers he's descended from an elite line of criminal profilers known as \"Grimms,\" he increasingly finds his responsibilities as a detective at odds with his new responsibilities as a Grimm.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/grimm"
+        }
+      ]
+    },
+    {
+      "id": "tt0094517",
       "type": "series",
       "name": "Mystery Science Theater 3000",
       "posterShape": "poster",
@@ -17,18 +33,98 @@
       ]
     },
     {
-      "id": "tt14016574",
+      "id": "tt4573010",
       "type": "series",
-      "name": "Krapopolis",
+      "name": "River",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335814465/s718/krapopolis.jpg",
-      "releaseInfo": "2023",
-      "description": "In mythical ancient Greece, a flawed family of humans, gods and monsters tries to run one of the world’s first cities without killing each other.",
+      "poster": "https://images.justwatch.com/poster/175833058/s718/river.jpg",
+      "releaseInfo": "2015",
+      "description": "Respected police officer John River, a gifted cop with a troubled mind, struggles to come to terms with the recent loss of a colleague, and chases a suspect across London - with tragic consequences. Now at odds with the authorities, River ends up in a precarious position as he seeks to bring closure to the mother of murdered teenager, who blames him for failing to keep his promise.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/krapopolis"
+          "url": "https://justwatch.com/us/tv-show/river"
+        }
+      ]
+    },
+    {
+      "id": "tt0098898",
+      "type": "series",
+      "name": "Prime Suspect",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/242423828/s718/prime-suspect.jpg",
+      "releaseInfo": "1991",
+      "description": "Highly skilled Detective Inspector Jane Tennison battles to prove herself in a male dominated world.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/prime-suspect"
+        }
+      ]
+    },
+    {
+      "id": "tt0054533",
+      "type": "series",
+      "name": "The Dick Van Dyke Show",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/318831912/s718/the-dick-van-dyke-show.jpg",
+      "releaseInfo": "1961",
+      "description": "The Dick Van Dyke Show centers around the work and home life of television comedy writer Rob Petrie. The plots generally revolve around problems at work, where Rob got into various comedic jams with fellow writers Buddy Sorrell, Sally Rogers and producer Mel Cooley.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-dick-van-dyke-show"
+        }
+      ]
+    },
+    {
+      "id": "tt7616612",
+      "type": "series",
+      "name": "The Munsters",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/272701860/s718/the-munsters.jpg",
+      "releaseInfo": "1964",
+      "description": "A family of friendly monsters that have misadventures all while never quite understanding why people react to them so strangely.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-munsters"
+        }
+      ]
+    },
+    {
+      "id": "tt1117666",
+      "type": "series",
+      "name": "Lost in Austen",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/330926002/s718/lost-in-austen.jpg",
+      "releaseInfo": "2008",
+      "description": "Lost in Austen is a four-part 2008 British miniseries written by Guy Andrews, that reimagines Jane Austen's Pride and Prejudice, where a contemporary London woman, Amanda Price, swaps places with Elizabeth Bennet, finding herself in the novel's 19th-century society and disrupting the classic story. In order to get back to her own time, Amanda must set the plot right.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/lost-in-austen"
+        }
+      ]
+    },
+    {
+      "id": "tt30222005",
+      "type": "series",
+      "name": "Brilliant Minds",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/341386539/s718/brilliant-minds.jpg",
+      "releaseInfo": "2024",
+      "description": "Dr. Oliver Wolf is an eccentric but incredibly gifted neurologist who suffers from a rare condition that gives him a unique perspective on care, fueling his mission to change the way the world sees his patients.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/brilliant-minds"
         }
       ]
     }

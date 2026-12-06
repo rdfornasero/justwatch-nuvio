@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt0113009",
+      "id": "tt0133751",
       "type": "movie",
       "name": "The Faculty",
       "posterShape": "poster",
@@ -17,23 +17,39 @@
       ]
     },
     {
-      "id": "tt1637688",
+      "id": "tt0243155",
       "type": "movie",
-      "name": "In Time",
+      "name": "Bridget Jones's Diary",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/175651703/s718/in-time.jpg",
-      "releaseInfo": "2011",
-      "description": "In the not-too-distant future, the aging gene has been switched off. To avoid overpopulation, time has become the currency and the way people pay for luxuries and necessities. The rich can live forever, while the rest struggle to negotiate for their immortality. A poor young man who suddenly comes into a fortune of time finds himself on the run from a corrupt police force known as the \"time keepers\".",
+      "poster": "https://images.justwatch.com/poster/301899421/s718/bridget-jones-diary.jpg",
+      "releaseInfo": "2001",
+      "description": "Bridget Jones is an average woman struggling against expectations. As a New Year's resolution, Bridget decides to take control of her life, starting by keeping a diary in which she will always tell the complete truth. Her charming boss takes an interest in her, and she cannot stop running into a rather disagreeable acquaintance whom Bridget cannot help finding quietly attractive.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/in-time"
+          "url": "https://justwatch.com/us/movie/bridget-jones-diary"
         }
       ]
     },
     {
-      "id": "tt18265220",
+      "id": "tt0311289",
+      "type": "movie",
+      "name": "Holes",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/215730126/s718/holes.jpg",
+      "releaseInfo": "2003",
+      "description": "After being wrongfully convicted for stealing a pair of shoes, Stanley Yelnats is sent away to Camp Green Lake, a boys detention facility where inmates are forced to dig holes all day in the hot desert sun as a form of character building. As he endures the brutal routine, Stanley begins to uncover a hidden truth behind the camp, one that connects to a dangerous secret—and possibly Stanley’s family itself.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/holes"
+        }
+      ]
+    },
+    {
+      "id": "tt13433802",
       "type": "movie",
       "name": "A Quiet Place: Day One",
       "posterShape": "poster",
@@ -49,34 +65,18 @@
       ]
     },
     {
-      "id": "tt11152168",
+      "id": "tt14967618",
       "type": "movie",
-      "name": "If",
+      "name": "Margaux",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/315756972/s718/if-2024.jpg",
-      "releaseInfo": "2024",
-      "description": "A young girl who goes through a difficult experience begins to see everyone's imaginary friends who have been left behind as their real-life friends have grown up.",
+      "poster": "https://images.justwatch.com/poster/300705883/s718/margaux.jpg",
+      "releaseInfo": "2022",
+      "description": "As a group of seniors celebrate their final college days at a smart house, the house's highly advanced AI system, Margaux, begins to take on a deadly presence of her own. A carefree weekend of partying turns into a dystopian nightmare as they realize Margaux's plans to eliminate her tenants one way or another. Time begins to run out as the group desperately tries to survive and outsmart the smart home.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/if-2024"
-        }
-      ]
-    },
-    {
-      "id": "tt0066344",
-      "type": "movie",
-      "name": "Scrooge",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/239809368/s718/scrooge-1970.jpg",
-      "releaseInfo": "1970",
-      "description": "A musical adaptation of Charles Dickens' classic ghost tale starring Albert Finney.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/scrooge-1970"
+          "url": "https://justwatch.com/us/movie/margaux"
         }
       ]
     }

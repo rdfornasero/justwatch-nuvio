@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt41487051",
+      "id": "tt0374458",
+      "type": "series",
+      "name": "Survivor",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354943607/s718/survivor.jpg",
+      "releaseInfo": "2000",
+      "description": "A reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/survivor"
+        }
+      ]
+    },
+    {
+      "id": "tt0758745",
       "type": "series",
       "name": "Friday Night Lights",
       "posterShape": "poster",
@@ -17,18 +33,50 @@
       ]
     },
     {
-      "id": "tt22871322",
+      "id": "tt12329538",
       "type": "series",
-      "name": "The Hills",
+      "name": "Star Trek: Strange New Worlds",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335694848/s718/the-hills.jpg",
-      "releaseInfo": "2006",
-      "description": "After high school graduation, \"Laguna Beach\" alumna Lauren sets out to live on her own in Los Angeles and work as an intern at Teen Vogue.",
+      "poster": "https://images.justwatch.com/poster/305537670/s718/star-trek-strange-new-worlds.jpg",
+      "releaseInfo": "2022",
+      "description": "A prequel to Star Trek (1966), this series follows the crew of the USS Enterprise under the command of Captain Christopher Pike.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-hills"
+          "url": "https://justwatch.com/us/tv-show/star-trek-strange-new-worlds"
+        }
+      ]
+    },
+    {
+      "id": "tt0070992",
+      "type": "series",
+      "name": "Happy Days",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/249164125/s718/happy-days.jpg",
+      "releaseInfo": "1974",
+      "description": "In Milwaukee Wisconsin, hardware store owner Howard Cunningham, his wife Marion, and their children Richard and Joanie live through the 1950s with help and guidance from lovable and almost superhuman greaser Fonzie.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/happy-days"
+        }
+      ]
+    },
+    {
+      "id": "tt28083374",
+      "type": "series",
+      "name": "Acapulco Shore",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307689571/s718/acapulco-shore.jpg",
+      "releaseInfo": "2014",
+      "description": "A reality-based look at the vapid lives of several Mexican 20-somethings and their respective friends and/or hook-ups during their stay in Acapulco for a Summer vacation.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/acapulco-shore"
         }
       ]
     }
