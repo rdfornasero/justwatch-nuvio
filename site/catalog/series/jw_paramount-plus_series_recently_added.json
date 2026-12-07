@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt0374458",
+      "id": "tt0395412",
       "type": "series",
       "name": "Survivor",
       "posterShape": "poster",
@@ -17,23 +17,7 @@
       ]
     },
     {
-      "id": "tt0758745",
-      "type": "series",
-      "name": "Friday Night Lights",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/320919752/s718/friday-night-lights.jpg",
-      "releaseInfo": "2006",
-      "description": "The trials and triumphs of life in the small town of Dillon, Texas, where high school football is everything.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/friday-night-lights"
-        }
-      ]
-    },
-    {
-      "id": "tt12329538",
+      "id": "tt12327578",
       "type": "series",
       "name": "Star Trek: Strange New Worlds",
       "posterShape": "poster",
@@ -49,34 +33,50 @@
       ]
     },
     {
-      "id": "tt0070992",
+      "id": "tt9426408",
       "type": "series",
-      "name": "Happy Days",
+      "name": "Younger",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/249164125/s718/happy-days.jpg",
-      "releaseInfo": "1974",
-      "description": "In Milwaukee Wisconsin, hardware store owner Howard Cunningham, his wife Marion, and their children Richard and Joanie live through the 1950s with help and guidance from lovable and almost superhuman greaser Fonzie.",
+      "poster": "https://images.justwatch.com/poster/9891233/s718/younger.jpg",
+      "releaseInfo": "2015",
+      "description": "Liza Miller, a suddenly single stay-at-home mother, tries to get back into the working world, only to find it’s nearly impossible to start at the bottom at 40-year old. When a chance encounter convinces her she looks younger than she is, Liza tries to pass herself off as 26 and lands a job as an assistant at Empirical Press. Now she just has to make sure no one finds out the secret only she and her best friend Maggie share.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/happy-days"
+          "url": "https://justwatch.com/us/tv-show/younger"
         }
       ]
     },
     {
-      "id": "tt28083374",
+      "id": "tt11061808",
       "type": "series",
-      "name": "Acapulco Shore",
+      "name": "Tough As Nails",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307689571/s718/acapulco-shore.jpg",
-      "releaseInfo": "2014",
-      "description": "A reality-based look at the vapid lives of several Mexican 20-somethings and their respective friends and/or hook-ups during their stay in Acapulco for a Summer vacation.",
+      "poster": "https://images.justwatch.com/poster/302444699/s718/tough-as-nails.jpg",
+      "releaseInfo": "2020",
+      "description": "Working-class Americans are tested for their strength, endurance, agility and mental toughness in challenges that take place in the real world.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/acapulco-shore"
+          "url": "https://justwatch.com/us/tv-show/tough-as-nails"
+        }
+      ]
+    },
+    {
+      "id": "tt14257126",
+      "type": "series",
+      "name": "The Challenge: All Stars",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/316021962/s718/the-challenge-all-stars.jpg",
+      "releaseInfo": "2021",
+      "description": "Challenge alumni return to complete to live together and compete in shorter stints for a cash prize.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-challenge-all-stars"
         }
       ]
     }

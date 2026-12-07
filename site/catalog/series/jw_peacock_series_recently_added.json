@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt34493866",
+      "id": "tt1830617",
       "type": "series",
       "name": "Grimm",
       "posterShape": "poster",
@@ -17,23 +17,7 @@
       ]
     },
     {
-      "id": "tt0094517",
-      "type": "series",
-      "name": "Mystery Science Theater 3000",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/311426541/s718/mystery-science-theater-3000.jpg",
-      "releaseInfo": "1989",
-      "description": "A stranded spaceship pilot captured by mad scientists survives a blitz of cheesy B movies by riffing on them with his funny robot pals.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mystery-science-theater-3000"
-        }
-      ]
-    },
-    {
-      "id": "tt4573010",
+      "id": "tt4258440",
       "type": "series",
       "name": "River",
       "posterShape": "poster",
@@ -49,39 +33,7 @@
       ]
     },
     {
-      "id": "tt0098898",
-      "type": "series",
-      "name": "Prime Suspect",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/242423828/s718/prime-suspect.jpg",
-      "releaseInfo": "1991",
-      "description": "Highly skilled Detective Inspector Jane Tennison battles to prove herself in a male dominated world.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/prime-suspect"
-        }
-      ]
-    },
-    {
-      "id": "tt0054533",
-      "type": "series",
-      "name": "The Dick Van Dyke Show",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/318831912/s718/the-dick-van-dyke-show.jpg",
-      "releaseInfo": "1961",
-      "description": "The Dick Van Dyke Show centers around the work and home life of television comedy writer Rob Petrie. The plots generally revolve around problems at work, where Rob got into various comedic jams with fellow writers Buddy Sorrell, Sally Rogers and producer Mel Cooley.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-dick-van-dyke-show"
-        }
-      ]
-    },
-    {
-      "id": "tt7616612",
+      "id": "tt0057773",
       "type": "series",
       "name": "The Munsters",
       "posterShape": "poster",
@@ -97,23 +49,39 @@
       ]
     },
     {
-      "id": "tt1117666",
+      "id": "tt0487181",
       "type": "series",
-      "name": "Lost in Austen",
+      "name": "WWE SmackDown",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/330926002/s718/lost-in-austen.jpg",
-      "releaseInfo": "2008",
-      "description": "Lost in Austen is a four-part 2008 British miniseries written by Guy Andrews, that reimagines Jane Austen's Pride and Prejudice, where a contemporary London woman, Amanda Price, swaps places with Elizabeth Bennet, finding herself in the novel's 19th-century society and disrupting the classic story. In order to get back to her own time, Amanda must set the plot right.",
+      "poster": "https://images.justwatch.com/poster/333819273/s718/wwe-smackdown.jpg",
+      "releaseInfo": "1999",
+      "description": "Superstars of World Wrestling Entertainment do battle in elaborate, long running rivalries in a weekly two-hour showdown.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/lost-in-austen"
+          "url": "https://justwatch.com/us/tv-show/wwe-smackdown"
         }
       ]
     },
     {
-      "id": "tt30222005",
+      "id": "tt38682184",
+      "type": "series",
+      "name": "The Real Housewives Ultimate Girls Trip",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348347031/s718/the-real-housewives-ultimate-girls-trip.jpg",
+      "releaseInfo": "2021",
+      "description": "Bravo universes collide as iconic Housewives from different cities come together for the ultimate girls' trip to beautiful Turks and Caicos.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-real-housewives-ultimate-girls-trip"
+        }
+      ]
+    },
+    {
+      "id": "tt26448526",
       "type": "series",
       "name": "Brilliant Minds",
       "posterShape": "poster",
@@ -125,6 +93,54 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/brilliant-minds"
+        }
+      ]
+    },
+    {
+      "id": "tt37400444",
+      "type": "series",
+      "name": "Snapped",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/321268161/s718/snapped.jpg",
+      "releaseInfo": "2004",
+      "description": "The fascinating cases of every day, seemingly average moms, wives and girlfriends accused of murder. Did they really do it? And if so, why?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/snapped"
+        }
+      ]
+    },
+    {
+      "id": "tt9311126",
+      "type": "series",
+      "name": "Killer in Plain Sight",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/320937485/s718/killer-in-plain-sight.jpg",
+      "releaseInfo": "2018",
+      "description": "[aka In Plain Sight] Disturbing cases featuring culprits who hide in plain sight, giving interviews, posting on social media and showing their faces while having blood on their hands the whole time.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/killer-in-plain-sight"
+        }
+      ]
+    },
+    {
+      "id": "tt0094574",
+      "type": "series",
+      "name": "Unsolved Mysteries",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178666561/s718/unsolved-mysteries.jpg",
+      "releaseInfo": "1988",
+      "description": "Combines four to five segments of dramatic re-enactments, interviews and updates of real human and paranormal mysteries. An audience interactive call-to-action request allowed viewers to call in with tips to help solve the cases.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/unsolved-mysteries"
         }
       ]
     }
