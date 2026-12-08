@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt0395412",
+      "id": "tt0239195",
       "type": "series",
       "name": "Survivor",
       "posterShape": "poster",
@@ -17,23 +17,55 @@
       ]
     },
     {
-      "id": "tt12327578",
+      "id": "tt38574829",
       "type": "series",
-      "name": "Star Trek: Strange New Worlds",
+      "name": "Everybody Loves Raymond",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305537670/s718/star-trek-strange-new-worlds.jpg",
-      "releaseInfo": "2022",
-      "description": "A prequel to Star Trek (1966), this series follows the crew of the USS Enterprise under the command of Captain Christopher Pike.",
+      "poster": "https://images.justwatch.com/poster/174941603/s718/everybody-loves-raymond.jpg",
+      "releaseInfo": "1996",
+      "description": "Ray Barone is a successful sportswriter living on Long Island with his wife Debra, daughter Ally, and twin sons, Geoffrey and Michael. Ray's meddling parents, Frank and Marie, and brother, Robert, live directly across the street.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/star-trek-strange-new-worlds"
+          "url": "https://justwatch.com/us/tv-show/everybody-loves-raymond"
         }
       ]
     },
     {
-      "id": "tt9426408",
+      "id": "tt6959412",
+      "type": "series",
+      "name": "MacGyver",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/312374844/s718/macgyver.jpg",
+      "releaseInfo": "1985",
+      "description": "He's everyone's favorite action hero... but he's a hero with a difference. Angus MacGyver is a secret agent whose wits are his deadliest weapon. Armed with only a knapsack filled with everyday items he picks up along the way, he improvises his way out of every peril the bad guys throw at him.\n\nMaking a bomb out of chewing gum? Fixing a speeding car's brakes... while he's riding in it? Using soda pop to cook up tear gas? That's all in a day's adventures for MacGyver. He's part Boy Scout, part genius. And all hero.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/macgyver"
+        }
+      ]
+    },
+    {
+      "id": "tt53110328",
+      "type": "series",
+      "name": "The Elite: Army Rangers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358983355/s718/the-elite-army-rangers.jpg",
+      "releaseInfo": "2026",
+      "description": "An unprecedented look inside U.S. Army Ranger School, one of the world's most demanding leadership courses. Over 62 grueling days, a class of soldiers pushes through extreme physical and mental challenges to prove they have what it takes to earn one of the military's highest honors: the coveted Ranger Tab",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-elite-army-rangers"
+        }
+      ]
+    },
+    {
+      "id": "tt3288518",
       "type": "series",
       "name": "Younger",
       "posterShape": "poster",
@@ -49,34 +81,18 @@
       ]
     },
     {
-      "id": "tt11061808",
+      "id": "tt0489598",
       "type": "series",
-      "name": "Tough As Nails",
+      "name": "The Hills",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302444699/s718/tough-as-nails.jpg",
-      "releaseInfo": "2020",
-      "description": "Working-class Americans are tested for their strength, endurance, agility and mental toughness in challenges that take place in the real world.",
+      "poster": "https://images.justwatch.com/poster/335694848/s718/the-hills.jpg",
+      "releaseInfo": "2006",
+      "description": "After high school graduation, \"Laguna Beach\" alumna Lauren sets out to live on her own in Los Angeles and work as an intern at Teen Vogue.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/tough-as-nails"
-        }
-      ]
-    },
-    {
-      "id": "tt14257126",
-      "type": "series",
-      "name": "The Challenge: All Stars",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/316021962/s718/the-challenge-all-stars.jpg",
-      "releaseInfo": "2021",
-      "description": "Challenge alumni return to complete to live together and compete in shorter stints for a cash prize.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-challenge-all-stars"
+          "url": "https://justwatch.com/us/tv-show/the-hills"
         }
       ]
     }
