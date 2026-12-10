@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt30835813",
+      "id": "tt15494650",
+      "type": "series",
+      "name": "The Penguin",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/320834237/s718/the-penguin.jpg",
+      "releaseInfo": "2024",
+      "description": "Follow Oswald \"Oz\" Cobb’s quest for control as he seeks to fill the power vacuum left by the death of Carmine Falcone, transforming from a disfigured nobody to a noted mobster in Gotham City.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-penguin"
+        }
+      ]
+    },
+    {
+      "id": "tt30835095",
       "type": "series",
       "name": "Ren Faire",
       "posterShape": "poster",
@@ -13,6 +29,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/ren-faire"
+        }
+      ]
+    },
+    {
+      "id": "tt52845870",
+      "type": "series",
+      "name": "I Want To Kill My Boss",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358230410/s718/i-want-to-kill-my-boss.jpg",
+      "releaseInfo": "2026",
+      "description": "Exploring murder cases from across the country, in which simmering resentments and personal vendettas in the workplace escalate to a lethal place.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/i-want-to-kill-my-boss"
         }
       ]
     }

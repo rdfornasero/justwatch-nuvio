@@ -1,50 +1,82 @@
 {
   "metas": [
     {
-      "id": "tt0239195",
+      "id": "tt4370492",
       "type": "series",
-      "name": "Survivor",
+      "name": "The X-Files",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354943607/s718/survivor.jpg",
-      "releaseInfo": "2000",
-      "description": "A reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars.",
+      "poster": "https://images.justwatch.com/poster/342097814/s718/the-x-files.jpg",
+      "releaseInfo": "1993",
+      "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/survivor"
+          "url": "https://justwatch.com/us/tv-show/the-x-files"
         }
       ]
     },
     {
-      "id": "tt0810788",
+      "id": "tt0452046",
       "type": "series",
-      "name": "Burn Notice",
+      "name": "Criminal Minds",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/10142358/s718/burn-notice.jpg",
-      "releaseInfo": "2007",
-      "description": "A formerly blacklisted spy uses his unique skills and training to help people in desperate situations.",
+      "poster": "https://images.justwatch.com/poster/345823915/s718/criminal-minds.jpg",
+      "releaseInfo": "2005",
+      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/burn-notice"
+          "url": "https://justwatch.com/us/tv-show/criminal-minds"
         }
       ]
     },
     {
-      "id": "tt4305162",
+      "id": "tt40712542",
       "type": "series",
-      "name": "Expedition Unknown",
+      "name": "Firefly",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305714947/s718/expedition-unknown.jpg",
-      "releaseInfo": "2015",
-      "description": "An archeologist travels around the world looking for unknown and missing artifacts from throughout time.",
+      "poster": "https://images.justwatch.com/poster/178191909/s718/firefly.jpg",
+      "releaseInfo": "2002",
+      "description": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/expedition-unknown"
+          "url": "https://justwatch.com/us/tv-show/firefly"
+        }
+      ]
+    },
+    {
+      "id": "tt38652227",
+      "type": "series",
+      "name": "The Terrors of Jordan Mendoza",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356441097/s718/the-terrors-of-jordan-mendoza.jpg",
+      "releaseInfo": "2026",
+      "description": "A very scared man navigates a barrage of absurd, terrifying, and hilarious dreamscapes, exploring fears that are both deeply personal and strikingly universal.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-terrors-of-jordan-mendoza"
+        }
+      ]
+    },
+    {
+      "id": "tt1782352",
+      "type": "series",
+      "name": "Upstairs Downstairs",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/175878704/s718/upstairs-downstairs.jpg",
+      "releaseInfo": "2010",
+      "description": "Set in 1936, the show takes viewers, old and new, back to the lavish world of Belgravia, London. A new set of occupants reside at 165 Eaton Place and viewers see how external and internal influences of the tumultuous pre-war period shape and mould the lives of this wealthy family and their servants.‬",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/upstairs-downstairs"
         }
       ]
     }

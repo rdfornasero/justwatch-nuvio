@@ -1,7 +1,39 @@
 {
   "metas": [
     {
-      "id": "tt38574829",
+      "id": "tt0452046",
+      "type": "series",
+      "name": "Criminal Minds",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/345823915/s718/criminal-minds.jpg",
+      "releaseInfo": "2005",
+      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/criminal-minds"
+        }
+      ]
+    },
+    {
+      "id": "tt40712542",
+      "type": "series",
+      "name": "Firefly",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178191909/s718/firefly.jpg",
+      "releaseInfo": "2002",
+      "description": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/firefly"
+        }
+      ]
+    },
+    {
+      "id": "tt0115167",
       "type": "series",
       "name": "Everybody Loves Raymond",
       "posterShape": "poster",
@@ -17,23 +49,71 @@
       ]
     },
     {
-      "id": "tt1610527",
+      "id": "tt43580342",
       "type": "series",
-      "name": "Workaholics",
+      "name": "Power Rangers",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/9712454/s718/workaholics.jpg",
-      "releaseInfo": "2011",
-      "description": "The misadventures of three recent college dropouts, roommates, and co-workers at a telemarketing company and their drug dealer.",
+      "poster": "https://images.justwatch.com/poster/272248864/s718/power-rangers.jpg",
+      "releaseInfo": "1993",
+      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/workaholics"
+          "url": "https://justwatch.com/us/tv-show/power-rangers"
         }
       ]
     },
     {
-      "id": "tt37237416",
+      "id": "tt4687880",
+      "type": "series",
+      "name": "Goliath",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/249913516/s718/goliath.jpg",
+      "releaseInfo": "2016",
+      "description": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman & McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/goliath"
+        }
+      ]
+    },
+    {
+      "id": "tt32368821",
+      "type": "series",
+      "name": "Nova",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/158576151/s718/nova.jpg",
+      "releaseInfo": "1974",
+      "description": "Science documentaries about various topics.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/nova"
+        }
+      ]
+    },
+    {
+      "id": "tt0047708",
+      "type": "series",
+      "name": "Alfred Hitchcock Presents",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340377008/s718/alfred-hitchcock-presents.jpg",
+      "releaseInfo": "1955",
+      "description": "A television anthology series hosted by Alfred Hitchcock featuring dramas, thrillers, and mysteries.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/alfred-hitchcock-presents"
+        }
+      ]
+    },
+    {
+      "id": "tt0086815",
       "type": "series",
       "name": "Thomas & Friends",
       "posterShape": "poster",
@@ -49,98 +129,50 @@
       ]
     },
     {
-      "id": "tt0086770",
+      "id": "tt5332206",
       "type": "series",
-      "name": "Night Court",
+      "name": "Signal",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/303011585/s718/night-court.jpg",
-      "releaseInfo": "1984",
-      "description": "An eccentric fun-loving judge presides over an urban night court and all the silliness going on there.",
+      "poster": "https://images.justwatch.com/poster/358151040/s718/signal.jpg",
+      "releaseInfo": "2016",
+      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/night-court"
+          "url": "https://justwatch.com/us/tv-show/signal"
         }
       ]
     },
     {
-      "id": "tt13634792",
+      "id": "tt0054518",
       "type": "series",
-      "name": "Mouse",
+      "name": "The Avengers",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358139513/s718/mouse-2021.jpg",
-      "releaseInfo": "2021",
-      "description": "A psychopath's ruthless serial murders have left the entire nation gripped by fear and chaos. An honest, justice-seeking rookie police officer and a veteran detective with a tragic past, face off against the killer. After their encounter with the psychopath, their lives change completely.",
+      "poster": "https://images.justwatch.com/poster/340630845/s718/the-avengers.jpg",
+      "releaseInfo": "1961",
+      "description": "A quirky spy show of the adventures of eccentrically suave British Agent John Steed and his predominantly female partners. Jonathan Steed - an urbane, proper gentleman spy - teams with various assistants throughout the series' run, including Dr. David Keel, Cathy Gale, Emma Peel and Tara King, to repeatedly save the world from diabolical schemes plotted by equally diabolical evil-doers (among them robots and man-eating monsters).",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mouse-2021"
+          "url": "https://justwatch.com/us/tv-show/the-avengers"
         }
       ]
     },
     {
-      "id": "tt8291284",
+      "id": "tt41743360",
       "type": "series",
-      "name": "The Peripheral",
+      "name": "Nine to Six",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300731732/s718/the-peripheral.jpg",
-      "releaseInfo": "2022",
-      "description": "Stuck in a small Appalachian town, a young woman’s only escape from the daily grind is playing advanced video games. She is such a good player that a company sends her a new video game system to test…but it has a surprise in store. It unlocks all of her dreams of finding a purpose, romance, and glamour in what seems like a game…but it also puts her and her family in real danger.",
+      "poster": "https://images.justwatch.com/poster/356994699/s718/nine-to-six.jpg",
+      "releaseInfo": "2026",
+      "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-peripheral"
-        }
-      ]
-    },
-    {
-      "id": "tt1079959",
-      "type": "series",
-      "name": "The Colour of Magic",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/239730018/s718/the-colour-of-magic.jpg",
-      "releaseInfo": "2008",
-      "description": "As Rincewind involuntarily becomes a guide to the naive tourist Twoflower, they find themselves forced to flee the city of Ankh-Morpork to escape a terrible fire, and begin on a journey across the Disc. Unknown to them, their journey and fate is being decided by the Gods playing a board game the whole time.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-colour-of-magic"
-        }
-      ]
-    },
-    {
-      "id": "tt30895499",
-      "type": "series",
-      "name": "Hal & Harper",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/338464625/s718/hal-and-harper.jpg",
-      "releaseInfo": "2025",
-      "description": "Hal and Harper and Dad chart the evolution of their family.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/hal-and-harper"
-        }
-      ]
-    },
-    {
-      "id": "tt0078672",
-      "type": "series",
-      "name": "Pride and Prejudice",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/353448722/s718/pride-and-prejudice-1980.jpg",
-      "releaseInfo": "1980",
-      "description": "In early 19th century England, Mr and Mrs Bennet's five unmarried daughters vie for the affections of rich and eligible Mr Bingley and his status-conscious friend, Mr Darcy, who have moved into their neighbourhood. While Bingley takes an immediate liking to eldest daughter Jane, Darcy has difficulty adapting to local society and repeatedly clashes with second-eldest Elizabeth.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/pride-and-prejudice-1980"
+          "url": "https://justwatch.com/us/tv-show/nine-to-six"
         }
       ]
     }

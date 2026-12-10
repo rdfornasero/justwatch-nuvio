@@ -1,18 +1,34 @@
 {
   "metas": [
     {
-      "id": "tt0101084",
+      "id": "tt0111893",
       "type": "series",
-      "name": "Doug",
+      "name": "The Beatles Anthology",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/158788588/s718/doug.jpg",
-      "releaseInfo": "1991",
-      "description": "Doug Funnie experiences common predicaments while attending school in his new hometown of Bluffington, Virginia.",
+      "poster": "https://images.justwatch.com/poster/339039712/s718/the-beatles-anthology.jpg",
+      "releaseInfo": "1995",
+      "description": "A documentary series on the career of The Beatles.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/doug"
+          "url": "https://justwatch.com/us/tv-show/the-beatles-anthology"
+        }
+      ]
+    },
+    {
+      "id": "tt6135682",
+      "type": "series",
+      "name": "Marvel's Spider-Man",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/67863254/s718/marvels-spider-man.jpg",
+      "releaseInfo": "2017",
+      "description": "An insecure but courageous and intelligent teen named Peter Parker, a new student of Midtown High, is bitten by a radioactive spider and given powers. He becomes a hero named Spider-Man after the death of his uncle and he must adapt to this new way of life.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/marvels-spider-man"
         }
       ]
     }

@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt14786286",
+      "id": "tt12412888",
+      "type": "movie",
+      "name": "Sonic the Hedgehog 2",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/264501885/s718/sonic-the-hedgehog-2.jpg",
+      "releaseInfo": "2022",
+      "description": "After settling in Green Hills, Sonic is eager to prove he has what it takes to be a true hero. His test comes when Dr. Robotnik returns, this time with a new partner, Knuckles, in search for an emerald that has the power to destroy civilizations. Sonic teams up with his own sidekick, Tails, and together they embark on a globe-trotting journey to find the emerald before it falls into the wrong hands.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/sonic-the-hedgehog-2"
+        }
+      ]
+    },
+    {
+      "id": "tt13433802",
       "type": "movie",
       "name": "A Quiet Place: Day One",
       "posterShape": "poster",
@@ -13,6 +29,54 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/a-quiet-place-day-one"
+        }
+      ]
+    },
+    {
+      "id": "tt18108824",
+      "type": "movie",
+      "name": "The Friend",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/327158239/s718/the-friend-2024.jpg",
+      "releaseInfo": "2025",
+      "description": "New York City writer Iris finds her comfortable, solitary life thrown into disarray after her closest friend and mentor bequeaths her a Great Dane named Apollo. The huge dog immediately creates practical problems for Iris, from furniture destruction to eviction notices, as well as more existential ones. Yet as Iris finds herself unexpectedly bonding with Apollo, she begins to come to terms with her past, and her own creative inner life.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-friend-2024"
+        }
+      ]
+    },
+    {
+      "id": "tt14371860",
+      "type": "movie",
+      "name": "Apartment 7A",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/319877183/s718/apartment-7a.jpg",
+      "releaseInfo": "2024",
+      "description": "A struggling young dancer finds herself drawn in by dark forces when a peculiar, well-connected older couple promise her a shot at fame.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/apartment-7a"
+        }
+      ]
+    },
+    {
+      "id": "tt17423664",
+      "type": "movie",
+      "name": "If",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/315756972/s718/if-2024.jpg",
+      "releaseInfo": "2024",
+      "description": "A young girl who goes through a difficult experience begins to see everyone's imaginary friends who have been left behind as their real-life friends have grown up.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/if-2024"
         }
       ]
     }
