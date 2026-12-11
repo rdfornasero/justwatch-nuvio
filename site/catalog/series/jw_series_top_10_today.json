@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "FROM",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344518661/s718/from.jpg",
-      "releaseInfo": "2022",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/from"
-        }
-      ]
-    },
-    {
       "id": "tt12324366",
       "type": "series",
       "name": "Percy Jackson and the Olympians",
@@ -42,6 +27,21 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://www.justwatch.com/us/tv-show/percy-jackson-and-the-olympians"
+        }
+      ]
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344518661/s718/from.jpg",
+      "releaseInfo": "2022",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/from"
         }
       ]
     },
@@ -91,6 +91,21 @@
       ]
     },
     {
+      "id": "tt31710249",
+      "type": "series",
+      "name": "Stick",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/332253389/s718/stick.jpg",
+      "releaseInfo": "2025",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/stick"
+        }
+      ]
+    },
+    {
       "id": "tt8014982",
       "type": "series",
       "name": "The Body",
@@ -106,36 +121,6 @@
       ]
     },
     {
-      "id": "tt4406178",
-      "type": "series",
-      "name": "The Gilded Age",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356995562/s718/the-gilded-age.jpg",
-      "releaseInfo": "2022",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/the-gilded-age"
-        }
-      ]
-    },
-    {
-      "id": "tt37433759",
-      "type": "series",
-      "name": "Trinity",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356696020/s718/trinity-2026.jpg",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/trinity-2026"
-        }
-      ]
-    },
-    {
       "id": "tt26598805",
       "type": "series",
       "name": "Nocturne",
@@ -147,6 +132,21 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://www.justwatch.com/us/tv-show/nocturne"
+        }
+      ]
+    },
+    {
+      "id": "tt36885662",
+      "type": "series",
+      "name": "Best Medicine",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/339094157/s718/best-medicine.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/best-medicine"
         }
       ]
     }

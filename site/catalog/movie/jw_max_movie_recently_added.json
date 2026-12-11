@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt0295297",
+      "id": "tt32397687",
       "type": "movie",
       "name": "Harry Potter and the Chamber of Secrets",
       "posterShape": "poster",
@@ -17,18 +17,66 @@
       ]
     },
     {
-      "id": "tt0254686",
+      "id": "tt0386792",
       "type": "movie",
-      "name": "The Piano Teacher",
+      "name": "Something the Lord Made",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/144635927/s718/the-piano-teacher.jpg",
-      "releaseInfo": "2001",
-      "description": "Erika Kohut, a sexually repressed piano teacher living with her domineering mother, meets a young man who starts romantically pursuing her.",
+      "poster": "https://images.justwatch.com/poster/334681203/s718/something-the-lord-made.jpg",
+      "releaseInfo": "2004",
+      "description": "A dramatization of the relationship between heart surgery pioneers Alfred Blalock and Vivien Thomas.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-piano-teacher"
+          "url": "https://justwatch.com/us/movie/something-the-lord-made"
+        }
+      ]
+    },
+    {
+      "id": "tt4881970",
+      "type": "movie",
+      "name": "Jurassic World: Fallen Kingdom",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/88761237/s718/jurassic-world-fallen-kingdom.jpg",
+      "releaseInfo": "2018",
+      "description": "When the island's dormant volcano begins roaring to life, Owen and Claire mount a campaign to rescue the remaining dinosaurs from this extinction-level event.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/jurassic-world-fallen-kingdom"
+        }
+      ]
+    },
+    {
+      "id": "tt1510938",
+      "type": "movie",
+      "name": "The Sunset Limited",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/167552060/s718/the-sunset-limited.jpg",
+      "releaseInfo": "2011",
+      "description": "A deeply religious black ex-con thwarts the suicide attempt of an asocial white college professor who tries to throw himself in front of an oncoming subway train, 'The Sunset Limited.' As the one attempts to connect on a rational, spiritual and emotional level, the other remains steadfast in his hard-earned despair. Locked in a philosophical debate, both passionately defend their personal credos and try to convert the other.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-sunset-limited"
+        }
+      ]
+    },
+    {
+      "id": "tt7713068",
+      "type": "movie",
+      "name": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/148192043/s718/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn.jpg",
+      "releaseInfo": "2020",
+      "description": "Harley Quinn joins forces with a singer, an assassin and a police detective to help a young girl who had a hit placed on her after she stole a rare diamond from a crime lord.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt4370492",
+      "id": "tt0106179",
       "type": "series",
       "name": "The X-Files",
       "posterShape": "poster",
@@ -17,23 +17,7 @@
       ]
     },
     {
-      "id": "tt0452046",
-      "type": "series",
-      "name": "Criminal Minds",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/345823915/s718/criminal-minds.jpg",
-      "releaseInfo": "2005",
-      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/criminal-minds"
-        }
-      ]
-    },
-    {
-      "id": "tt40712542",
+      "id": "tt0303461",
       "type": "series",
       "name": "Firefly",
       "posterShape": "poster",
@@ -49,34 +33,66 @@
       ]
     },
     {
-      "id": "tt38652227",
+      "id": "tt1467373",
       "type": "series",
-      "name": "The Terrors of Jordan Mendoza",
+      "name": "White Collar",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356441097/s718/the-terrors-of-jordan-mendoza.jpg",
-      "releaseInfo": "2026",
-      "description": "A very scared man navigates a barrage of absurd, terrifying, and hilarious dreamscapes, exploring fears that are both deeply personal and strikingly universal.",
+      "poster": "https://images.justwatch.com/poster/177881551/s718/white-collar.jpg",
+      "releaseInfo": "2009",
+      "description": "In exchange for his freedom, charming con artist Neal Caffrey provides his expertise to help straight-man FBI agent Peter Burke catch elusive white-collar criminals.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-terrors-of-jordan-mendoza"
+          "url": "https://justwatch.com/us/tv-show/white-collar"
         }
       ]
     },
     {
-      "id": "tt1782352",
+      "id": "tt13018148",
       "type": "series",
-      "name": "Upstairs Downstairs",
+      "name": "Tell Me Lies",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/175878704/s718/upstairs-downstairs.jpg",
-      "releaseInfo": "2010",
-      "description": "Set in 1936, the show takes viewers, old and new, back to the lavish world of Belgravia, London. A new set of occupants reside at 165 Eaton Place and viewers see how external and internal influences of the tumultuous pre-war period shape and mould the lives of this wealthy family and their servants.‬",
+      "poster": "https://images.justwatch.com/poster/342165583/s718/tell-me-lies.jpg",
+      "releaseInfo": "2022",
+      "description": "Lucy Albright and Stephen DeMarco quickly fall into an addictive entanglement that will permanently alter their lives and the lives of everyone around them; a tumultuous and intoxicating relationship unfolds over eight years.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/upstairs-downstairs"
+          "url": "https://justwatch.com/us/tv-show/tell-me-lies"
+        }
+      ]
+    },
+    {
+      "id": "tt2311579",
+      "type": "series",
+      "name": "Happy Endings",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/306395489/s718/happy-endings.jpg",
+      "releaseInfo": "2011",
+      "description": "A fresh and funny take on modern friendship and what one urban family will do to stay friends after the perfect couple who brought them all together break up on their wedding day. The failed wedding forces them all to question their life choices. Then there are Alex and Dave themselves, who strike a truce and must learn to live with the changes their breakup has brought.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/happy-endings"
+        }
+      ]
+    },
+    {
+      "id": "tt0162065",
+      "type": "series",
+      "name": "Angel",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/306882583/s718/angel-2001.jpg",
+      "releaseInfo": "1999",
+      "description": "The vampire Angel, cursed with a soul, moves to Los Angeles and aids people with supernatural-related problems while questing for his own redemption. A spin-off from Buffy the Vampire Slayer.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/angel-2001"
         }
       ]
     }
