@@ -1,18 +1,162 @@
 {
   "metas": [
     {
-      "id": "tt0122815",
+      "id": "tt23640964",
       "type": "series",
-      "name": "Doug",
+      "name": "Pokémon",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/158788588/s718/doug.jpg",
-      "releaseInfo": "1991",
-      "description": "Doug Funnie experiences common predicaments while attending school in his new hometown of Bluffington, Virginia.",
+      "poster": "https://images.justwatch.com/poster/245378575/s718/pokemon.jpg",
+      "releaseInfo": "1997",
+      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/doug"
+          "url": "https://justwatch.com/us/tv-show/pokemon"
+        }
+      ]
+    },
+    {
+      "id": "tt5270356",
+      "type": "series",
+      "name": "Ice Road Rescue",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/9932270/s718/ice-road-rescue.jpg",
+      "releaseInfo": "2015",
+      "description": "Reality series following a group of truck drivers in the mountain passes of Norway, some of the most dangerous roads in all of Europe.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ice-road-rescue"
+        }
+      ]
+    },
+    {
+      "id": "tt3110590",
+      "type": "series",
+      "name": "Car S.O.S.",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/201941097/s718/car-s-o-s.jpg",
+      "releaseInfo": "2013",
+      "description": "Meet car enthusiast and TV presenter Tim Shaw and master mechanic Fuzz Townshend as they join forces to rescue rusty classic vehicles from their garage prisons",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/car-s-o-s"
+        }
+      ]
+    },
+    {
+      "id": "tt10196396",
+      "type": "series",
+      "name": "JONAS L.A.",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/158158074/s718/jonas.jpg",
+      "releaseInfo": "2009",
+      "description": "Brothers Kevin, Joe and Nick Lucas are global rock stars — the band JONAS! When the trio aren't on tour, the guys live in New Jersey on Jonas Street (the inspiration for the band's name) with their parents, Tom and Sandy, and little brother Frankie. They attend Horace Mantis Academy with their childhood friend Stella Malone, who offers the boys endless style tips, and her best friend, star athlete Macy Misa.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/jonas"
+        }
+      ]
+    },
+    {
+      "id": "tt13624056",
+      "type": "series",
+      "name": "Cars on the Road",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/300732262/s718/cars-on-the-road.jpg",
+      "releaseInfo": "2022",
+      "description": "The series follows Lightning McQueen and Mater going on the road trip where they will meet new and old characters.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/cars-on-the-road"
+        }
+      ]
+    },
+    {
+      "id": "tt11998854",
+      "type": "series",
+      "name": "Disney Insider",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/242614009/s718/disney-insider.jpg",
+      "releaseInfo": "2020",
+      "description": "Peel back the curtain of The Walt Disney Company like never before. Tune in each week and go behind the movies, theme parks, destinations, music, toys, and more. Each episode offers three unique stories that capture the magical moments and heartfelt storytelling that is Disney.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/disney-insider"
+        }
+      ]
+    },
+    {
+      "id": "tt1710295",
+      "type": "series",
+      "name": "Doc McStuffins",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/200256401/s718/doc-mcstuffins.jpg",
+      "releaseInfo": "2012",
+      "description": "A young African-American girl aspires to be a doctor like her mom.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/doc-mcstuffins"
+        }
+      ]
+    },
+    {
+      "id": "tt2573338",
+      "type": "series",
+      "name": "Mighty Med",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/175495645/s718/mighty-med.jpg",
+      "releaseInfo": "2013",
+      "description": "When two comic book fanboys discover a secret hospital for superheroes, they're offered the job of a lifetime and get the chance to \"save the people who save people.\"",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/mighty-med"
+        }
+      ]
+    },
+    {
+      "id": "tt0293737",
+      "type": "series",
+      "name": "The Proud Family",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301242530/s718/the-proud-family.jpg",
+      "releaseInfo": "2001",
+      "description": "Follow the adventures and misadventures of Penny, a 14-year-old African American girl who's doing her best to navigate through the early years of teen-dom. Penny's every encounter inevitably spirals into bigger than life situations filled with hi-jinks, hilarity and heart. Her quest to balance her home, school and social lives are further complicated by friends like the sassy Dijonay, Penny's nemesis LaCienega Boulevardez, her loving, if not over-protective parents and her hip-to-the-groove-granny, Suga Mama.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-proud-family"
+        }
+      ]
+    },
+    {
+      "id": "tt14296996",
+      "type": "series",
+      "name": "The Crossover",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305280267/s718/the-crossover.jpg",
+      "releaseInfo": "2023",
+      "description": "The coming-of-age story of basketball prodigy twins Filthy (aka Josh) and JB who learn that even though they have so much that binds them together growing up is all about discovering what makes us unique.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-crossover"
         }
       ]
     }

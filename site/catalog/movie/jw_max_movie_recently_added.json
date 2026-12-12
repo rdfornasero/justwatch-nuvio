@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt32397687",
+      "id": "tt32588798",
+      "type": "movie",
+      "name": "Practical Magic 2",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354889114/s718/practical-magic-2.jpg",
+      "releaseInfo": "2026",
+      "description": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/practical-magic-2"
+        }
+      ]
+    },
+    {
+      "id": "tt0295297",
       "type": "movie",
       "name": "Harry Potter and the Chamber of Secrets",
       "posterShape": "poster",
@@ -17,23 +33,23 @@
       ]
     },
     {
-      "id": "tt0386792",
+      "id": "tt0072417",
       "type": "movie",
-      "name": "Something the Lord Made",
+      "name": "A Woman Under the Influence",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/334681203/s718/something-the-lord-made.jpg",
-      "releaseInfo": "2004",
-      "description": "A dramatization of the relationship between heart surgery pioneers Alfred Blalock and Vivien Thomas.",
+      "poster": "https://images.justwatch.com/poster/90664105/s718/a-woman-under-the-influence.jpg",
+      "releaseInfo": "1974",
+      "description": "Mabel Longhetti, desperate and lonely, is married to a Los Angeles municipal construction worker, Nick. Increasingly unstable, especially in the company of others, she craves happiness, but her extremely volatile behavior convinces Nick that she poses a danger to their family and decides to commit her to an institution for six months. Alone with a trio of kids to raise on his own, he awaits her return, which holds more than a few surprises.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/something-the-lord-made"
+          "url": "https://justwatch.com/us/movie/a-woman-under-the-influence"
         }
       ]
     },
     {
-      "id": "tt4881970",
+      "id": "tt4881806",
       "type": "movie",
       "name": "Jurassic World: Fallen Kingdom",
       "posterShape": "poster",
@@ -45,38 +61,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/jurassic-world-fallen-kingdom"
-        }
-      ]
-    },
-    {
-      "id": "tt1510938",
-      "type": "movie",
-      "name": "The Sunset Limited",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/167552060/s718/the-sunset-limited.jpg",
-      "releaseInfo": "2011",
-      "description": "A deeply religious black ex-con thwarts the suicide attempt of an asocial white college professor who tries to throw himself in front of an oncoming subway train, 'The Sunset Limited.' As the one attempts to connect on a rational, spiritual and emotional level, the other remains steadfast in his hard-earned despair. Locked in a philosophical debate, both passionately defend their personal credos and try to convert the other.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-sunset-limited"
-        }
-      ]
-    },
-    {
-      "id": "tt7713068",
-      "type": "movie",
-      "name": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/148192043/s718/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn.jpg",
-      "releaseInfo": "2020",
-      "description": "Harley Quinn joins forces with a singer, an assassin and a police detective to help a young girl who had a hit placed on her after she stole a rare diamond from a crime lord.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn"
         }
       ]
     }

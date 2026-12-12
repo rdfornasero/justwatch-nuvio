@@ -1,130 +1,82 @@
 {
   "metas": [
     {
-      "id": "tt31614143",
+      "id": "tt23640964",
       "type": "series",
-      "name": "The Murder of JonBenét Ramsey",
+      "name": "Pokémon",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358413307/s718/the-murder-of-jonbenet-ramsey.jpg",
+      "poster": "https://images.justwatch.com/poster/245378575/s718/pokemon.jpg",
+      "releaseInfo": "1997",
+      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/pokemon"
+        }
+      ]
+    },
+    {
+      "id": "tt4635282",
+      "type": "series",
+      "name": "The OA",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/114802844/s718/the-oa.jpg",
+      "releaseInfo": "2016",
+      "description": "Seven years after vanishing from her home, a young woman returns with mysterious new abilities and recruits five strangers for a secret mission.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-oa"
+        }
+      ]
+    },
+    {
+      "id": "tt10050772",
+      "type": "series",
+      "name": "I Think You Should Leave with Tim Robinson",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305617968/s718/i-think-you-should-leave-with-tim-robinson.jpg",
+      "releaseInfo": "2019",
+      "description": "A sketch show where Tim Robinson and his guests spend each segment driving someone to the point of needing--or desperately wanting--to leave.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/i-think-you-should-leave-with-tim-robinson"
+        }
+      ]
+    },
+    {
+      "id": "tt43476716",
+      "type": "series",
+      "name": "Worst Neighbor Ever",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/347513369/s718/worst-neighbor-ever.jpg",
       "releaseInfo": "2026",
-      "description": "A wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series examines their relationship, parenting, and the carefully constructed image of perfection they maintained before everything changed.",
+      "description": "This intense documentary series details true stories of neighbors gone bad, from heinous fraud schemes to senseless acts of violent retribution.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-murder-of-jonbenet-ramsey"
+          "url": "https://justwatch.com/us/tv-show/worst-neighbor-ever"
         }
       ]
     },
     {
-      "id": "tt38681839",
+      "id": "tt0198258",
       "type": "series",
-      "name": "The Riot",
+      "name": "WWE Raw",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/357160280/s718/the-riot.jpg",
-      "releaseInfo": "2026",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-riot"
-        }
-      ]
-    },
-    {
-      "id": "tt10834220",
-      "type": "series",
-      "name": "The Chestnut Man",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/247789689/s718/the-chestnut-man.jpg",
-      "releaseInfo": "2021",
-      "description": "At a grisly murder scene sits a figurine made of chestnuts. From this creepy clue, two detectives hunt a killer linked to a politician's missing child.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-chestnut-man"
-        }
-      ]
-    },
-    {
-      "id": "tt0106064",
-      "type": "series",
-      "name": "Power Rangers",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/272248864/s718/power-rangers.jpg",
+      "poster": "https://images.justwatch.com/poster/327354552/s718/wwe-raw.jpg",
       "releaseInfo": "1993",
-      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters.",
+      "description": "The superstars of World Wrestling Entertainment's \"RAW\" brand collide each and every week on WWE Monday Night.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/power-rangers"
-        }
-      ]
-    },
-    {
-      "id": "tt8962124",
-      "type": "series",
-      "name": "Emily in Paris",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340313716/s718/emily-in-paris.jpg",
-      "releaseInfo": "2020",
-      "description": "A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/emily-in-paris"
-        }
-      ]
-    },
-    {
-      "id": "tt52075430",
-      "type": "series",
-      "name": "Grifters",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356509462/s718/rauls.jpg",
-      "releaseInfo": "2026",
-      "description": "Follow the \"Tropa dos 7\" (Group of 7) — a group of young people who discover that digital scams are a quick way to change their lives — and see how they grapple with the consequences of that choice",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/rauls"
-        }
-      ]
-    },
-    {
-      "id": "tt2071645",
-      "type": "series",
-      "name": "The Following",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340568886/s718/the-following.jpg",
-      "releaseInfo": "2013",
-      "description": "A brilliant, charismatic, and psychotic serial killer communicates with other active serial killers and activates a cult of believers who follow his every command.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-following"
-        }
-      ]
-    },
-    {
-      "id": "tt27740241",
-      "type": "series",
-      "name": "The Eternaut",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/331103900/s718/the-eternaut.jpg",
-      "releaseInfo": "2025",
-      "description": "After a devastating toxic snowfall kills millions, Juan Salvo and a group of survivors in Buenos Aires must resist an invisible threat from another world.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-eternaut"
+          "url": "https://justwatch.com/us/tv-show/wwe-raw"
         }
       ]
     }

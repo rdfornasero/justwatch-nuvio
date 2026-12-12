@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt28324464",
+      "id": "tt0104431",
       "type": "movie",
       "name": "Home Alone 2: Lost in New York",
       "posterShape": "poster",
@@ -13,6 +13,86 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/home-alone-2-lost-in-new-york"
+        }
+      ]
+    },
+    {
+      "id": "tt0110527",
+      "type": "movie",
+      "name": "Miracle on 34th Street",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/180263360/s718/miracle-on-34th-street-1994.jpg",
+      "releaseInfo": "1994",
+      "description": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle—Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all—something to believe in.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/miracle-on-34th-street-1994"
+        }
+      ]
+    },
+    {
+      "id": "tt42221705",
+      "type": "movie",
+      "name": "Cardboard Wars",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354383668/s718/cardboard-wars.jpg",
+      "releaseInfo": "2026",
+      "description": "Star Wars is remade by Zach Kings' friends and family out of cardboard.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/cardboard-wars"
+        }
+      ]
+    },
+    {
+      "id": "tt53055982",
+      "type": "movie",
+      "name": "Avengers vs Doctor Doom",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/359104386/s718/avengers-vs-doctor-doom.jpg",
+      "releaseInfo": "2026",
+      "description": "Doctor Doom has captured Reed, and the Fantastic Four are ready to fight back. With the Avengers joining the battle, can they rescue their friend and stop Doom before it's too late?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/avengers-vs-doctor-doom"
+        }
+      ]
+    },
+    {
+      "id": "tt0116669",
+      "type": "movie",
+      "name": "Jack",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/247397649/s718/jack.jpg",
+      "releaseInfo": "1996",
+      "description": "Born with a rare condition that makes him age four times faster than normal, ten-year-old Jack Powell looks like a forty-year-old man. After years of homeschooling, he enters public school for the first time, eager to make friends and live like any other kid—only to discover that growing up too fast means learning some of life’s hardest lessons early.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/jack"
+        }
+      ]
+    },
+    {
+      "id": "tt0910970",
+      "type": "movie",
+      "name": "WALL·E",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/222296424/s718/wall-e.jpg",
+      "releaseInfo": "2008",
+      "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/wall-e"
         }
       ]
     }

@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt13288000",
+      "id": "tt15446248",
+      "type": "movie",
+      "name": "It's the Great Pumpkin, Charlie Brown",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/215300138/s718/its-the-great-pumpkin-charlie-brown.jpg",
+      "releaseInfo": "1966",
+      "description": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/its-the-great-pumpkin-charlie-brown"
+        }
+      ]
+    },
+    {
+      "id": "tt13287846",
       "type": "movie",
       "name": "Napoleon",
       "posterShape": "poster",
