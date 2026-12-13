@@ -16,6 +16,21 @@
       ]
     },
     {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344518661/s718/from.jpg",
+      "releaseInfo": "2022",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/from"
+        }
+      ]
+    },
+    {
       "id": "tt26598805",
       "type": "series",
       "name": "Nocturne",
@@ -46,21 +61,6 @@
       ]
     },
     {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "FROM",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344518661/s718/from.jpg",
-      "releaseInfo": "2022",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/from"
-        }
-      ]
-    },
-    {
       "id": "tt2044056",
       "type": "series",
       "name": "The Story of Film: An Odyssey",
@@ -72,6 +72,21 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey"
+        }
+      ]
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/349873010/s718/12-12-12.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/12-12-12"
         }
       ]
     },
@@ -91,17 +106,17 @@
       ]
     },
     {
-      "id": "tt31614143",
+      "id": "tt15203646",
       "type": "series",
-      "name": "The Murder of JonBenét Ramsey",
+      "name": "Bad Monkey",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358413307/s718/the-murder-of-jonbenet-ramsey.jpg",
-      "releaseInfo": "2026",
+      "poster": "https://images.justwatch.com/poster/338524770/s718/bad-monkey.jpg",
+      "releaseInfo": "2024",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/the-murder-of-jonbenet-ramsey"
+          "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
         }
       ]
     },
@@ -121,32 +136,17 @@
       ]
     },
     {
-      "id": "tt15203646",
+      "id": "tt11041332",
       "type": "series",
-      "name": "Bad Monkey",
+      "name": "Yellowjackets",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/338524770/s718/bad-monkey.jpg",
-      "releaseInfo": "2024",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
-        }
-      ]
-    },
-    {
-      "id": "tt14218830",
-      "type": "series",
-      "name": "Abbott Elementary",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/337910033/s718/abbott-elementary.jpg",
+      "poster": "https://images.justwatch.com/poster/326089463/s718/yellowjackets.jpg",
       "releaseInfo": "2021",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/abbott-elementary"
+          "url": "https://www.justwatch.com/us/tv-show/yellowjackets"
         }
       ]
     }
