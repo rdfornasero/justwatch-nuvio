@@ -647,7 +647,7 @@
       "posterShape": "poster",
       "poster": "https://images.justwatch.com/poster/240241908/s718/the-muppet-christmas-carol.jpg",
       "releaseInfo": "1992",
-      "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale of Ebenezer Scrooge, miser extraordinaire. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
+      "description": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
       "links": [
         {
           "name": "JustWatch",
@@ -881,22 +881,6 @@
       ]
     },
     {
-      "id": "tt13087796",
-      "type": "movie",
-      "name": "I'm Your Man",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/245245233/s718/im-your-man-2021.jpg",
-      "releaseInfo": "2021",
-      "description": "Alma is a scientist coerced into participating in an extraordinary study in order to obtain research funds for her work. For three weeks, she has to live with a humanoid robot tailored to her character and needs, whose artificial intelligence is designed to be the perfect life partner for her. Enter Tom, a machine in human form in a class of its own, created solely to make her happy.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/im-your-man-2021"
-        }
-      ]
-    },
-    {
       "id": "tt0013442",
       "type": "movie",
       "name": "Nosferatu",
@@ -909,6 +893,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/nosferatu"
+        }
+      ]
+    },
+    {
+      "id": "tt13087796",
+      "type": "movie",
+      "name": "I'm Your Man",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/245245233/s718/im-your-man-2021.jpg",
+      "releaseInfo": "2021",
+      "description": "Alma is a scientist coerced into participating in an extraordinary study in order to obtain research funds for her work. For three weeks, she has to live with a humanoid robot tailored to her character and needs, whose artificial intelligence is designed to be the perfect life partner for her. Enter Tom, a machine in human form in a class of its own, created solely to make her happy.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/im-your-man-2021"
         }
       ]
     },
@@ -935,7 +935,7 @@
       "posterShape": "poster",
       "poster": "https://images.justwatch.com/poster/356880686/s718/the-debut-2026.jpg",
       "releaseInfo": "2026",
-      "description": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
       "links": [
         {
           "name": "JustWatch",
@@ -1217,22 +1217,6 @@
       ]
     },
     {
-      "id": "tt23289160",
-      "type": "movie",
-      "name": "Godzilla Minus One",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/313783206/s718/godzilla-minus-one.jpg",
-      "releaseInfo": "2023",
-      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/godzilla-minus-one"
-        }
-      ]
-    },
-    {
       "id": "tt36482679",
       "type": "movie",
       "name": "The Only Living Pickpocket in New York",
@@ -1245,6 +1229,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/the-only-living-pickpocket-in-new-york"
+        }
+      ]
+    },
+    {
+      "id": "tt23289160",
+      "type": "movie",
+      "name": "Godzilla Minus One",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/313783206/s718/godzilla-minus-one.jpg",
+      "releaseInfo": "2023",
+      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/godzilla-minus-one"
         }
       ]
     },
