@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt23112594",
-      "type": "series",
-      "name": "VisionQuest",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348281318/s718/visionquest-1.jpg",
-      "releaseInfo": "2026",
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/visionquest-1"
-        }
-      ]
-    },
-    {
       "id": "tt11691774",
       "type": "series",
       "name": "Only Murders in the Building",
@@ -29,6 +13,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/only-murders-in-the-building"
+        }
+      ]
+    },
+    {
+      "id": "tt23112594",
+      "type": "series",
+      "name": "VisionQuest",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348281318/s718/visionquest-1.jpg",
+      "releaseInfo": "2026",
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/visionquest-1"
         }
       ]
     },
@@ -113,22 +113,6 @@
       ]
     },
     {
-      "id": "tt23640964",
-      "type": "series",
-      "name": "Pokémon",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/245378575/s718/pokemon.jpg",
-      "releaseInfo": "1997",
-      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/pokemon"
-        }
-      ]
-    },
-    {
       "id": "tt9140554",
       "type": "series",
       "name": "Loki",
@@ -141,6 +125,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/loki"
+        }
+      ]
+    },
+    {
+      "id": "tt23640964",
+      "type": "series",
+      "name": "Pokémon",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/245378575/s718/pokemon.jpg",
+      "releaseInfo": "1997",
+      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/pokemon"
         }
       ]
     },
@@ -177,22 +177,6 @@
       ]
     },
     {
-      "id": "tt15571732",
-      "type": "series",
-      "name": "Agatha All Along",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/321682628/s718/agatha-house-of-harkness.jpg",
-      "releaseInfo": "2024",
-      "description": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/agatha-house-of-harkness"
-        }
-      ]
-    },
-    {
       "id": "tt9253284",
       "type": "series",
       "name": "Andor",
@@ -209,18 +193,18 @@
       ]
     },
     {
-      "id": "tt5675620",
+      "id": "tt15571732",
       "type": "series",
-      "name": "Marvel's The Punisher",
+      "name": "Agatha All Along",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/272744917/s718/marvels-the-punisher.jpg",
-      "releaseInfo": "2017",
-      "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+      "poster": "https://images.justwatch.com/poster/321682628/s718/agatha-house-of-harkness.jpg",
+      "releaseInfo": "2024",
+      "description": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/marvels-the-punisher"
+          "url": "https://justwatch.com/us/tv-show/agatha-house-of-harkness"
         }
       ]
     },
@@ -237,6 +221,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/scrubs"
+        }
+      ]
+    },
+    {
+      "id": "tt5675620",
+      "type": "series",
+      "name": "Marvel's The Punisher",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/272744917/s718/marvels-the-punisher.jpg",
+      "releaseInfo": "2017",
+      "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/marvels-the-punisher"
         }
       ]
     },
@@ -289,6 +289,22 @@
       ]
     },
     {
+      "id": "tt0410975",
+      "type": "series",
+      "name": "Desperate Housewives",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/242812769/s718/desperate-housewives.jpg",
+      "releaseInfo": "2004",
+      "description": "Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/desperate-housewives"
+        }
+      ]
+    },
+    {
       "id": "tt18923754",
       "type": "series",
       "name": "Daredevil: Born Again",
@@ -321,18 +337,18 @@
       ]
     },
     {
-      "id": "tt0410975",
+      "id": "tt16026746",
       "type": "series",
-      "name": "Desperate Housewives",
+      "name": "X-Men '97",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/242812769/s718/desperate-housewives.jpg",
-      "releaseInfo": "2004",
-      "description": "Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
+      "poster": "https://images.justwatch.com/poster/348484453/s718/x-men-97.jpg",
+      "releaseInfo": "2024",
+      "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/desperate-housewives"
+          "url": "https://justwatch.com/us/tv-show/x-men-97"
         }
       ]
     },
@@ -349,22 +365,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/glee"
-        }
-      ]
-    },
-    {
-      "id": "tt16026746",
-      "type": "series",
-      "name": "X-Men '97",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348484453/s718/x-men-97.jpg",
-      "releaseInfo": "2024",
-      "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/x-men-97"
         }
       ]
     },
@@ -401,6 +401,22 @@
       ]
     },
     {
+      "id": "tt0756583",
+      "type": "series",
+      "name": "Project Runway",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
+      "releaseInfo": "2004",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/project-runway"
+        }
+      ]
+    },
+    {
       "id": "tt8111088",
       "type": "series",
       "name": "The Mandalorian",
@@ -413,22 +429,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-mandalorian"
-        }
-      ]
-    },
-    {
-      "id": "tt0437741",
-      "type": "series",
-      "name": "Project Runway",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
-      "releaseInfo": "2004",
-      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/project-runway"
         }
       ]
     },
@@ -589,6 +589,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/shifting-gears"
+        }
+      ]
+    },
+    {
+      "id": "tt16027074",
+      "type": "series",
+      "name": "Your Friendly Neighborhood Spider-Man",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/323465311/s718/spider-man-freshman-year.jpg",
+      "releaseInfo": "2025",
+      "description": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/spider-man-freshman-year"
         }
       ]
     },
@@ -1025,22 +1041,6 @@
       ]
     },
     {
-      "id": "tt0103477",
-      "type": "series",
-      "name": "The Little Mermaid",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/301258530/s718/the-little-mermaid.jpg",
-      "releaseInfo": "1992",
-      "description": "Disney's The Little Mermaid is an American animated television series produced by Walt Disney Television Animation based on the 1989 Disney film of the same name. It features the adventures of Ariel as a mermaid prior to the events of the film. This series is the first Disney television series to be spun off from a major animated film. Some of the voice actors of the film reprise their roles in the series, among them Jodi Benson as Ariel, Samuel E. Wright as Sebastian, Kenneth Mars as King Triton, and Pat Carroll as Ursula.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-little-mermaid"
-        }
-      ]
-    },
-    {
       "id": "tt3394574",
       "type": "series",
       "name": "The Great Christmas Light Fight",
@@ -1053,6 +1053,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-great-christmas-light-fight"
+        }
+      ]
+    },
+    {
+      "id": "tt0103477",
+      "type": "series",
+      "name": "The Little Mermaid",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301258530/s718/the-little-mermaid.jpg",
+      "releaseInfo": "1992",
+      "description": "Disney's The Little Mermaid is an American animated television series produced by Walt Disney Television Animation based on the 1989 Disney film of the same name. It features the adventures of Ariel as a mermaid prior to the events of the film. This series is the first Disney television series to be spun off from a major animated film. Some of the voice actors of the film reprise their roles in the series, among them Jodi Benson as Ariel, Samuel E. Wright as Sebastian, Kenneth Mars as King Triton, and Pat Carroll as Ursula.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-little-mermaid"
         }
       ]
     },
@@ -1153,7 +1169,7 @@
       ]
     },
     {
-      "id": "tt39150449",
+      "id": "tt0111893",
       "type": "series",
       "name": "The Beatles Anthology",
       "posterShape": "poster",
@@ -1409,22 +1425,6 @@
       ]
     },
     {
-      "id": "tt12597878",
-      "type": "series",
-      "name": "To Catch a Smuggler",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300732587/s718/to-catch-a-smuggler.jpg",
-      "releaseInfo": "2020",
-      "description": "Millions enter the US through airports each year, and hid amongst them are a stream of contraband ill intentions. Defending our borders are the vigilant men and women of the Department of Homeland Security, whose agencies make up a three-tiered defense of America’s airports. DHS will stop at nothing to catch a smuggler.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/to-catch-a-smuggler"
-        }
-      ]
-    },
-    {
       "id": "tt31613279",
       "type": "series",
       "name": "The Twisted Tale of Amanda Knox",
@@ -1437,6 +1437,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-twisted-tale-of-amanda-knox"
+        }
+      ]
+    },
+    {
+      "id": "tt12597878",
+      "type": "series",
+      "name": "To Catch a Smuggler",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/300732587/s718/to-catch-a-smuggler.jpg",
+      "releaseInfo": "2020",
+      "description": "Millions enter the US through airports each year, and hid amongst them are a stream of contraband ill intentions. Defending our borders are the vigilant men and women of the Department of Homeland Security, whose agencies make up a three-tiered defense of America’s airports. DHS will stop at nothing to catch a smuggler.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/to-catch-a-smuggler"
         }
       ]
     },
@@ -1521,22 +1537,6 @@
       ]
     },
     {
-      "id": "tt3475734",
-      "type": "series",
-      "name": "Marvel's Agent Carter",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/177843920/s718/marvels-agent-carter.jpg",
-      "releaseInfo": "2015",
-      "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/marvels-agent-carter"
-        }
-      ]
-    },
-    {
       "id": "tt41880577",
       "type": "series",
       "name": "Locker Diaries: Descendants",
@@ -1549,6 +1549,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/locker-diaries-descendants"
+        }
+      ]
+    },
+    {
+      "id": "tt3475734",
+      "type": "series",
+      "name": "Marvel's Agent Carter",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/177843920/s718/marvels-agent-carter.jpg",
+      "releaseInfo": "2015",
+      "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/marvels-agent-carter"
         }
       ]
     },
@@ -1617,22 +1633,6 @@
       ]
     },
     {
-      "id": "tt15675338",
-      "type": "series",
-      "name": "Selenkay",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/321469967/s718/selenkay.jpg",
-      "releaseInfo": "2024",
-      "description": "A 16-year-old girl discovers she possesses supernatural water abilities after moving to a village, connecting with a mysterious boy despite her family's objections, unraveling secrets about herself and her worldview as their bond deepens.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/selenkay"
-        }
-      ]
-    },
-    {
       "id": "tt12682076",
       "type": "series",
       "name": "The Wonder Years",
@@ -1665,22 +1665,6 @@
       ]
     },
     {
-      "id": "tt2964642",
-      "type": "series",
-      "name": "Life Below Zero",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/258564268/s718/life-below-zero.jpg",
-      "releaseInfo": "2013",
-      "description": "Viewers go deep into an Alaskan winter to meet six tough and resilient residents as they try to stay one step ahead of storms and man-eating beasts to make it through to spring. The closest neighbor to Sue Aikens is more than 300 miles away. Eric Salitan subsists solely on what he hunts and forages. Chip and Agnes Hailstone catch fish for currency in bartering for supplies, and Andy and Kate Bassich use their pack of sled dogs for transportation.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/life-below-zero"
-        }
-      ]
-    },
-    {
       "id": "tt0092345",
       "type": "series",
       "name": "DuckTales",
@@ -1697,18 +1681,34 @@
       ]
     },
     {
-      "id": "tt21057046",
+      "id": "tt15675338",
       "type": "series",
-      "name": "The Doomies",
+      "name": "Selenkay",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348296844/s718/the-doomies.jpg",
-      "releaseInfo": "2026",
-      "description": "Follows best friends Bobby and Romy who open up a gateway to another world by mistake, turning their coastal town into a hotspot for horrifying creatures of doom, and must battle with both literal and inner monsters.",
+      "poster": "https://images.justwatch.com/poster/321469967/s718/selenkay.jpg",
+      "releaseInfo": "2024",
+      "description": "A 16-year-old girl discovers she possesses supernatural water abilities after moving to a village, connecting with a mysterious boy despite her family's objections, unraveling secrets about herself and her worldview as their bond deepens.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-doomies"
+          "url": "https://justwatch.com/us/tv-show/selenkay"
+        }
+      ]
+    },
+    {
+      "id": "tt2964642",
+      "type": "series",
+      "name": "Life Below Zero",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/258564268/s718/life-below-zero.jpg",
+      "releaseInfo": "2013",
+      "description": "Viewers go deep into an Alaskan winter to meet six tough and resilient residents as they try to stay one step ahead of storms and man-eating beasts to make it through to spring. The closest neighbor to Sue Aikens is more than 300 miles away. Eric Salitan subsists solely on what he hunts and forages. Chip and Agnes Hailstone catch fish for currency in bartering for supplies, and Andy and Kate Bassich use their pack of sled dogs for transportation.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/life-below-zero"
         }
       ]
     },
@@ -1741,6 +1741,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/pixar-popcorn"
+        }
+      ]
+    },
+    {
+      "id": "tt21057046",
+      "type": "series",
+      "name": "The Doomies",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348296844/s718/the-doomies.jpg",
+      "releaseInfo": "2026",
+      "description": "Follows best friends Bobby and Romy who open up a gateway to another world by mistake, turning their coastal town into a hotspot for horrifying creatures of doom, and must battle with both literal and inner monsters.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-doomies"
         }
       ]
     },
@@ -1793,22 +1809,6 @@
       ]
     },
     {
-      "id": "tt16027014",
-      "type": "series",
-      "name": "Marvel Zombies",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/337756663/s718/marvel-zombies.jpg",
-      "releaseInfo": "2025",
-      "description": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/marvel-zombies"
-        }
-      ]
-    },
-    {
       "id": "tt26351129",
       "type": "series",
       "name": "Secrets of the Elephants",
@@ -1821,6 +1821,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/secrets-of-the-elephants"
+        }
+      ]
+    },
+    {
+      "id": "tt16027014",
+      "type": "series",
+      "name": "Marvel Zombies",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/337756663/s718/marvel-zombies.jpg",
+      "releaseInfo": "2025",
+      "description": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/marvel-zombies"
         }
       ]
     },
@@ -1857,22 +1873,6 @@
       ]
     },
     {
-      "id": "tt21056976",
-      "type": "series",
-      "name": "Dragon Striker",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/345563182/s718/dragon-striker.jpg",
-      "releaseInfo": "2026",
-      "description": "Follows Key, a twelve-year-old farm boy who discovers he may be the legendary \"Dragon Striker\", and joins a team of underdogs to take on the school champions, while fighting to prevent an ancient evil from resurfacing.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/dragon-striker"
-        }
-      ]
-    },
-    {
       "id": "tt12262202",
       "type": "series",
       "name": "The Acolyte",
@@ -1901,6 +1901,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/we-call-it-imagineering"
+        }
+      ]
+    },
+    {
+      "id": "tt21056976",
+      "type": "series",
+      "name": "Dragon Striker",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/345563182/s718/dragon-striker.jpg",
+      "releaseInfo": "2026",
+      "description": "Follows Key, a twelve-year-old farm boy who discovers he may be the legendary \"Dragon Striker\", and joins a team of underdogs to take on the school champions, while fighting to prevent an ancient evil from resurfacing.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/dragon-striker"
         }
       ]
     },
@@ -1985,22 +2001,6 @@
       ]
     },
     {
-      "id": "tt0101076",
-      "type": "series",
-      "name": "Darkwing Duck",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307438338/s718/darkwing-duck.jpg",
-      "releaseInfo": "1991",
-      "description": "The adventures of superhero Darkwing Duck, aided by his sidekick Launchpad McQuack. In his secret identity of Drake Mallard, he lives in a suburban house with his adopted daughter Gosalyn, next door to the bafflingly dim-witted Muddlefoot family. A spin-off of DuckTales.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/darkwing-duck"
-        }
-      ]
-    },
-    {
       "id": "tt10857164",
       "type": "series",
       "name": "Ms. Marvel",
@@ -2013,6 +2013,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/ms-marvel"
+        }
+      ]
+    },
+    {
+      "id": "tt0101076",
+      "type": "series",
+      "name": "Darkwing Duck",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307438338/s718/darkwing-duck.jpg",
+      "releaseInfo": "1991",
+      "description": "The adventures of superhero Darkwing Duck, aided by his sidekick Launchpad McQuack. In his secret identity of Drake Mallard, he lives in a suburban house with his adopted daughter Gosalyn, next door to the bafflingly dim-witted Muddlefoot family. A spin-off of DuckTales.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/darkwing-duck"
         }
       ]
     },
@@ -2145,22 +2161,6 @@
       ]
     },
     {
-      "id": "tt0805669",
-      "type": "series",
-      "name": "Ugly Betty",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/241512940/s718/ugly-betty.jpg",
-      "releaseInfo": "2006",
-      "description": "Wannabe writer Betty Suarez is a plain girl from Queens, who is smart, hardworking and savvy but lacks a fashionable sense of style. When publishing mogul Bradford Meade puts his son Daniel in charge of Mode magazine, he hires Betty to be Daniel's new assistant -- mostly because he knows that she may be the only woman in Manhattan with whom the younger man won't sleep.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/ugly-betty"
-        }
-      ]
-    },
-    {
       "id": "tt15090858",
       "type": "series",
       "name": "Journey to the Center of the Earth",
@@ -2177,18 +2177,18 @@
       ]
     },
     {
-      "id": "tt16027074",
+      "id": "tt0805669",
       "type": "series",
-      "name": "Your Friendly Neighborhood Spider-Man",
+      "name": "Ugly Betty",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/323465311/s718/spider-man-freshman-year.jpg",
-      "releaseInfo": "2025",
-      "description": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+      "poster": "https://images.justwatch.com/poster/241512940/s718/ugly-betty.jpg",
+      "releaseInfo": "2006",
+      "description": "Wannabe writer Betty Suarez is a plain girl from Queens, who is smart, hardworking and savvy but lacks a fashionable sense of style. When publishing mogul Bradford Meade puts his son Daniel in charge of Mode magazine, he hires Betty to be Daniel's new assistant -- mostly because he knows that she may be the only woman in Manhattan with whom the younger man won't sleep.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/spider-man-freshman-year"
+          "url": "https://justwatch.com/us/tv-show/ugly-betty"
         }
       ]
     },
@@ -2289,22 +2289,6 @@
       ]
     },
     {
-      "id": "tt8510382",
-      "type": "series",
-      "name": "High School Musical: The Musical: The Series",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/296656638/s718/high-school-musical-the-musical-the-series.jpg",
-      "releaseInfo": "2019",
-      "description": "A group of East High students countdown to the opening night of their school’s first-ever production of “High School Musical.” Showmances blossom; friendships are tested while new ones are made; rivalries flare and lives are changed forever as these young people discover the transformative power that only a high school drama club can provide.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/high-school-musical-the-musical-the-series"
-        }
-      ]
-    },
-    {
       "id": "tt8050740",
       "type": "series",
       "name": "Amphibia",
@@ -2333,6 +2317,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/ed-sheeran-the-sum-of-it-all"
+        }
+      ]
+    },
+    {
+      "id": "tt8510382",
+      "type": "series",
+      "name": "High School Musical: The Musical: The Series",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/296656638/s718/high-school-musical-the-musical-the-series.jpg",
+      "releaseInfo": "2019",
+      "description": "A group of East High students countdown to the opening night of their school’s first-ever production of “High School Musical.” Showmances blossom; friendships are tested while new ones are made; rivalries flare and lives are changed forever as these young people discover the transformative power that only a high school drama club can provide.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/high-school-musical-the-musical-the-series"
         }
       ]
     },
@@ -2609,22 +2609,6 @@
       ]
     },
     {
-      "id": "tt18069838",
-      "type": "series",
-      "name": "Rennervations",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305200248/s718/rennervations.jpg",
-      "releaseInfo": "2023",
-      "description": "This four-part series embraces Jeremy Renner's lifelong passion for giving back to communities around the world by reimagining unique purpose-built vehicles to meet a community’s needs.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/rennervations"
-        }
-      ]
-    },
-    {
       "id": "tt13622956",
       "type": "series",
       "name": "Zootopia+",
@@ -2653,6 +2637,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/electric-bloom"
+        }
+      ]
+    },
+    {
+      "id": "tt18069838",
+      "type": "series",
+      "name": "Rennervations",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305200248/s718/rennervations.jpg",
+      "releaseInfo": "2023",
+      "description": "This four-part series embraces Jeremy Renner's lifelong passion for giving back to communities around the world by reimagining unique purpose-built vehicles to meet a community’s needs.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/rennervations"
         }
       ]
     },
@@ -2705,22 +2705,6 @@
       ]
     },
     {
-      "id": "tt2044128",
-      "type": "series",
-      "name": "Bref.",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/139079656/s718/bref.jpg",
-      "releaseInfo": "2011",
-      "description": "A lost thirty-something shares his struggles, from failed relationships to boring jobs and pointless nights out. Stuck in his routine at first, he slowly evolves, searching for meaning in his life. In short, he's just trying to live.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/bref"
-        }
-      ]
-    },
-    {
       "id": "tt5195114",
       "type": "series",
       "name": "Andi Mack",
@@ -2733,6 +2717,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/andi-mack"
+        }
+      ]
+    },
+    {
+      "id": "tt2044128",
+      "type": "series",
+      "name": "Bref.",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/139079656/s718/bref.jpg",
+      "releaseInfo": "2011",
+      "description": "A lost thirty-something shares his struggles, from failed relationships to boring jobs and pointless nights out. Stuck in his routine at first, he slowly evolves, searching for meaning in his life. In short, he's just trying to live.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/bref"
         }
       ]
     },
@@ -2913,22 +2913,6 @@
       ]
     },
     {
-      "id": "tt13623772",
-      "type": "series",
-      "name": "Iwájú",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/323302690/s718/iwaju.jpg",
-      "releaseInfo": "2024",
-      "description": "A comic-style animated sci-fi series set in Lagos that explores themes of class, innocence and challenging the status quo.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/iwaju"
-        }
-      ]
-    },
-    {
       "id": "tt0364774",
       "type": "series",
       "name": "Lilo & Stitch: The Series",
@@ -2941,6 +2925,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/lilo-and-stitch-the-series"
+        }
+      ]
+    },
+    {
+      "id": "tt13623772",
+      "type": "series",
+      "name": "Iwájú",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/323302690/s718/iwaju.jpg",
+      "releaseInfo": "2024",
+      "description": "A comic-style animated sci-fi series set in Lagos that explores themes of class, innocence and challenging the status quo.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/iwaju"
         }
       ]
     },
@@ -3377,22 +3377,6 @@
       ]
     },
     {
-      "id": "tt1734568",
-      "type": "series",
-      "name": "Ancient X-Files",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/247043290/s718/ancient-x-files.jpg",
-      "releaseInfo": "2010",
-      "description": "Ancient X Files travels around the world to solve some intriguing riddles. Each story is a piece of detective work by an expert trying to make sense of some puzzling ancient artefact, to find the truth behind some extraordinary legend, to discover the origins of a bizarre myth or to establish the authenticity of a venerated religious relic. This series explores the bits of archaeology and history which seem to defy explanation.\n\nOur experts are following chains of clues and putting theories to the test, in an effort to explain the unexplained. Ancient X Files investigates claims about the whereabouts of the lost Ark of the Covenant; attempts to establish the authenticity of a cup some believe to be the Holy Grail; tries to de-code the mysterious Phaistos disc; investigates a cloth which is believed to carry traces of the DNA of Jesus Christ; and deciphers an encrypted book of alchemy written by the great Sir Isaac Newton.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/ancient-x-files"
-        }
-      ]
-    },
-    {
       "id": "tt0278866",
       "type": "series",
       "name": "Kim Possible",
@@ -3405,6 +3389,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/kim-possible"
+        }
+      ]
+    },
+    {
+      "id": "tt1734568",
+      "type": "series",
+      "name": "Ancient X-Files",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/247043290/s718/ancient-x-files.jpg",
+      "releaseInfo": "2010",
+      "description": "Ancient X Files travels around the world to solve some intriguing riddles. Each story is a piece of detective work by an expert trying to make sense of some puzzling ancient artefact, to find the truth behind some extraordinary legend, to discover the origins of a bizarre myth or to establish the authenticity of a venerated religious relic. This series explores the bits of archaeology and history which seem to defy explanation.\n\nOur experts are following chains of clues and putting theories to the test, in an effort to explain the unexplained. Ancient X Files investigates claims about the whereabouts of the lost Ark of the Covenant; attempts to establish the authenticity of a cup some believe to be the Holy Grail; tries to de-code the mysterious Phaistos disc; investigates a cloth which is believed to carry traces of the DNA of Jesus Christ; and deciphers an encrypted book of alchemy written by the great Sir Isaac Newton.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ancient-x-files"
         }
       ]
     },
@@ -3437,22 +3437,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-mickey-mouse-club"
-        }
-      ]
-    },
-    {
-      "id": "tt15118926",
-      "type": "series",
-      "name": "Disney Presents Goofy in How to Stay at Home",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/249537133/s718/how-to-stay-at-home.jpg",
-      "releaseInfo": "2021",
-      "description": "Leave it to Goofy to find the fun in staying home!",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/how-to-stay-at-home"
         }
       ]
     },
@@ -3501,6 +3485,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/austin-and-ally"
+        }
+      ]
+    },
+    {
+      "id": "tt15118926",
+      "type": "series",
+      "name": "Disney Presents Goofy in How to Stay at Home",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/249537133/s718/how-to-stay-at-home.jpg",
+      "releaseInfo": "2021",
+      "description": "Leave it to Goofy to find the fun in staying home!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/how-to-stay-at-home"
         }
       ]
     },
@@ -3745,22 +3745,6 @@
       ]
     },
     {
-      "id": "tt14296996",
-      "type": "series",
-      "name": "The Crossover",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305280267/s718/the-crossover.jpg",
-      "releaseInfo": "2023",
-      "description": "The coming-of-age story of basketball prodigy twins Filthy (aka Josh) and JB who learn that even though they have so much that binds them together growing up is all about discovering what makes us unique.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-crossover"
-        }
-      ]
-    },
-    {
       "id": "tt1181917",
       "type": "series",
       "name": "The Suite Life on Deck",
@@ -3773,6 +3757,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/the-suite-life-on-deck"
+        }
+      ]
+    },
+    {
+      "id": "tt14296996",
+      "type": "series",
+      "name": "The Crossover",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305280267/s718/the-crossover.jpg",
+      "releaseInfo": "2023",
+      "description": "The coming-of-age story of basketball prodigy twins Filthy (aka Josh) and JB who learn that even though they have so much that binds them together growing up is all about discovering what makes us unique.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-crossover"
         }
       ]
     },
@@ -3793,22 +3793,6 @@
       ]
     },
     {
-      "id": "tt33306528",
-      "type": "series",
-      "name": "Witches: Truth Behind the Trials",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/321283080/s718/witches-truth-behind-the-trials.jpg",
-      "releaseInfo": "2024",
-      "description": "Six-part series recreating witch trials from Germany, Scotland, England, Sweden, USA, and Ireland through expert analysis. Explores reasons behind deaths and injustices, bringing events to life.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/witches-truth-behind-the-trials"
-        }
-      ]
-    },
-    {
       "id": "tt29538806",
       "type": "series",
       "name": "Photographer",
@@ -3821,6 +3805,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/photographer"
+        }
+      ]
+    },
+    {
+      "id": "tt33306528",
+      "type": "series",
+      "name": "Witches: Truth Behind the Trials",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/321283080/s718/witches-truth-behind-the-trials.jpg",
+      "releaseInfo": "2024",
+      "description": "Six-part series recreating witch trials from Germany, Scotland, England, Sweden, USA, and Ireland through expert analysis. Explores reasons behind deaths and injustices, bringing events to life.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/witches-truth-behind-the-trials"
         }
       ]
     },
@@ -3873,18 +3873,18 @@
       ]
     },
     {
-      "id": "tt28550655",
+      "id": "tt0429305",
       "type": "series",
-      "name": "Animals Up Close with Bertie Gregory",
+      "name": "American Dragon: Jake Long",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307668669/s718/animals-up-close-with-bertie-gregory.jpg",
-      "releaseInfo": "2023",
-      "description": "Bertie Gregory travels the world to show animals' lives like never before.",
+      "poster": "https://images.justwatch.com/poster/356260888/s718/american-dragon-jake-long.jpg",
+      "releaseInfo": "2005",
+      "description": "American Dragon is a coming of age comedy-action series about Jake Long, a 13-year-old Asian-American boy who strives to find balance in his life as a skateboard-grinding, New York 'tween while learning to master his mystical powers (in his secret identity) as the American Dragon, the protector and guardian of all magical creatures secretly living amidst the human world.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/animals-up-close-with-bertie-gregory"
+          "url": "https://justwatch.com/us/tv-show/american-dragon-jake-long"
         }
       ]
     }
