@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt38574829",
+      "id": "tt0115167",
       "type": "series",
       "name": "Everybody Loves Raymond",
       "posterShape": "poster",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "id": "tt52448063",
+      "id": "tt15715850",
       "type": "series",
       "name": "The Greatest",
       "posterShape": "poster",
@@ -33,18 +33,98 @@
       ]
     },
     {
-      "id": "tt0386950",
+      "id": "tt0437741",
       "type": "series",
-      "name": "Air Crash Investigation",
+      "name": "Project Runway",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300629746/s718/air-disasters.jpg",
-      "releaseInfo": "2003",
-      "description": "Dramatized reconstruction of real-life air disasters, along with interviews with aviation experts and eyewitnesses.",
+      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
+      "releaseInfo": "2004",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/air-disasters"
+          "url": "https://justwatch.com/us/tv-show/project-runway"
+        }
+      ]
+    },
+    {
+      "id": "tt37679070",
+      "type": "series",
+      "name": "Power Rangers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/272248864/s718/power-rangers.jpg",
+      "releaseInfo": "1993",
+      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/power-rangers"
+        }
+      ]
+    },
+    {
+      "id": "tt31812476",
+      "type": "series",
+      "name": "Beast Games",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340562993/s718/beast-games.jpg",
+      "releaseInfo": "2024",
+      "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/beast-games"
+        }
+      ]
+    },
+    {
+      "id": "tt1634549",
+      "type": "series",
+      "name": "Millennium",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354970593/s718/millennium-2010.jpg",
+      "releaseInfo": "2010",
+      "description": "Investigative journalist Mikael Blomkvist is drawn into an endlessly dark world, with enigmatic hacker Lisbeth Salander his only guide.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/millennium-2010"
+        }
+      ]
+    },
+    {
+      "id": "tt7725422",
+      "type": "series",
+      "name": "Vida",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/174510649/s718/vida.jpg",
+      "releaseInfo": "2018",
+      "description": "Two Mexican-American sisters from the Eastside of Los Angeles who couldn't be more different or distanced from each other are forced to return to their old neighborhood, where they are confronted by the past and surprising truth about their mother’s identity.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/vida"
+        }
+      ]
+    },
+    {
+      "id": "tt7462410",
+      "type": "series",
+      "name": "The Wheel of Time",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307296420/s718/the-wheel-of-time.jpg",
+      "releaseInfo": "2021",
+      "description": "The lives of five young villagers change forever when a strange and powerful woman arrives, claiming one of them is the child of an ancient prophecy with the power to tip the balance between Light and Dark forever. They must choose whether to trust this stranger – and each other – with the fate of the world before the Dark One breaks out of His prison, and the Last Battle begins.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-wheel-of-time"
         }
       ]
     }

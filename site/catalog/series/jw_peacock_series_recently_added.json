@@ -1,34 +1,66 @@
 {
   "metas": [
     {
-      "id": "tt48498830",
+      "id": "tt0437741",
       "type": "series",
-      "name": "America's Got Talent",
+      "name": "Project Runway",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/347224608/s718/americas-got-talent.jpg",
-      "releaseInfo": "2006",
-      "description": "A weekly talent competition where an array of performers – from singers and dancers, to comedians and novelty acts – vie for a $1 million cash prize.",
+      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
+      "releaseInfo": "2004",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/americas-got-talent"
+          "url": "https://justwatch.com/us/tv-show/project-runway"
         }
       ]
     },
     {
-      "id": "tt8001226",
+      "id": "tt0103516",
       "type": "series",
-      "name": "The War of the Worlds",
+      "name": "Prime Suspect",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/150301101/s718/the-war-of-the-worlds.jpg",
-      "releaseInfo": "2019",
-      "description": "In Edwardian England, George and his partner Amy attempt to defy society and start a life together as they face the escalating terror of an alien invasion, fighting for their lives against an enemy beyond their comprehension.",
+      "poster": "https://images.justwatch.com/poster/242423828/s718/prime-suspect.jpg",
+      "releaseInfo": "1991",
+      "description": "Highly skilled Detective Inspector Jane Tennison battles to prove herself in a male dominated world.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-war-of-the-worlds"
+          "url": "https://justwatch.com/us/tv-show/prime-suspect"
+        }
+      ]
+    },
+    {
+      "id": "tt36881756",
+      "type": "series",
+      "name": "ted: the animated series",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358583818/s718/ted-the-animated-series.jpg",
+      "releaseInfo": "2026",
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ted-the-animated-series"
+        }
+      ]
+    },
+    {
+      "id": "tt1446611",
+      "type": "series",
+      "name": "Falling Angel",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346744628/s718/mas-sabe-el-diablo.jpg",
+      "releaseInfo": "2009",
+      "description": "Set in New York, the serial features the street-wise Ángel, who treats life as a game he plays to win. He tangles with the power-hungry Martín, who is engaged to a stunning, feisty lawyer named Manuela. She decides to defend Ángel, even though Martín wants to destroy him. Neither of the men know that Ángel is Martín's own son. Our hero learns that love is the only key to survival.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/mas-sabe-el-diablo"
         }
       ]
     }

@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/249473713/s718/dune-2021.jpg",
+      "releaseInfo": "2021",
+      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/dune-2021"
+        }
+      ]
+    },
+    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
@@ -13,38 +29,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/the-odyssey-2026"
-        }
-      ]
-    },
-    {
-      "id": "tt2056785",
-      "type": "movie",
-      "name": "Wildwood",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354684670/s718/wildwood.jpg",
-      "releaseInfo": "2026",
-      "description": "A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/wildwood"
-        }
-      ]
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "You Can See Everything",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/357560466/s718/you-can-see-everything.jpg",
-      "releaseInfo": "2026",
-      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/you-can-see-everything"
         }
       ]
     },
@@ -65,18 +49,18 @@
       ]
     },
     {
-      "id": "tt1160419",
+      "id": "tt45368240",
       "type": "movie",
-      "name": "Dune",
+      "name": "You Can See Everything",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/249473713/s718/dune-2021.jpg",
-      "releaseInfo": "2021",
-      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "poster": "https://images.justwatch.com/poster/357560466/s718/you-can-see-everything.jpg",
+      "releaseInfo": "2026",
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/dune-2021"
+          "url": "https://justwatch.com/us/movie/you-can-see-everything"
         }
       ]
     },
@@ -97,6 +81,22 @@
       ]
     },
     {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354684670/s718/wildwood.jpg",
+      "releaseInfo": "2026",
+      "description": "A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/wildwood"
+        }
+      ]
+    },
+    {
       "id": "tt0319343",
       "type": "movie",
       "name": "Elf",
@@ -109,22 +109,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/elf"
-        }
-      ]
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354637476/s718/resident-evil-2026.jpg",
-      "releaseInfo": "2026",
-      "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/resident-evil-2026"
         }
       ]
     },
@@ -161,22 +145,6 @@
       ]
     },
     {
-      "id": "tt34718200",
-      "type": "movie",
-      "name": "The Debut",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356880686/s718/the-debut-2026.jpg",
-      "releaseInfo": "2026",
-      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-debut-2026"
-        }
-      ]
-    },
-    {
       "id": "tt34385689",
       "type": "movie",
       "name": "Paper Tiger",
@@ -193,18 +161,34 @@
       ]
     },
     {
-      "id": "tt0097958",
+      "id": "tt34718200",
       "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
+      "name": "The Debut",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/271349733/s718/national-lampoons-christmas-vacation.jpg",
-      "releaseInfo": "1989",
-      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+      "poster": "https://images.justwatch.com/poster/356880686/s718/the-debut-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/national-lampoons-christmas-vacation"
+          "url": "https://justwatch.com/us/movie/the-debut-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354637476/s718/resident-evil-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/resident-evil-2026"
         }
       ]
     },
@@ -221,6 +205,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/spider-man-brand-new-day"
+        }
+      ]
+    },
+    {
+      "id": "tt0097958",
+      "type": "movie",
+      "name": "National Lampoon's Christmas Vacation",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/271349733/s718/national-lampoons-christmas-vacation.jpg",
+      "releaseInfo": "1989",
+      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/national-lampoons-christmas-vacation"
         }
       ]
     },
@@ -247,28 +247,12 @@
       "posterShape": "poster",
       "poster": "https://images.justwatch.com/poster/249948822/s718/rudolph-the-red-nosed-reindeer.jpg",
       "releaseInfo": "1964",
-      "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+      "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/rudolph-the-red-nosed-reindeer"
-        }
-      ]
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344553378/s718/clayface.jpg",
-      "releaseInfo": "2026",
-      "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/clayface"
         }
       ]
     },
@@ -285,6 +269,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/frank-capras-its-a-wonderful-life"
+        }
+      ]
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/312362420/s718/dune-part-two-2023.jpg",
+      "releaseInfo": "2024",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/dune-part-two-2023"
         }
       ]
     },
@@ -321,18 +321,34 @@
       ]
     },
     {
-      "id": "tt15239678",
+      "id": "tt34890576",
       "type": "movie",
-      "name": "Dune: Part Two",
+      "name": "Clayface",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/312362420/s718/dune-part-two-2023.jpg",
-      "releaseInfo": "2024",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "poster": "https://images.justwatch.com/poster/344553378/s718/clayface.jpg",
+      "releaseInfo": "2026",
+      "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/dune-part-two-2023"
+          "url": "https://justwatch.com/us/movie/clayface"
+        }
+      ]
+    },
+    {
+      "id": "tt11995650",
+      "type": "movie",
+      "name": "I Play Rocky",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354527580/s718/i-play-rocky.jpg",
+      "releaseInfo": "2026",
+      "description": "A true account of an unknown actor who believed he wasn't meant to just write \"Rocky\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/i-play-rocky"
         }
       ]
     },
@@ -353,82 +369,18 @@
       ]
     },
     {
-      "id": "tt34206385",
+      "id": "tt21357150",
       "type": "movie",
-      "name": "Primetime",
+      "name": "Avengers: Doomsday",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/345847301/s718/primetime.jpg",
+      "poster": "https://images.justwatch.com/poster/319495274/s718/avengers-the-kang-dynasty.jpg",
       "releaseInfo": "2026",
-      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/primetime"
-        }
-      ]
-    },
-    {
-      "id": "tt31450459",
-      "type": "movie",
-      "name": "Digger",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340314707/s718/digger-2026.jpg",
-      "releaseInfo": "2026",
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/digger-2026"
-        }
-      ]
-    },
-    {
-      "id": "tt35298123",
-      "type": "movie",
-      "name": "Teenage Sex and Death at Camp Miasma",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354821138/s718/teenage-sex-and-death-at-camp-miasma.jpg",
-      "releaseInfo": "2026",
-      "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/teenage-sex-and-death-at-camp-miasma"
-        }
-      ]
-    },
-    {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344194905/s718/wild-horse-nine.jpg",
-      "releaseInfo": "2026",
-      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/wild-horse-nine"
-        }
-      ]
-    },
-    {
-      "id": "tt7526136",
-      "type": "movie",
-      "name": "Heart of the Beast",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/346361087/s718/heart-of-the-beast.jpg",
-      "releaseInfo": "2026",
-      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/heart-of-the-beast"
+          "url": "https://justwatch.com/us/movie/avengers-the-kang-dynasty"
         }
       ]
     },
@@ -449,34 +401,34 @@
       ]
     },
     {
-      "id": "tt0059026",
+      "id": "tt34206385",
       "type": "movie",
-      "name": "A Charlie Brown Christmas",
+      "name": "Primetime",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/176776575/s718/a-charlie-brown-christmas.jpg",
-      "releaseInfo": "1965",
-      "description": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas.",
+      "poster": "https://images.justwatch.com/poster/345847301/s718/primetime.jpg",
+      "releaseInfo": "2026",
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/a-charlie-brown-christmas"
+          "url": "https://justwatch.com/us/movie/primetime"
         }
       ]
     },
     {
-      "id": "tt14173636",
+      "id": "tt15799564",
       "type": "movie",
-      "name": "The Invite",
+      "name": "Wild Horse Nine",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/346669746/s718/the-invite-2026.jpg",
+      "poster": "https://images.justwatch.com/poster/344194905/s718/wild-horse-nine.jpg",
       "releaseInfo": "2026",
-      "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-invite-2026"
+          "url": "https://justwatch.com/us/movie/wild-horse-nine"
         }
       ]
     },
@@ -497,6 +449,70 @@
       ]
     },
     {
+      "id": "tt0059026",
+      "type": "movie",
+      "name": "A Charlie Brown Christmas",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176776575/s718/a-charlie-brown-christmas.jpg",
+      "releaseInfo": "1965",
+      "description": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/a-charlie-brown-christmas"
+        }
+      ]
+    },
+    {
+      "id": "tt1392170",
+      "type": "movie",
+      "name": "The Hunger Games",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/335161995/s718/the-hunger-games.jpg",
+      "releaseInfo": "2012",
+      "description": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-hunger-games"
+        }
+      ]
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346361087/s718/heart-of-the-beast.jpg",
+      "releaseInfo": "2026",
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/heart-of-the-beast"
+        }
+      ]
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Teenage Sex and Death at Camp Miasma",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354821138/s718/teenage-sex-and-death-at-camp-miasma.jpg",
+      "releaseInfo": "2026",
+      "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/teenage-sex-and-death-at-camp-miasma"
+        }
+      ]
+    },
+    {
       "id": "tt2709692",
       "type": "movie",
       "name": "The Grinch",
@@ -509,6 +525,118 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/the-grinch"
+        }
+      ]
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/350982227/s718/the-only-living-pickpocket-in-new-york.jpg",
+      "releaseInfo": "2026",
+      "description": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-only-living-pickpocket-in-new-york"
+        }
+      ]
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340314707/s718/digger-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/digger-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "The Invite",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346669746/s718/the-invite-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-invite-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/350312028/s718/fjord.jpg",
+      "releaseInfo": "2026",
+      "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/fjord"
+        }
+      ]
+    },
+    {
+      "id": "tt0047673",
+      "type": "movie",
+      "name": "White Christmas",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/8671419/s718/white-christmas.jpg",
+      "releaseInfo": "1954",
+      "description": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/white-christmas"
+        }
+      ]
+    },
+    {
+      "id": "tt0096061",
+      "type": "movie",
+      "name": "Scrooged",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/57711426/s718/scrooged.jpg",
+      "releaseInfo": "1988",
+      "description": "Frank Cross is a wildly successful television executive whose cold ambition and curmudgeonly nature has driven away the love of his life. But after firing a staff member on Christmas Eve, Frank is visited by a series of ghosts who give him a chance to re-evaluate his actions and right the wrongs of his past.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/scrooged"
+        }
+      ]
+    },
+    {
+      "id": "tt0104940",
+      "type": "movie",
+      "name": "The Muppet Christmas Carol",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/240241908/s718/the-muppet-christmas-carol.jpg",
+      "releaseInfo": "1992",
+      "description": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-muppet-christmas-carol"
         }
       ]
     },
@@ -545,38 +673,6 @@
       ]
     },
     {
-      "id": "tt35410859",
-      "type": "movie",
-      "name": "Fjord",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/350312028/s718/fjord.jpg",
-      "releaseInfo": "2026",
-      "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/fjord"
-        }
-      ]
-    },
-    {
-      "id": "tt35511966",
-      "type": "movie",
-      "name": "LA BOLA NEGRA",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354475807/s718/la-bola-negra.jpg",
-      "releaseInfo": "2026",
-      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/la-bola-negra"
-        }
-      ]
-    },
-    {
       "id": "tt12042730",
       "type": "movie",
       "name": "Project Hail Mary",
@@ -589,182 +685,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/project-hail-mary"
-        }
-      ]
-    },
-    {
-      "id": "tt0047673",
-      "type": "movie",
-      "name": "White Christmas",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/8671419/s718/white-christmas.jpg",
-      "releaseInfo": "1954",
-      "description": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/white-christmas"
-        }
-      ]
-    },
-    {
-      "id": "tt38058097",
-      "type": "movie",
-      "name": "Club Kid",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356262613/s718/club-kid.jpg",
-      "releaseInfo": "2026",
-      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/club-kid"
-        }
-      ]
-    },
-    {
-      "id": "tt11995650",
-      "type": "movie",
-      "name": "I Play Rocky",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354527580/s718/i-play-rocky.jpg",
-      "releaseInfo": "2026",
-      "description": "A true account of an unknown actor who believed he wasn't meant to just write \"Rocky\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/i-play-rocky"
-        }
-      ]
-    },
-    {
-      "id": "tt1392170",
-      "type": "movie",
-      "name": "The Hunger Games",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335161995/s718/the-hunger-games.jpg",
-      "releaseInfo": "2012",
-      "description": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-hunger-games"
-        }
-      ]
-    },
-    {
-      "id": "tt15047880",
-      "type": "movie",
-      "name": "Disclosure Day",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340235589/s718/the-dish-2026-1.jpg",
-      "releaseInfo": "2026",
-      "description": "If you found out we weren’t alone in the universe, would that frighten you?",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-dish-2026-1"
-        }
-      ]
-    },
-    {
-      "id": "tt1756855",
-      "type": "movie",
-      "name": "Coyote vs. Acme",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348247945/s718/coyote-vs-acme.jpg",
-      "releaseInfo": "2026",
-      "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/coyote-vs-acme"
-        }
-      ]
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "How to Rob a Bank",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/353801480/s718/how-to-rob-a-bank-2026.jpg",
-      "releaseInfo": "2026",
-      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/how-to-rob-a-bank-2026"
-        }
-      ]
-    },
-    {
-      "id": "tt36482679",
-      "type": "movie",
-      "name": "The Only Living Pickpocket in New York",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/350982227/s718/the-only-living-pickpocket-in-new-york.jpg",
-      "releaseInfo": "2026",
-      "description": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-only-living-pickpocket-in-new-york"
-        }
-      ]
-    },
-    {
-      "id": "tt4481414",
-      "type": "movie",
-      "name": "Gifted",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/8851496/s718/gifted-2017.jpg",
-      "releaseInfo": "2017",
-      "description": "Frank, a single man raising his child prodigy niece Mary, is drawn into a custody battle with his mother.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/gifted-2017"
-        }
-      ]
-    },
-    {
-      "id": "tt0096061",
-      "type": "movie",
-      "name": "Scrooged",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/57711426/s718/scrooged.jpg",
-      "releaseInfo": "1988",
-      "description": "Frank Cross is a wildly successful television executive whose cold ambition and curmudgeonly nature has driven away the love of his life. But after firing a staff member on Christmas Eve, Frank is visited by a series of ghosts who give him a chance to re-evaluate his actions and right the wrongs of his past.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/scrooged"
-        }
-      ]
-    },
-    {
-      "id": "tt32252801",
-      "type": "movie",
-      "name": "Blue Heron",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/343170202/s718/blue-heron.jpg",
-      "releaseInfo": "2026",
-      "description": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/blue-heron"
         }
       ]
     },
@@ -785,114 +705,18 @@
       ]
     },
     {
-      "id": "tt0414387",
+      "id": "tt38058097",
       "type": "movie",
-      "name": "Pride & Prejudice",
+      "name": "Club Kid",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/327556549/s718/pride-and-prejudice-2005.jpg",
-      "releaseInfo": "2005",
-      "description": "A story of love and life among the landed English gentry during the Georgian era. Mr. Bennet is a gentleman living in Hertfordshire with his overbearing wife and five daughters, but if he dies their house will be inherited by a distant cousin whom they have never met, so the family's future happiness and security is dependent on the daughters making good marriages.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/pride-and-prejudice-2005"
-        }
-      ]
-    },
-    {
-      "id": "tt37171180",
-      "type": "movie",
-      "name": "Artificial",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/357574461/s718/artificial.jpg",
+      "poster": "https://images.justwatch.com/poster/356262613/s718/club-kid.jpg",
       "releaseInfo": "2026",
-      "description": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/artificial"
-        }
-      ]
-    },
-    {
-      "id": "tt33296751",
-      "type": "movie",
-      "name": "Tuner",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344868167/s718/tuner.jpg",
-      "releaseInfo": "2026",
-      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/tuner"
-        }
-      ]
-    },
-    {
-      "id": "tt0356680",
-      "type": "movie",
-      "name": "The Family Stone",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/178152676/s718/the-family-stone.jpg",
-      "releaseInfo": "2005",
-      "description": "An uptight, conservative businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-family-stone"
-        }
-      ]
-    },
-    {
-      "id": "tt0388419",
-      "type": "movie",
-      "name": "Christmas with the Kranks",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/93535333/s718/christmas-with-the-kranks.jpg",
-      "releaseInfo": "2004",
-      "description": "When their only daughter Blair leaves the family nest, Luther and Nora Krank decide to book an island cruise to beat the yuletide blues and just skip the holidays. But their decision to boycott tradition has the whole neighborhood in an uproar, and when Blair calls on Christmas Eve to announce a surprise visit with her new fiancée, the Kranks have just twelve hours to perform a miracle and pull themselves and their neighbors together to throw the best celebration ever!",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/christmas-with-the-kranks"
-        }
-      ]
-    },
-    {
-      "id": "tt0087363",
-      "type": "movie",
-      "name": "Gremlins",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307656020/s718/gremlins-1.jpg",
-      "releaseInfo": "1984",
-      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/gremlins-1"
-        }
-      ]
-    },
-    {
-      "id": "tt39602215",
-      "type": "movie",
-      "name": "The Samurai and the Prisoner",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/353462270/s718/kokurojo-the-samurai-and-the-prisoner.jpg",
-      "releaseInfo": "2026",
-      "description": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/kokurojo-the-samurai-and-the-prisoner"
+          "url": "https://justwatch.com/us/movie/club-kid"
         }
       ]
     },
@@ -913,50 +737,82 @@
       ]
     },
     {
-      "id": "tt37803364",
+      "id": "tt1756855",
       "type": "movie",
-      "name": "Possible Love",
+      "name": "Coyote vs. Acme",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/347600686/s718/possible-love.jpg",
+      "poster": "https://images.justwatch.com/poster/348247945/s718/coyote-vs-acme.jpg",
       "releaseInfo": "2026",
-      "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
+      "description": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/possible-love"
+          "url": "https://justwatch.com/us/movie/coyote-vs-acme"
         }
       ]
     },
     {
-      "id": "tt32558705",
+      "id": "tt39602215",
       "type": "movie",
-      "name": "The Hunger Games: Sunrise on the Reaping",
+      "name": "The Samurai and the Prisoner",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344313341/s718/the-hunger-games-sunrise-on-the-reaping.jpg",
+      "poster": "https://images.justwatch.com/poster/353462270/s718/kokurojo-the-samurai-and-the-prisoner.jpg",
       "releaseInfo": "2026",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "description": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-hunger-games-sunrise-on-the-reaping"
+          "url": "https://justwatch.com/us/movie/kokurojo-the-samurai-and-the-prisoner"
         }
       ]
     },
     {
-      "id": "tt32357218",
+      "id": "tt0356680",
       "type": "movie",
-      "name": "Shelter",
+      "name": "The Family Stone",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/342806225/s718/shelter-2026.jpg",
-      "releaseInfo": "2026",
-      "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
+      "poster": "https://images.justwatch.com/poster/178152676/s718/the-family-stone.jpg",
+      "releaseInfo": "2005",
+      "description": "An uptight, conservative businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/shelter-2026"
+          "url": "https://justwatch.com/us/movie/the-family-stone"
+        }
+      ]
+    },
+    {
+      "id": "tt35511966",
+      "type": "movie",
+      "name": "LA BOLA NEGRA",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354475807/s718/la-bola-negra.jpg",
+      "releaseInfo": "2026",
+      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/la-bola-negra"
+        }
+      ]
+    },
+    {
+      "id": "tt15047880",
+      "type": "movie",
+      "name": "Disclosure Day",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340235589/s718/the-dish-2026-1.jpg",
+      "releaseInfo": "2026",
+      "description": "If you found out we weren’t alone in the universe, would that frighten you?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-dish-2026-1"
         }
       ]
     },
@@ -977,50 +833,50 @@
       ]
     },
     {
-      "id": "tt0104940",
+      "id": "tt0388419",
       "type": "movie",
-      "name": "The Muppet Christmas Carol",
+      "name": "Christmas with the Kranks",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/240241908/s718/the-muppet-christmas-carol.jpg",
-      "releaseInfo": "1992",
-      "description": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
+      "poster": "https://images.justwatch.com/poster/93535333/s718/christmas-with-the-kranks.jpg",
+      "releaseInfo": "2004",
+      "description": "When their only daughter Blair leaves the family nest, Luther and Nora Krank decide to book an island cruise to beat the yuletide blues and just skip the holidays. But their decision to boycott tradition has the whole neighborhood in an uproar, and when Blair calls on Christmas Eve to announce a surprise visit with her new fiancée, the Kranks have just twelve hours to perform a miracle and pull themselves and their neighbors together to throw the best celebration ever!",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-muppet-christmas-carol"
+          "url": "https://justwatch.com/us/movie/christmas-with-the-kranks"
         }
       ]
     },
     {
-      "id": "tt27165187",
+      "id": "tt32252801",
       "type": "movie",
-      "name": "The End of Oak Street",
+      "name": "Blue Heron",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/347475607/s718/flowervale-street.jpg",
+      "poster": "https://images.justwatch.com/poster/343170202/s718/blue-heron.jpg",
       "releaseInfo": "2026",
-      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "description": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/flowervale-street"
+          "url": "https://justwatch.com/us/movie/blue-heron"
         }
       ]
     },
     {
-      "id": "tt12003946",
+      "id": "tt0087363",
       "type": "movie",
-      "name": "Violent Night",
+      "name": "Gremlins",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/301963598/s718/violent-night.jpg",
-      "releaseInfo": "2022",
-      "description": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint.",
+      "poster": "https://images.justwatch.com/poster/307656020/s718/gremlins-1.jpg",
+      "releaseInfo": "1984",
+      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/violent-night"
+          "url": "https://justwatch.com/us/movie/gremlins-1"
         }
       ]
     },
@@ -1041,18 +897,18 @@
       ]
     },
     {
-      "id": "tt0407887",
+      "id": "tt32558705",
       "type": "movie",
-      "name": "The Departed",
+      "name": "The Hunger Games: Sunrise on the Reaping",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/303991201/s718/the-departed.jpg",
-      "releaseInfo": "2006",
-      "description": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them.",
+      "poster": "https://images.justwatch.com/poster/344313341/s718/the-hunger-games-sunrise-on-the-reaping.jpg",
+      "releaseInfo": "2026",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-departed"
+          "url": "https://justwatch.com/us/movie/the-hunger-games-sunrise-on-the-reaping"
         }
       ]
     },
@@ -1089,6 +945,38 @@
       ]
     },
     {
+      "id": "tt0033045",
+      "type": "movie",
+      "name": "The Shop Around the Corner",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/247283682/s718/the-shop-around-the-corner.jpg",
+      "releaseInfo": "1940",
+      "description": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-shop-around-the-corner"
+        }
+      ]
+    },
+    {
+      "id": "tt33296751",
+      "type": "movie",
+      "name": "Tuner",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344868167/s718/tuner.jpg",
+      "releaseInfo": "2026",
+      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/tuner"
+        }
+      ]
+    },
+    {
       "id": "tt39396318",
       "type": "movie",
       "name": "Permafrost",
@@ -1105,162 +993,50 @@
       ]
     },
     {
-      "id": "tt0104431",
+      "id": "tt0407887",
       "type": "movie",
-      "name": "Home Alone 2: Lost in New York",
+      "name": "The Departed",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/162701171/s718/home-alone-2-lost-in-new-york.jpg",
-      "releaseInfo": "1992",
-      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+      "poster": "https://images.justwatch.com/poster/303991201/s718/the-departed.jpg",
+      "releaseInfo": "2006",
+      "description": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/home-alone-2-lost-in-new-york"
+          "url": "https://justwatch.com/us/movie/the-departed"
         }
       ]
     },
     {
-      "id": "tt0116705",
+      "id": "tt27165187",
       "type": "movie",
-      "name": "Jingle All the Way",
+      "name": "The End of Oak Street",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/206714478/s718/jingle-all-the-way-1.jpg",
-      "releaseInfo": "1996",
-      "description": "Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/jingle-all-the-way-1"
-        }
-      ]
-    },
-    {
-      "id": "tt0369436",
-      "type": "movie",
-      "name": "Four Christmases",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/176298421/s718/four-christmases.jpg",
-      "releaseInfo": "2008",
-      "description": "Brad and Kate have made something of an art form out of avoiding their families during the holidays, but this year their foolproof plan is about go bust -- big time. Stuck at the city airport after all departing flights are canceled, the couple is embarrassed to see their ruse exposed to the world by an overzealous television reporter. Now, Brad and Kate are left with precious little choice other than to swallow their pride and suffer the rounds.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/four-christmases"
-        }
-      ]
-    },
-    {
-      "id": "tt19858164",
-      "type": "movie",
-      "name": "Little Bone Lodge",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/306191424/s718/little-bone-lodge.jpg",
-      "releaseInfo": "2023",
-      "description": "During a stormy night in the Scottish Highlands, two criminal brothers on the run seek refuge in a desolate farmhouse. But after taking the resident family captive, they find the house holds even darker secrets of its own.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/little-bone-lodge"
-        }
-      ]
-    },
-    {
-      "id": "tt0072424",
-      "type": "movie",
-      "name": "The Year Without a Santa Claus",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/253102356/s718/the-year-without-a-santa-claus.jpg",
-      "releaseInfo": "1974",
-      "description": "Feeling forgotten by the children of the world, old St. Nick decides to skip his gift-giving journey and take a vacation. Mrs. Claus and two spunky little elves, Jingle and Jangle, set out to see to where all the season's cheer has disappeared. Aided by a magical snowfall, they reawaken the spirit of Christmas in children's hearts and put Santa back in action.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-year-without-a-santa-claus"
-        }
-      ]
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "The Dog Stars",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/346657270/s718/the-dog-stars.jpg",
+      "poster": "https://images.justwatch.com/poster/347475607/s718/flowervale-street.jpg",
       "releaseInfo": "2026",
-      "description": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-dog-stars"
+          "url": "https://justwatch.com/us/movie/flowervale-street"
         }
       ]
     },
     {
-      "id": "tt4729430",
+      "id": "tt35866986",
       "type": "movie",
-      "name": "Klaus",
+      "name": "How to Rob a Bank",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/157065274/s718/klaus.jpg",
-      "releaseInfo": "2019",
-      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/klaus"
-        }
-      ]
-    },
-    {
-      "id": "tt0064349",
-      "type": "movie",
-      "name": "Frosty the Snowman",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/31887184/s718/rankin-bass-frosty-the-snowman.jpg",
-      "releaseInfo": "1969",
-      "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/rankin-bass-frosty-the-snowman"
-        }
-      ]
-    },
-    {
-      "id": "tt29611136",
-      "type": "movie",
-      "name": "Wicker",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355641664/s718/wicker.jpg",
+      "poster": "https://images.justwatch.com/poster/353801480/s718/how-to-rob-a-bank-2026.jpg",
       "releaseInfo": "2026",
-      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/wicker"
-        }
-      ]
-    },
-    {
-      "id": "tt29512008",
-      "type": "movie",
-      "name": "Filipiñana",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/347390048/s718/filipinana.jpg",
-      "releaseInfo": "2026",
-      "description": "While working at an elite country club outside Manila, a 17-year-old Ilocana attendant uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/filipinana"
+          "url": "https://justwatch.com/us/movie/how-to-rob-a-bank-2026"
         }
       ]
     },
@@ -1281,66 +1057,155 @@
       ]
     },
     {
-      "id": "tt44766123",
+      "id": "tt10545296",
       "type": "movie",
-      "name": "NAZA",
+      "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356409793/s718/naza.jpg",
-      "releaseInfo": "2026",
-      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "poster": "https://images.justwatch.com/poster/307659151/s718/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
+      "releaseInfo": "2023",
+      "description": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/naza"
+          "url": "https://justwatch.com/us/movie/the-hunger-games-the-ballad-of-songbirds-and-snakes"
         }
       ]
     },
     {
-      "id": "tt36834996",
+      "id": "tt43350807",
       "type": "movie",
-      "name": "Soudain",
+      "name": "Between 2 Families",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354740149/s718/soudain.jpg",
+      "poster": "https://images.justwatch.com/poster/359023398/s718/.jpg",
       "releaseInfo": "2026",
-      "description": "Marie-Lou runs a nursing home near Paris and strives for more humane elder care. Her friendship with Mari, a Japanese theatre director facing terminal cancer, deepens her commitment to residents' dignity.",
+      "description": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again."
+    },
+    {
+      "id": "tt0104431",
+      "type": "movie",
+      "name": "Home Alone 2: Lost in New York",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/162701171/s718/home-alone-2-lost-in-new-york.jpg",
+      "releaseInfo": "1992",
+      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/soudain"
+          "url": "https://justwatch.com/us/movie/home-alone-2-lost-in-new-york"
         }
       ]
     },
     {
-      "id": "tt0033045",
+      "id": "tt37171180",
       "type": "movie",
-      "name": "The Shop Around the Corner",
+      "name": "Artificial",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/247283682/s718/the-shop-around-the-corner.jpg",
-      "releaseInfo": "1940",
-      "description": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+      "poster": "https://images.justwatch.com/poster/357574461/s718/artificial.jpg",
+      "releaseInfo": "2026",
+      "description": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-shop-around-the-corner"
+          "url": "https://justwatch.com/us/movie/artificial"
         }
       ]
     },
     {
-      "id": "tt37363222",
+      "id": "tt0369436",
       "type": "movie",
-      "name": "Elsinore",
+      "name": "Four Christmases",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355295413/s718/elsinore.jpg",
-      "releaseInfo": "2026",
-      "description": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
+      "poster": "https://images.justwatch.com/poster/176298421/s718/four-christmases.jpg",
+      "releaseInfo": "2008",
+      "description": "Brad and Kate have made something of an art form out of avoiding their families during the holidays, but this year their foolproof plan is about go bust -- big time. Stuck at the city airport after all departing flights are canceled, the couple is embarrassed to see their ruse exposed to the world by an overzealous television reporter. Now, Brad and Kate are left with precious little choice other than to swallow their pride and suffer the rounds.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/elsinore"
+          "url": "https://justwatch.com/us/movie/four-christmases"
+        }
+      ]
+    },
+    {
+      "id": "tt12003946",
+      "type": "movie",
+      "name": "Violent Night",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301963598/s718/violent-night.jpg",
+      "releaseInfo": "2022",
+      "description": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/violent-night"
+        }
+      ]
+    },
+    {
+      "id": "tt4729430",
+      "type": "movie",
+      "name": "Klaus",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/157065274/s718/klaus.jpg",
+      "releaseInfo": "2019",
+      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/klaus"
+        }
+      ]
+    },
+    {
+      "id": "tt0072424",
+      "type": "movie",
+      "name": "The Year Without a Santa Claus",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/253102356/s718/the-year-without-a-santa-claus.jpg",
+      "releaseInfo": "1974",
+      "description": "Feeling forgotten by the children of the world, old St. Nick decides to skip his gift-giving journey and take a vacation. Mrs. Claus and two spunky little elves, Jingle and Jangle, set out to see to where all the season's cheer has disappeared. Aided by a magical snowfall, they reawaken the spirit of Christmas in children's hearts and put Santa back in action.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-year-without-a-santa-claus"
+        }
+      ]
+    },
+    {
+      "id": "tt0116705",
+      "type": "movie",
+      "name": "Jingle All the Way",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/206714478/s718/jingle-all-the-way-1.jpg",
+      "releaseInfo": "1996",
+      "description": "Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/jingle-all-the-way-1"
+        }
+      ]
+    },
+    {
+      "id": "tt38807532",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/359274372/s718/batman-knightfall-part-2-knightquest.jpg",
+      "releaseInfo": "2026",
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/batman-knightfall-part-2-knightquest"
         }
       ]
     },
@@ -1361,34 +1226,18 @@
       ]
     },
     {
-      "id": "tt0146838",
+      "id": "tt29611136",
       "type": "movie",
-      "name": "Any Given Sunday",
+      "name": "Wicker",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/180834825/s718/any-given-sunday.jpg",
-      "releaseInfo": "1999",
-      "description": "A star quarterback gets knocked out of the game and an unknown third stringer is called in to replace him. The unknown gives a stunning performance and forces the aging coach to reevaluate his game plans and life. A new co-owner/president adds to the pressure of winning. The new owner must prove herself in a male dominated world.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/any-given-sunday"
-        }
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/347350367/s718/backrooms.jpg",
+      "poster": "https://images.justwatch.com/poster/355641664/s718/wicker.jpg",
       "releaseInfo": "2026",
-      "description": "A strange doorway appears in the basement of a furniture showroom.",
+      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/backrooms"
+          "url": "https://justwatch.com/us/movie/wicker"
         }
       ]
     },
@@ -1425,6 +1274,86 @@
       ]
     },
     {
+      "id": "tt0414387",
+      "type": "movie",
+      "name": "Pride & Prejudice",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/327556549/s718/pride-and-prejudice-2005.jpg",
+      "releaseInfo": "2005",
+      "description": "A story of love and life among the landed English gentry during the Georgian era. Mr. Bennet is a gentleman living in Hertfordshire with his overbearing wife and five daughters, but if he dies their house will be inherited by a distant cousin whom they have never met, so the family's future happiness and security is dependent on the daughters making good marriages.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/pride-and-prejudice-2005"
+        }
+      ]
+    },
+    {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/347142736/s718/dune-part-three.jpg",
+      "releaseInfo": "2026",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/dune-part-three"
+        }
+      ]
+    },
+    {
+      "id": "tt0064349",
+      "type": "movie",
+      "name": "Frosty the Snowman",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/31887184/s718/rankin-bass-frosty-the-snowman.jpg",
+      "releaseInfo": "1969",
+      "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/rankin-bass-frosty-the-snowman"
+        }
+      ]
+    },
+    {
+      "id": "tt36834996",
+      "type": "movie",
+      "name": "Soudain",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354740149/s718/soudain.jpg",
+      "releaseInfo": "2026",
+      "description": "Marie-Lou runs a nursing home near Paris and strives for more humane elder care. Her friendship with Mari, a Japanese theatre director facing terminal cancer, deepens her commitment to residents' dignity.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/soudain"
+        }
+      ]
+    },
+    {
+      "id": "tt19858164",
+      "type": "movie",
+      "name": "Little Bone Lodge",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/306191424/s718/little-bone-lodge.jpg",
+      "releaseInfo": "2023",
+      "description": "During a stormy night in the Scottish Highlands, two criminal brothers on the run seek refuge in a desolate farmhouse. But after taking the resident family captive, they find the house holds even darker secrets of its own.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/little-bone-lodge"
+        }
+      ]
+    },
+    {
       "id": "tt34966562",
       "type": "movie",
       "name": "The Christophers",
@@ -1437,70 +1366,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/the-christophers"
-        }
-      ]
-    },
-    {
-      "id": "tt21307994",
-      "type": "movie",
-      "name": "Skinamarink",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/301742102/s718/skinamarink.jpg",
-      "releaseInfo": "2023",
-      "description": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/skinamarink"
-        }
-      ]
-    },
-    {
-      "id": "tt14371256",
-      "type": "movie",
-      "name": "Klara and the Sun",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/346590265/s718/klara-and-the-sun.jpg",
-      "releaseInfo": "2026",
-      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/klara-and-the-sun"
-        }
-      ]
-    },
-    {
-      "id": "tt10545296",
-      "type": "movie",
-      "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307659151/s718/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
-      "releaseInfo": "2023",
-      "description": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-hunger-games-the-ballad-of-songbirds-and-snakes"
-        }
-      ]
-    },
-    {
-      "id": "tt8511466",
-      "type": "movie",
-      "name": "Aporia",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/306516465/s718/aporia-2023.jpg",
-      "releaseInfo": "2023",
-      "description": "Since losing her husband, Sophie has struggled to manage grief, a full-time job, and parenting her devastated daughter, but when a former physicist reveals a secret time-bending machine, Sophie will be faced with an impossible choice.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/aporia-2023"
         }
       ]
     },
@@ -1521,66 +1386,194 @@
       ]
     },
     {
-      "id": "tt33095251",
+      "id": "tt1951264",
       "type": "movie",
-      "name": "Tony",
+      "name": "The Hunger Games: Catching Fire",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/344830147/s718/tony-2026.jpg",
+      "poster": "https://images.justwatch.com/poster/302914225/s718/the-hunger-games-catching-fire.jpg",
+      "releaseInfo": "2013",
+      "description": "After surviving the Hunger Games, Katniss and Peeta struggle with the consequences of their victory as unrest spreads across Panem. Forced back into the spotlight, they become symbols of hope and resistance while the Capitol prepares a new and deadly challenge that will change the future of the nation forever.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-hunger-games-catching-fire"
+        }
+      ]
+    },
+    {
+      "id": "tt4481414",
+      "type": "movie",
+      "name": "Gifted",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/8851496/s718/gifted-2017.jpg",
+      "releaseInfo": "2017",
+      "description": "Frank, a single man raising his child prodigy niece Mary, is drawn into a custody battle with his mother.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/gifted-2017"
+        }
+      ]
+    },
+    {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/347350367/s718/backrooms.jpg",
       "releaseInfo": "2026",
-      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "description": "A strange doorway appears in the basement of a furniture showroom.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/tony-2026"
+          "url": "https://justwatch.com/us/movie/backrooms"
         }
       ]
     },
     {
-      "id": "tt14948432",
+      "id": "tt36948232",
       "type": "movie",
-      "name": "Red One",
+      "name": "Just Play Dead",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/321037196/s718/red-one.jpg",
-      "releaseInfo": "2024",
-      "description": "After Santa Claus (codename: Red One) is kidnapped, the North Pole's Head of Security must team up with the world's most infamous tracker in a globe-trotting, action-packed mission to save Christmas.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/red-one"
-        }
-      ]
-    },
-    {
-      "id": "tt5691670",
-      "type": "movie",
-      "name": "Under the Silver Lake",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/78786738/s718/under-the-silver-lake.jpg",
-      "releaseInfo": "2018",
-      "description": "Young and disenchanted Sam meets a mysterious and beautiful woman who's swimming in his building's pool one night. When she suddenly vanishes the next morning, Sam embarks on a surreal quest across Los Angeles to decode the secret behind her disappearance, leading him into the murkiest depths of mystery, scandal and conspiracy.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/under-the-silver-lake"
-        }
-      ]
-    },
-    {
-      "id": "tt25399154",
-      "type": "movie",
-      "name": "Rose",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354563233/s718/rose-2026.jpg",
+      "poster": "https://images.justwatch.com/poster/351070014/s718/just-play-dead.jpg",
       "releaseInfo": "2026",
-      "description": "A woman in the early 17th century, who is disguised as a man and wants to be a good citizen at any cost.",
+      "description": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/rose-2026"
+          "url": "https://justwatch.com/us/movie/just-play-dead"
+        }
+      ]
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/359186134/s718/proxies.jpg",
+      "releaseInfo": "2026",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/proxies"
+        }
+      ]
+    },
+    {
+      "id": "tt1951265",
+      "type": "movie",
+      "name": "The Hunger Games: Mockingjay - Part 1",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176249656/s718/the-hunger-games-mockingjay-part-1.jpg",
+      "releaseInfo": "2014",
+      "description": "After surviving the Quarter Quell, Katniss finds herself in the hidden stronghold of District 13, where the rebellion against the Capitol is gaining momentum. Struggling with the weight of becoming the symbol of resistance, she must navigate fragile alliances while trying to protect those she loves. As propaganda battles rage and Panem moves closer to full-scale war, Katniss is forced to confront the true cost of revolution.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-hunger-games-mockingjay-part-1"
+        }
+      ]
+    },
+    {
+      "id": "tt1430607",
+      "type": "movie",
+      "name": "Arthur Christmas",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/59618594/s718/arthur-christmas.jpg",
+      "releaseInfo": "2011",
+      "description": "For hundreds of years, the Claus family has delegated the title \"Santa\" to a chosen few of its members, which can be passed down upon retirement. Each Christmas, Santa and his vast army of highly trained elves produce gifts and distribute them around the world in a one-night high-tech operation. However, when one of 600 million children to receive a gift from Santa on Christmas Eve is missed, it is deemed ‘acceptable’ to all but one—Arthur Claus, the current Santa’s misfit son deemed ineligible for the title, who executes an unauthorised rookie mission to get the last present halfway around the globe before dawn on Christmas morning.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/arthur-christmas"
+        }
+      ]
+    },
+    {
+      "id": "tt1596345",
+      "type": "movie",
+      "name": "Pawn Sacrifice",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/80218635/s718/pawn-sacrifice.jpg",
+      "releaseInfo": "2015",
+      "description": "During the height of the Cold War, American chess prodigy Bobby Fischer finds himself caught between two superpowers when he challenges the Soviet Empire.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/pawn-sacrifice"
+        }
+      ]
+    },
+    {
+      "id": "tt44766123",
+      "type": "movie",
+      "name": "NAZA",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356409793/s718/naza.jpg",
+      "releaseInfo": "2026",
+      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/naza"
+        }
+      ]
+    },
+    {
+      "id": "tt10999120",
+      "type": "movie",
+      "name": "Spirited",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301298992/s718/spirited.jpg",
+      "releaseInfo": "2022",
+      "description": "Each Christmas Eve, the Ghost of Christmas Present selects one dark soul to be reformed by a visit from three spirits. But this season, he picked the wrong Scrooge. Clint Briggs turns the tables on his ghostly host until Present finds himself reexamining his own past, present and future.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/spirited"
+        }
+      ]
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340383635/s718/buddy-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/buddy-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt8511466",
+      "type": "movie",
+      "name": "Aporia",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/306516465/s718/aporia-2023.jpg",
+      "releaseInfo": "2023",
+      "description": "Since losing her husband, Sophie has struggled to manage grief, a full-time job, and parenting her devastated daughter, but when a former physicist reveals a secret time-bending machine, Sophie will be faced with an impossible choice.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/aporia-2023"
         }
       ]
     }

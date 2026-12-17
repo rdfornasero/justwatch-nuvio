@@ -1,39 +1,119 @@
 {
   "metas": [
     {
-      "id": "tt16161100",
+      "id": "tt31121364",
       "type": "series",
-      "name": "The Great British Baking Show Holidays",
+      "name": "Death by Lightning",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/301996951/s718/the-great-british-baking-show-holidays.jpg",
+      "poster": "https://images.justwatch.com/poster/338549270/s718/death-by-lightning.jpg",
+      "releaseInfo": "2025",
+      "description": "The story of James Garfield, who rose from obscurity to become America's 20th President — and Charles Guiteau, the man who assassinated him.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/death-by-lightning"
+        }
+      ]
+    },
+    {
+      "id": "tt0185103",
+      "type": "series",
+      "name": "WWE Raw",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/327354552/s718/wwe-raw.jpg",
+      "releaseInfo": "1993",
+      "description": "The superstars of World Wrestling Entertainment's \"RAW\" brand collide each and every week on WWE Monday Night.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/wwe-raw"
+        }
+      ]
+    },
+    {
+      "id": "tt37679070",
+      "type": "series",
+      "name": "Power Rangers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/272248864/s718/power-rangers.jpg",
+      "releaseInfo": "1993",
+      "description": "A team of teenagers with attitude are recruited to save Angel Grove from the evil witch, Rita Repulsa, and later, Lord Zedd, Emperor of all he sees, and their horde of monsters.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/power-rangers"
+        }
+      ]
+    },
+    {
+      "id": "tt1773185",
+      "type": "series",
+      "name": "Puella Magi Madoka Magica",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/912638/s718/madoka-magica.jpg",
+      "releaseInfo": "2011",
+      "description": "She has a loving family and best friends, laughs and cries from time to time... Madoka Kaname, an eighth grader of Mitakihara middle school, is one of those who lives such a life. One day, she had a very magical encounter. She doesn't know if it happened by chance or by fate yet. This is a fateful encounter that can change her destiny. This is a beginning of the new story of the magical witch girls.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/madoka-magica"
+        }
+      ]
+    },
+    {
+      "id": "tt7725422",
+      "type": "series",
+      "name": "Vida",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/174510649/s718/vida.jpg",
       "releaseInfo": "2018",
-      "description": "Deck the halls with sugar, butter and chocolate as competitors from past seasons of \"The Great British Baking Show\" prepare sweet Yuletide treats for the show's judges.",
+      "description": "Two Mexican-American sisters from the Eastside of Los Angeles who couldn't be more different or distanced from each other are forced to return to their old neighborhood, where they are confronted by the past and surprising truth about their mother’s identity.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-great-british-baking-show-holidays"
+          "url": "https://justwatch.com/us/tv-show/vida"
         }
       ]
     },
     {
-      "id": "tt16867040",
+      "id": "tt36634761",
       "type": "series",
-      "name": "Cunk on Earth",
+      "name": "Unaccustomed Earth",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/319941947/s718/cunk-on-earth.jpg",
-      "releaseInfo": "2022",
-      "description": "Follows Philomena Cunk as she comically tells the story of our greatest inventions and asks experts hard-hitting questions about humanity's progress.",
+      "poster": "https://images.justwatch.com/poster/354789546/s718/unaccustomed-earth.jpg",
+      "releaseInfo": "2026",
+      "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/cunk-on-earth"
+          "url": "https://justwatch.com/us/tv-show/unaccustomed-earth"
         }
       ]
     },
     {
-      "id": "tt38574829",
+      "id": "tt42814597",
+      "type": "series",
+      "name": "Allegedly with Ellison Barber",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348617569/s718/allegedly-with-ellison-barber.jpg",
+      "releaseInfo": "2026",
+      "description": "Hosted weekly by journalist Ellison Barber, this gripping podcast digs into the most captivating and talked about true crime cases.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/allegedly-with-ellison-barber"
+        }
+      ]
+    },
+    {
+      "id": "tt0115167",
       "type": "series",
       "name": "Everybody Loves Raymond",
       "posterShape": "poster",
@@ -49,7 +129,7 @@
       ]
     },
     {
-      "id": "tt52448063",
+      "id": "tt15715850",
       "type": "series",
       "name": "The Greatest",
       "posterShape": "poster",
@@ -65,151 +145,183 @@
       ]
     },
     {
-      "id": "tt0386950",
+      "id": "tt0437741",
       "type": "series",
-      "name": "Air Crash Investigation",
+      "name": "Project Runway",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300629746/s718/air-disasters.jpg",
-      "releaseInfo": "2003",
-      "description": "Dramatized reconstruction of real-life air disasters, along with interviews with aviation experts and eyewitnesses.",
+      "poster": "https://images.justwatch.com/poster/335023297/s718/project-runway.jpg",
+      "releaseInfo": "2004",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/air-disasters"
+          "url": "https://justwatch.com/us/tv-show/project-runway"
         }
       ]
     },
     {
-      "id": "tt39150449",
+      "id": "tt31812476",
       "type": "series",
-      "name": "The Beatles Anthology",
+      "name": "Beast Games",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/339039712/s718/the-beatles-anthology.jpg",
-      "releaseInfo": "1995",
-      "description": "A documentary series on the career of The Beatles.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-beatles-anthology"
-        }
-      ]
-    },
-    {
-      "id": "tt42851287",
-      "type": "series",
-      "name": "Dragon Striker",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/345563182/s718/dragon-striker.jpg",
-      "releaseInfo": "2026",
-      "description": "Follows Key, a twelve-year-old farm boy who discovers he may be the legendary \"Dragon Striker\", and joins a team of underdogs to take on the school champions, while fighting to prevent an ancient evil from resurfacing.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/dragon-striker"
-        }
-      ]
-    },
-    {
-      "id": "tt4384086",
-      "type": "series",
-      "name": "Life in Pieces",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/124385621/s718/life-in-pieces.jpg",
-      "releaseInfo": "2015",
-      "description": "Comedy about one big happy family and their sometimes awkward, often hilarious and ultimately beautiful milestone moments as told by its various members.  Of the three siblings, middle child Matt may have just found his true love, his co-worker, Colleen; his coddled youngest brother, Greg, and his wife, Jen, are overwhelmed by the birth of their first child; and the eldest, Heather, and her husband, Tim, are dreading their impending empty nest so much, they're considering having another baby. Their parents are Joan the family's adoring matriarch who would do anything for her kids - as long as she agrees with it - and John, the gregarious patriarch who's searching for ways to soften the blow of turning 70. As the family's lives unfold in four short stories each week, they try to savor these little pieces of time that flash by but stay with you forever, because these moments add up to what life's all about.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/life-in-pieces"
-        }
-      ]
-    },
-    {
-      "id": "tt20096840",
-      "type": "series",
-      "name": "La Mesías",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/351091582/s718/la-mesias.jpg",
-      "releaseInfo": "2023",
-      "description": "The viral video of a Christian pop group made up of several sisters has an enormous effect on the life of Enric, a man tormented by a childhood marked by religious fanaticism and the yoke of a mother with messianic delirium.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/la-mesias"
-        }
-      ]
-    },
-    {
-      "id": "tt50931130",
-      "type": "series",
-      "name": "90 Day: Florida",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/357065010/s718/90-day-florida.jpg",
-      "releaseInfo": "2026",
-      "description": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/90-day-florida"
-        }
-      ]
-    },
-    {
-      "id": "tt13530014",
-      "type": "series",
-      "name": "Signs of a Psychopath",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/204095638/s718/signs-of-a-psychopath.jpg",
-      "releaseInfo": "2020",
-      "description": "This harrowing half-hour archive series revisits some of the most brutal killers in modern history, reviewing news footage and the words of the killers themselves to see which terrifying traits each killer exhibited. What are the signs...of evil?",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/signs-of-a-psychopath"
-        }
-      ]
-    },
-    {
-      "id": "tt0835010",
-      "type": "series",
-      "name": "How It's Made",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/256771693/s718/how-its-made.jpg",
-      "releaseInfo": "2001",
-      "description": "Have you ever wondered how the products you use every day are made? How It's Made leads you through the process of how everyday products, such as apple juice, skateboards, engines, contact lenses, and many more objects are manufactured.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/how-its-made"
-        }
-      ]
-    },
-    {
-      "id": "tt18257378",
-      "type": "series",
-      "name": "The Dynasty",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/311322761/s718/the-dynasty.jpg",
+      "poster": "https://images.justwatch.com/poster/340562993/s718/beast-games.jpg",
       "releaseInfo": "2024",
-      "description": "A 10-part series featuring never-before-seen footage of the New England Patriots' 20-year journey from struggling franchise to football dynasty. In the process, Tom Brady, Bill Belichick, and Robert Kraft reveal the cost of greatness.",
+      "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-dynasty"
+          "url": "https://justwatch.com/us/tv-show/beast-games"
         }
       ]
     },
     {
-      "id": "tt12329702",
+      "id": "tt1634549",
+      "type": "series",
+      "name": "Millennium",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354970593/s718/millennium-2010.jpg",
+      "releaseInfo": "2010",
+      "description": "Investigative journalist Mikael Blomkvist is drawn into an endlessly dark world, with enigmatic hacker Lisbeth Salander his only guide.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/millennium-2010"
+        }
+      ]
+    },
+    {
+      "id": "tt7462410",
+      "type": "series",
+      "name": "The Wheel of Time",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307296420/s718/the-wheel-of-time.jpg",
+      "releaseInfo": "2021",
+      "description": "The lives of five young villagers change forever when a strange and powerful woman arrives, claiming one of them is the child of an ancient prophecy with the power to tip the balance between Light and Dark forever. They must choose whether to trust this stranger – and each other – with the fate of the world before the Dark One breaks out of His prison, and the Last Battle begins.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-wheel-of-time"
+        }
+      ]
+    },
+    {
+      "id": "tt37678101",
+      "type": "series",
+      "name": "Bluey Cookalongs",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/333753130/s718/bluey-cookalongs.jpg",
+      "releaseInfo": "2025",
+      "description": "Australian families in their kitchens, creating delicious memories with kid-safe knives, family recipes, and giggles. These cooking adventures celebrate the joy of making, sharing, and failing together.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/bluey-cookalongs"
+        }
+      ]
+    },
+    {
+      "id": "tt8676618",
+      "type": "series",
+      "name": "Drain the Oceans",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/186392013/s718/drain-the-ocean.jpg",
+      "releaseInfo": "2018",
+      "description": "Maritime mysteries—old and new—come to life in this series, combining scientific data and digital re-creations to reveal shipwrecks, treasures, and sunken cities on the bottom of lakes, seas and oceans around the world.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/drain-the-ocean"
+        }
+      ]
+    },
+    {
+      "id": "tt1086761",
+      "type": "series",
+      "name": "Keeping Up with the Kardashians",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/243647342/s718/keeping-up-with-the-kardashians.jpg",
+      "releaseInfo": "2007",
+      "description": "A peek inside the exploits and privileged private lives of the blended Kardashian-Jenner family, including sisters Kim, Kourtney and Khloé.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/keeping-up-with-the-kardashians"
+        }
+      ]
+    },
+    {
+      "id": "tt4145054",
+      "type": "series",
+      "name": "Shadowhunters",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/50372969/s718/shadowhunters.jpg",
+      "releaseInfo": "2016",
+      "description": "When Clary Fray's mother has disappeared, Clary joins a band of Shadowhunters; demon killing hunters, and gets caught up in a plan to save the world.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/shadowhunters"
+        }
+      ]
+    },
+    {
+      "id": "tt1587678",
+      "type": "series",
+      "name": "Happy Endings",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/306395489/s718/happy-endings.jpg",
+      "releaseInfo": "2011",
+      "description": "A fresh and funny take on modern friendship and what one urban family will do to stay friends after the perfect couple who brought them all together break up on their wedding day. The failed wedding forces them all to question their life choices. Then there are Alex and Dave themselves, who strike a truce and must learn to live with the changes their breakup has brought.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/happy-endings"
+        }
+      ]
+    },
+    {
+      "id": "tt22485826",
+      "type": "series",
+      "name": "Bookie",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/322309515/s718/bookie.jpg",
+      "releaseInfo": "2023",
+      "description": "A veteran bookie struggles to survive the impending legalization of sports gambling, increasingly unstable clients, family, co-workers, and a lifestyle that bounces him around every corner of Los Angeles, high and low.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/bookie"
+        }
+      ]
+    },
+    {
+      "id": "tt1446611",
+      "type": "series",
+      "name": "Falling Angel",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346744628/s718/mas-sabe-el-diablo.jpg",
+      "releaseInfo": "2009",
+      "description": "Set in New York, the serial features the street-wise Ángel, who treats life as a game he plays to win. He tangles with the power-hungry Martín, who is engaged to a stunning, feisty lawyer named Manuela. She decides to defend Ángel, even though Martín wants to destroy him. Neither of the men know that Ángel is Martín's own son. Our hero learns that love is the only key to survival.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/mas-sabe-el-diablo"
+        }
+      ]
+    },
+    {
+      "id": "tt12327578",
       "type": "series",
       "name": "Star Trek: Strange New Worlds",
       "posterShape": "poster",
@@ -225,66 +337,66 @@
       ]
     },
     {
-      "id": "tt5459372",
+      "id": "tt1837576",
       "type": "series",
-      "name": "Acapulco Shore",
+      "name": "Scandal",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307689571/s718/acapulco-shore.jpg",
-      "releaseInfo": "2014",
-      "description": "A reality-based look at the vapid lives of several Mexican 20-somethings and their respective friends and/or hook-ups during their stay in Acapulco for a Summer vacation.",
+      "poster": "https://images.justwatch.com/poster/284091449/s718/scandal.jpg",
+      "releaseInfo": "2012",
+      "description": "Everyone has secrets and Olivia Pope has dedicated her life to protecting and defending the public images of the elite by keeping those secrets under wraps. Pope and her team are at the top of their game when it comes to getting the job done for their clients, but it becomes apparent that these \"gladiators in suits,\" who specialize in fixing the lives of other people, have trouble fixing those closest at hand -- their own.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/acapulco-shore"
+          "url": "https://justwatch.com/us/tv-show/scandal"
         }
       ]
     },
     {
-      "id": "tt27847954",
+      "id": "tt30422102",
       "type": "series",
-      "name": "My Nightmare Stalker: The Eva LaRue Story",
+      "name": "The Lost Tapes",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354823997/s718/my-nightmare-stalker-the-eva-larue-story.jpg",
-      "releaseInfo": "2025",
-      "description": "The harrowing true story of how actress Eva LaRue and her daughter Kaya endured 12 years of terror at the hands of a relentless stalker. Operating from the shadows, he taunted and terrorized their lives while his identity remained a mystery, even to the FBI. In this gripping account, Eva reveals the constant fear, emotional toll, and the resolve, courage and resilience it took to protect her family.",
+      "poster": "https://images.justwatch.com/poster/309381493/s718/the-lost-tapes.jpg",
+      "releaseInfo": "2016",
+      "description": "Encounter the Pearl Harbor attacks, the L.A. riots, the Son of Sam murders and Patty Hearst's kidnapping the way they unfolded on TVs and radios across America. We present these shocking events from the 20th century, not through traditional journalistic reportage, but in real-time, as they were covered by national and local news broadcasts. This footage, much of which has not been seen in decades, gives an intimacy and immediacy to stories we thought we knew but will now rediscover through a unique perspective.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/my-nightmare-stalker-the-eva-larue-story"
+          "url": "https://justwatch.com/us/tv-show/the-lost-tapes"
         }
       ]
     },
     {
-      "id": "tt48498830",
+      "id": "tt0103516",
       "type": "series",
-      "name": "America's Got Talent",
+      "name": "Prime Suspect",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/347224608/s718/americas-got-talent.jpg",
-      "releaseInfo": "2006",
-      "description": "A weekly talent competition where an array of performers – from singers and dancers, to comedians and novelty acts – vie for a $1 million cash prize.",
+      "poster": "https://images.justwatch.com/poster/242423828/s718/prime-suspect.jpg",
+      "releaseInfo": "1991",
+      "description": "Highly skilled Detective Inspector Jane Tennison battles to prove herself in a male dominated world.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/americas-got-talent"
+          "url": "https://justwatch.com/us/tv-show/prime-suspect"
         }
       ]
     },
     {
-      "id": "tt8001226",
+      "id": "tt36881756",
       "type": "series",
-      "name": "The War of the Worlds",
+      "name": "ted: the animated series",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/150301101/s718/the-war-of-the-worlds.jpg",
-      "releaseInfo": "2019",
-      "description": "In Edwardian England, George and his partner Amy attempt to defy society and start a life together as they face the escalating terror of an alien invasion, fighting for their lives against an enemy beyond their comprehension.",
+      "poster": "https://images.justwatch.com/poster/358583818/s718/ted-the-animated-series.jpg",
+      "releaseInfo": "2026",
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-war-of-the-worlds"
+          "url": "https://justwatch.com/us/tv-show/ted-the-animated-series"
         }
       ]
     }
