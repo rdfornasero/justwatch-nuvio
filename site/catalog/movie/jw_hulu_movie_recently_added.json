@@ -1,50 +1,66 @@
 {
   "metas": [
     {
-      "id": "tt53600164",
+      "id": "tt28324464",
       "type": "movie",
-      "name": "The X-Files: I Want to Believe – Vrach Frankenshteyn",
+      "name": "Home Alone 2: Lost in New York",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/350188538/s718/the-x-files-i-want-to-believe-vrach-frankenshteyn.jpg",
+      "poster": "https://images.justwatch.com/poster/162701171/s718/home-alone-2-lost-in-new-york.jpg",
+      "releaseInfo": "1992",
+      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/home-alone-2-lost-in-new-york"
+        }
+      ]
+    },
+    {
+      "id": "tt11388416",
+      "type": "movie",
+      "name": "Ida Red",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/253035610/s718/ida-red-2021.jpg",
+      "releaseInfo": "2021",
+      "description": "Ida Red may not survive her 20-year prison sentence for armed robbery. She turns to her son, Wyatt, for one last job and a chance to regain her freedom.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/ida-red-2021"
+        }
+      ]
+    },
+    {
+      "id": "tt12261776",
+      "type": "movie",
+      "name": "65",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/304178275/s718/65.jpg",
+      "releaseInfo": "2023",
+      "description": "65 million years ago, the only 2 survivors of a spaceship from Somaris that crash-landed on Earth, must fend off dinosaurs to reach the escape vessel in time before an imminent asteroid strike threatens to destroy the planet.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/65"
+        }
+      ]
+    },
+    {
+      "id": "tt41296534",
+      "type": "movie",
+      "name": "Melcow Pondicherry",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358620042/s718/melcow-pondicherry.jpg",
       "releaseInfo": "2026",
-      "description": "Chris Carter’s Vrach Frankenshteyn cut features the same core plot as the original theatrical release—with Mulder and Scully pulled back into the FBI by a disgraced, psychic priest (Father Joe) to investigate the kidnapping of women. However, this version restores Carter's original, grislier medical gore and darker tone",
+      "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-x-files-i-want-to-believe-vrach-frankenshteyn"
-        }
-      ]
-    },
-    {
-      "id": "tt13964560",
-      "type": "movie",
-      "name": "The Astronaut",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/336240815/s718/the-astronaut.jpg",
-      "releaseInfo": "2025",
-      "description": "After returning from her first space mission, astronaut Sam Walker is placed under NASA’s care at a high security house for rehabilitation and medical testing. However, when disturbing occurrences begin happening around the property, she fears that something extraterrestrial has followed her back to Earth.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-astronaut"
-        }
-      ]
-    },
-    {
-      "id": "tt0253867",
-      "type": "movie",
-      "name": "The Sweetest Thing",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302423406/s718/the-sweetest-thing.jpg",
-      "releaseInfo": "2002",
-      "description": "Christina's love life is stuck in neutral. After years of avoiding the hazards of a meaningful relationship, one night while club-hopping with her girlfriends, she meets Peter, her perfect match. Fed up with playing games, she finally gets the courage to let her guard down and follow her heart, only to discover that Peter has suddenly left town. Accompanied by Courtney, she sets out to capture the one that got away.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/the-sweetest-thing"
+          "url": "https://justwatch.com/us/movie/melcow-pondicherry"
         }
       ]
     }

@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt3562310",
+      "id": "tt28014018",
+      "type": "movie",
+      "name": "Paranormal Activity",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/65372476/s718/paranormal-activity.jpg",
+      "releaseInfo": "2009",
+      "description": "After a young, middle-class couple moves into what seems like a typical suburban house, they become increasingly disturbed by a presence that may or may not be demonic, but is certainly the most active in the middle of the night.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/paranormal-activity"
+        }
+      ]
+    },
+    {
+      "id": "tt1723121",
       "type": "movie",
       "name": "We're the Millers",
       "posterShape": "poster",
@@ -17,18 +33,18 @@
       ]
     },
     {
-      "id": "tt0427152",
+      "id": "tt7967302",
       "type": "movie",
-      "name": "Dinner for Schmucks",
+      "name": "The King of Kings",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/343722319/s718/dinner-for-schmucks.jpg",
-      "releaseInfo": "2010",
-      "description": "Rising executive Tim Conrad works for a boss who hosts a monthly dinner in which the guest who brings the biggest buffoon gets a career-boost. Tim plans on not attending until he meets Barry, a man who builds dioramas using stuffed mice. Barry's blundering but good intentions send Tim's life into a downward spiral, threatening a major business deal and possibly scuttling Tim's engagement to his fiancee.",
+      "poster": "https://images.justwatch.com/poster/326224700/s718/the-king-of-kings-2025.jpg",
+      "releaseInfo": "2025",
+      "description": "Through a father's vivid storytelling, a boy journeys through Jesus' life, from humble beginnings to ultimate sacrifice. Along the way, he discovers the transformative power of faith.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/dinner-for-schmucks"
+          "url": "https://justwatch.com/us/movie/the-king-of-kings-2025"
         }
       ]
     }

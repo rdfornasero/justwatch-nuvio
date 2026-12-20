@@ -1,3 +1,36 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tt7243884",
+      "type": "series",
+      "name": "Catherine the Great",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/152640781/s718/catherine-the-great.jpg",
+      "releaseInfo": "2019",
+      "description": "This four-part historical drama follows the end of Catherine the Great's reign and her affair with Russian military leader Grigory Potemkin that helped shape the future of Russian politics.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/catherine-the-great"
+        }
+      ]
+    },
+    {
+      "id": "tt18078792",
+      "type": "series",
+      "name": "The Ghost Town Terror",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/272380413/s718/the-ghost-town-terror.jpg",
+      "releaseInfo": "2022",
+      "description": "After more than a year of paranormal attacks, including unexplained scratches, apparitions, disembodied voices and poltergeist activity, Karen and her family - daughter Chloe, 20, and sons Cameron, 21, and Colby, 15 - are distraught and in dire need of help. Paranormal investigator Tim Wood and paranormal researcher Sapphire Sandalo come to their aid and soon discover the entire town has a disturbingly dark history, and an oppressive energy has taken over.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-ghost-town-terror"
+        }
+      ]
+    }
+  ]
 }

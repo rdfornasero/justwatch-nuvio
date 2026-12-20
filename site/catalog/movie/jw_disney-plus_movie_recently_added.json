@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt33398387",
+      "id": "tt28324464",
+      "type": "movie",
+      "name": "Home Alone 2: Lost in New York",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/162701171/s718/home-alone-2-lost-in-new-york.jpg",
+      "releaseInfo": "1992",
+      "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/home-alone-2-lost-in-new-york"
+        }
+      ]
+    },
+    {
+      "id": "tt0486576",
       "type": "movie",
       "name": "Fantastic Four: Rise of the Silver Surfer",
       "posterShape": "poster",
@@ -17,7 +33,7 @@
       ]
     },
     {
-      "id": "tt29894431",
+      "id": "tt0120915",
       "type": "movie",
       "name": "Star Wars: Episode I - The Phantom Menace",
       "posterShape": "poster",
@@ -33,18 +49,50 @@
       ]
     },
     {
-      "id": "tt52718300",
+      "id": "tt1389137",
       "type": "movie",
-      "name": "When the world stands still",
+      "name": "We Bought a Zoo",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358639958/s718/when-the-world-stands-still.jpg",
-      "releaseInfo": "2026",
-      "description": "When the World Stands Still is an epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, revealing why it means so much more than a game. A breathtaking cinematic experience that immerses audiences in the extraordinary power of football.",
+      "poster": "https://images.justwatch.com/poster/178258181/s718/we-bought-a-zoo.jpg",
+      "releaseInfo": "2011",
+      "description": "Benjamin has lost his wife and, in a bid to start his life over, purchases a large house that has a zoo – welcome news for his daughter, but his son is not happy about it. The zoo is in need of renovation and Benjamin sets about the work with the head keeper and the rest of the staff, but, the zoo soon runs into financial trouble.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/when-the-world-stands-still"
+          "url": "https://justwatch.com/us/movie/we-bought-a-zoo"
+        }
+      ]
+    },
+    {
+      "id": "tt33395815",
+      "type": "movie",
+      "name": "An Almost Christmas Story",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/322123762/s718/an-almost-christmas-story.jpg",
+      "releaseInfo": "2024",
+      "description": "A young owl meets a lost little girl in New York City. Together, they try to get home for Christmas.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/an-almost-christmas-story"
+        }
+      ]
+    },
+    {
+      "id": "tt0116683",
+      "type": "movie",
+      "name": "James and the Giant Peach",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/175532383/s718/james-and-the-giant-peach.jpg",
+      "releaseInfo": "1996",
+      "description": "When the young orphan boy James spills a magic bag of crocodile tongues, he finds himself in possession of a giant peach that flies him away to strange lands.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/james-and-the-giant-peach"
         }
       ]
     }
