@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt0104431",
+      "id": "tt28324464",
       "type": "movie",
       "name": "Home Alone 2: Lost in New York",
       "posterShape": "poster",
@@ -17,7 +17,55 @@
       ]
     },
     {
-      "id": "tt1869414",
+      "id": "tt7975244",
+      "type": "movie",
+      "name": "Jumanji: The Next Level",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/156608530/s718/jumanji-the-next-level.jpg",
+      "releaseInfo": "2019",
+      "description": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/jumanji-the-next-level"
+        }
+      ]
+    },
+    {
+      "id": "tt5513998",
+      "type": "movie",
+      "name": "X-Men: Days of Future Past",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/31930961/s718/x-men-days-of-future-past.jpg",
+      "releaseInfo": "2014",
+      "description": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past – to save our future.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/x-men-days-of-future-past"
+        }
+      ]
+    },
+    {
+      "id": "tt0460593",
+      "type": "movie",
+      "name": "Under Wraps",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356886675/s718/under-wraps.jpg",
+      "releaseInfo": "1997",
+      "description": "A comedy-adventure in which three twelve-year-olds have a close encounter with a 3,000-year-old mummy. Marshall, Gilbert and Amy accidentally set the mummy free, but if they don't get him back to his resting place by midnight on Halloween, he'll turn into dust and lose his only chance of being reunited with his long-lost love.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/under-wraps"
+        }
+      ]
+    },
+    {
+      "id": "tt0486576",
       "type": "movie",
       "name": "Fantastic Four: Rise of the Silver Surfer",
       "posterShape": "poster",
