@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tt47723123",
+      "type": "series",
+      "name": "Esref Tek",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358337929/s718/.jpg",
+      "releaseInfo": "2026",
+      "description": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become."
+    },
+    {
       "id": "tt36634761",
       "type": "series",
       "name": "Unaccustomed Earth",
@@ -15,15 +24,6 @@
           "url": "https://justwatch.com/us/tv-show/unaccustomed-earth"
         }
       ]
-    },
-    {
-      "id": "tt47723123",
-      "type": "series",
-      "name": "Esref Tek",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358337929/s718/.jpg",
-      "releaseInfo": "2026",
-      "description": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become."
     },
     {
       "id": "tt37196475",
@@ -42,18 +42,18 @@
       ]
     },
     {
-      "id": "tt12324366",
+      "id": "tt26598805",
       "type": "series",
-      "name": "Percy Jackson and the Olympians",
+      "name": "Nocturne",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/309999240/s718/percy-jackson-and-the-olympians.jpg",
-      "releaseInfo": "2023",
-      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
+      "releaseInfo": "2026",
+      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/percy-jackson-and-the-olympians"
+          "url": "https://justwatch.com/us/tv-show/nocturne"
         }
       ]
     },
@@ -90,22 +90,6 @@
       ]
     },
     {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
-      "releaseInfo": "2026",
-      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/nocturne"
-        }
-      ]
-    },
-    {
       "id": "tt9813792",
       "type": "series",
       "name": "FROM",
@@ -118,6 +102,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/from"
+        }
+      ]
+    },
+    {
+      "id": "tt0436992",
+      "type": "series",
+      "name": "Doctor Who",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307662851/s718/doctor-who.jpg",
+      "releaseInfo": "2005",
+      "description": "Continuing on from Doctor Who (1963), this revival follows the further adventures of the Doctor and their companions as they encounter various alien threats and save civilizations on different planets and time periods.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/doctor-who"
         }
       ]
     },
@@ -138,18 +138,34 @@
       ]
     },
     {
-      "id": "tt0436992",
+      "id": "tt12324366",
       "type": "series",
-      "name": "Doctor Who",
+      "name": "Percy Jackson and the Olympians",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307662851/s718/doctor-who.jpg",
-      "releaseInfo": "2005",
-      "description": "Continuing on from Doctor Who (1963), this revival follows the further adventures of the Doctor and their companions as they encounter various alien threats and save civilizations on different planets and time periods.",
+      "poster": "https://images.justwatch.com/poster/309999240/s718/percy-jackson-and-the-olympians.jpg",
+      "releaseInfo": "2023",
+      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/doctor-who"
+          "url": "https://justwatch.com/us/tv-show/percy-jackson-and-the-olympians"
+        }
+      ]
+    },
+    {
+      "id": "tt37022512",
+      "type": "series",
+      "name": "The Other Bennet Sister",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340267808/s718/the-other-bennet-sister.jpg",
+      "releaseInfo": "2026",
+      "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-other-bennet-sister"
         }
       ]
     },
@@ -186,6 +202,22 @@
       ]
     },
     {
+      "id": "tt7686464",
+      "type": "series",
+      "name": "A Christmas Carol",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/341614491/s718/a-christmas-carol.jpg",
+      "releaseInfo": "2019",
+      "description": "Ebenezer Scrooge experiences a dark night of the soul - past, present and future.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/a-christmas-carol"
+        }
+      ]
+    },
+    {
       "id": "tt15203646",
       "type": "series",
       "name": "Bad Monkey",
@@ -214,22 +246,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/dexter-resurrection"
-        }
-      ]
-    },
-    {
-      "id": "tt37022512",
-      "type": "series",
-      "name": "The Other Bennet Sister",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340267808/s718/the-other-bennet-sister.jpg",
-      "releaseInfo": "2026",
-      "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-other-bennet-sister"
         }
       ]
     },
@@ -266,22 +282,6 @@
       ]
     },
     {
-      "id": "tt31710249",
-      "type": "series",
-      "name": "Stick",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/332253389/s718/stick.jpg",
-      "releaseInfo": "2025",
-      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/stick"
-        }
-      ]
-    },
-    {
       "id": "tt8000638",
       "type": "series",
       "name": "Sorry for Your Loss",
@@ -314,66 +314,18 @@
       ]
     },
     {
-      "id": "tt36843594",
+      "id": "tt31710249",
       "type": "series",
-      "name": "DIG",
+      "name": "Stick",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354463094/s718/dig-2026.jpg",
-      "releaseInfo": "2026",
-      "description": "Follow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspiracy.",
+      "poster": "https://images.justwatch.com/poster/332253389/s718/stick.jpg",
+      "releaseInfo": "2025",
+      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/dig-2026"
-        }
-      ]
-    },
-    {
-      "id": "tt7686464",
-      "type": "series",
-      "name": "A Christmas Carol",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/341614491/s718/a-christmas-carol.jpg",
-      "releaseInfo": "2019",
-      "description": "Ebenezer Scrooge experiences a dark night of the soul - past, present and future.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/a-christmas-carol"
-        }
-      ]
-    },
-    {
-      "id": "tt36881756",
-      "type": "series",
-      "name": "ted: the animated series",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358583818/s718/ted-the-animated-series.jpg",
-      "releaseInfo": "2026",
-      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/ted-the-animated-series"
-        }
-      ]
-    },
-    {
-      "id": "tt36303968",
-      "type": "series",
-      "name": "Furious",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348297009/s718/furious.jpg",
-      "releaseInfo": "2026",
-      "description": "FBI agent Alice Black is on the hunt for a mysterious and calculating female serial killer. Both walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/furious"
+          "url": "https://justwatch.com/us/tv-show/stick"
         }
       ]
     },
@@ -394,34 +346,34 @@
       ]
     },
     {
-      "id": "tt36153709",
+      "id": "tt36303968",
       "type": "series",
-      "name": "The Fall and Rise of Reggie Dinkins",
+      "name": "Furious",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356811221/s718/the-fall-and-rise-of-reggie-dinkins.jpg",
+      "poster": "https://images.justwatch.com/poster/348297009/s718/furious.jpg",
       "releaseInfo": "2026",
-      "description": "A disgraced former football player is on a mission to rehabilitate his image.",
+      "description": "FBI agent Alice Black is on the hunt for a mysterious and calculating female serial killer. Both walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-fall-and-rise-of-reggie-dinkins"
+          "url": "https://justwatch.com/us/tv-show/furious"
         }
       ]
     },
     {
-      "id": "tt31510819",
+      "id": "tt36843594",
       "type": "series",
-      "name": "MobLand",
+      "name": "DIG",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354739547/s718/mobland.jpg",
-      "releaseInfo": "2025",
-      "description": "Two mob families clash in a war that threatens to topple empires and lives.",
+      "poster": "https://images.justwatch.com/poster/354463094/s718/dig-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "Follow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspiracy.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mobland"
+          "url": "https://justwatch.com/us/tv-show/dig-2026"
         }
       ]
     },
@@ -458,66 +410,18 @@
       ]
     },
     {
-      "id": "tt0287839",
+      "id": "tt0098904",
       "type": "series",
-      "name": "Frank Herbert's Children of Dune",
+      "name": "Seinfeld",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/239582454/s718/frank-herberts-children-of-dune.jpg",
-      "releaseInfo": "2003",
-      "description": "Twelve years following the events of Dune, the Atreides family must overcome a conspiracy that threatens to destroy their legacy and undermine their House in the eyes of The Empire. Only Paul's children can prevent this catastrophe from destroying everything and saving House Atreides from this malevolent force.",
+      "poster": "https://images.justwatch.com/poster/88470521/s718/seinfeld.jpg",
+      "releaseInfo": "1989",
+      "description": "A stand-up comedian and his three offbeat friends weather the pitfalls and payoffs of life in New York City in the '90s. It's a show about nothing.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/frank-herberts-children-of-dune"
-        }
-      ]
-    },
-    {
-      "id": "tt52101992",
-      "type": "series",
-      "name": "TIMBERLAKE",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358230452/s718/timberlake.jpg",
-      "releaseInfo": "2026",
-      "description": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/timberlake"
-        }
-      ]
-    },
-    {
-      "id": "tt0239195",
-      "type": "series",
-      "name": "Survivor",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354943607/s718/survivor.jpg",
-      "releaseInfo": "2000",
-      "description": "A reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/survivor"
-        }
-      ]
-    },
-    {
-      "id": "tt33270224",
-      "type": "series",
-      "name": "Cupertino",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354321948/s718/cupertino.jpg",
-      "releaseInfo": "2026",
-      "description": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/cupertino"
+          "url": "https://justwatch.com/us/tv-show/seinfeld"
         }
       ]
     },
@@ -538,22 +442,6 @@
       ]
     },
     {
-      "id": "tt23541316",
-      "type": "series",
-      "name": "Joan",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/323297830/s718/joan.jpg",
-      "releaseInfo": "2024",
-      "description": "A penniless mother makes an impulsive decision in the jewellery shop where she works, and is propelled into a different world.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/joan"
-        }
-      ]
-    },
-    {
       "id": "tt31938062",
       "type": "series",
       "name": "The Pitt",
@@ -570,178 +458,82 @@
       ]
     },
     {
-      "id": "tt13589004",
+      "id": "tt0287839",
       "type": "series",
-      "name": "The Twelve",
+      "name": "Frank Herbert's Children of Dune",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300825913/s718/the-twelve-2022.jpg",
-      "releaseInfo": "2022",
-      "description": "Behind the facade of their anonymity of jury duty twelve ordinary people bring with them their own histories. Lives that are as complex as the trial, full of fractured dreams, shameful secrets, hope, fears, personal trauma and prejudice.",
+      "poster": "https://images.justwatch.com/poster/239582454/s718/frank-herberts-children-of-dune.jpg",
+      "releaseInfo": "2003",
+      "description": "Twelve years following the events of Dune, the Atreides family must overcome a conspiracy that threatens to destroy their legacy and undermine their House in the eyes of The Empire. Only Paul's children can prevent this catastrophe from destroying everything and saving House Atreides from this malevolent force.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-twelve-2022"
+          "url": "https://justwatch.com/us/tv-show/frank-herberts-children-of-dune"
         }
       ]
     },
     {
-      "id": "tt14466018",
+      "id": "tt36153709",
       "type": "series",
-      "name": "Blue Lights",
+      "name": "The Fall and Rise of Reggie Dinkins",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355081093/s718/blue-lights.jpg",
-      "releaseInfo": "2023",
-      "description": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/blue-lights"
-        }
-      ]
-    },
-    {
-      "id": "tt17491088",
-      "type": "series",
-      "name": "The Diplomat",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/304992451/s718/the-diplomat.jpg",
-      "releaseInfo": "2023",
-      "description": "In the midst of an international crisis, Kate Wyler, a career diplomat, lands in a high-profile job for which she is not suited, with tectonic implications for her marriage and her political future.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-diplomat"
-        }
-      ]
-    },
-    {
-      "id": "tt31812476",
-      "type": "series",
-      "name": "Beast Games",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340562993/s718/beast-games.jpg",
-      "releaseInfo": "2024",
-      "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/beast-games"
-        }
-      ]
-    },
-    {
-      "id": "tt21097264",
-      "type": "series",
-      "name": "East of Eden",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/345990721/s718/east-of-eden-0.jpg",
+      "poster": "https://images.justwatch.com/poster/356811221/s718/the-fall-and-rise-of-reggie-dinkins.jpg",
       "releaseInfo": "2026",
-      "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+      "description": "A disgraced former football player is on a mission to rehabilitate his image.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/east-of-eden-0"
+          "url": "https://justwatch.com/us/tv-show/the-fall-and-rise-of-reggie-dinkins"
         }
       ]
     },
     {
-      "id": "tt32378211",
+      "id": "tt33270224",
       "type": "series",
-      "name": "Mistletoe Murders",
+      "name": "Cupertino",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/337767760/s718/mistletoe-murders.jpg",
-      "releaseInfo": "2024",
-      "description": "Emily Lane is a good-natured Christmas shop owner with a secret past. When local murders begin to pop up in Fletcher’s Grove, Emily can’t help but to use her unique talents from her past life to help solve murders that affect people in her new life. She crosses paths with Detective Sam Wilner who she starts to make a connection with, until he comes to learn there is more to Emily than meets the eye.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mistletoe-murders"
-        }
-      ]
-    },
-    {
-      "id": "tt23112594",
-      "type": "series",
-      "name": "VisionQuest",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348281318/s718/visionquest-1.jpg",
+      "poster": "https://images.justwatch.com/poster/354321948/s718/cupertino.jpg",
       "releaseInfo": "2026",
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "description": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/visionquest-1"
+          "url": "https://justwatch.com/us/tv-show/cupertino"
         }
       ]
     },
     {
-      "id": "tt31289994",
+      "id": "tt31510819",
       "type": "series",
-      "name": "The Lowdown",
+      "name": "MobLand",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/336576552/s718/the-sensitive-kind.jpg",
+      "poster": "https://images.justwatch.com/poster/354739547/s718/mobland.jpg",
       "releaseInfo": "2025",
-      "description": "A determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth.",
+      "description": "Two mob families clash in a war that threatens to topple empires and lives.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-sensitive-kind"
+          "url": "https://justwatch.com/us/tv-show/mobland"
         }
       ]
     },
     {
-      "id": "tt11218290",
+      "id": "tt23541316",
       "type": "series",
-      "name": "Sweetpea",
+      "name": "Joan",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/321537502/s718/sweetpea.jpg",
+      "poster": "https://images.justwatch.com/poster/323297830/s718/joan.jpg",
       "releaseInfo": "2024",
-      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+      "description": "A penniless mother makes an impulsive decision in the jewellery shop where she works, and is propelled into a different world.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/sweetpea"
-        }
-      ]
-    },
-    {
-      "id": "tt0142032",
-      "type": "series",
-      "name": "Frank Herbert's Dune",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/300731821/s718/frank-herberts-dune.jpg",
-      "releaseInfo": "2000",
-      "description": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel. The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune. Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/frank-herberts-dune"
-        }
-      ]
-    },
-    {
-      "id": "tt0052520",
-      "type": "series",
-      "name": "The Twilight Zone",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/79970590/s718/the-twilight-zone-1959.jpg",
-      "releaseInfo": "1959",
-      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-twilight-zone-1959"
+          "url": "https://justwatch.com/us/tv-show/joan"
         }
       ]
     },
@@ -762,6 +554,182 @@
       ]
     },
     {
+      "id": "tt36881756",
+      "type": "series",
+      "name": "ted: the animated series",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358583818/s718/ted-the-animated-series.jpg",
+      "releaseInfo": "2026",
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ted-the-animated-series"
+        }
+      ]
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "name": "Sweetpea",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/321537502/s718/sweetpea.jpg",
+      "releaseInfo": "2024",
+      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/sweetpea"
+        }
+      ]
+    },
+    {
+      "id": "tt0052520",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/79970590/s718/the-twilight-zone-1959.jpg",
+      "releaseInfo": "1959",
+      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-twilight-zone-1959"
+        }
+      ]
+    },
+    {
+      "id": "tt0142032",
+      "type": "series",
+      "name": "Frank Herbert's Dune",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/300731821/s718/frank-herberts-dune.jpg",
+      "releaseInfo": "2000",
+      "description": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel. The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune. Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/frank-herberts-dune"
+        }
+      ]
+    },
+    {
+      "id": "tt21097264",
+      "type": "series",
+      "name": "East of Eden",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/345990721/s718/east-of-eden-0.jpg",
+      "releaseInfo": "2026",
+      "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/east-of-eden-0"
+        }
+      ]
+    },
+    {
+      "id": "tt52101992",
+      "type": "series",
+      "name": "TIMBERLAKE",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358230452/s718/timberlake.jpg",
+      "releaseInfo": "2026",
+      "description": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/timberlake"
+        }
+      ]
+    },
+    {
+      "id": "tt32378211",
+      "type": "series",
+      "name": "Mistletoe Murders",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/337767760/s718/mistletoe-murders.jpg",
+      "releaseInfo": "2024",
+      "description": "Emily Lane is a good-natured Christmas shop owner with a secret past. When local murders begin to pop up in Fletcher’s Grove, Emily can’t help but to use her unique talents from her past life to help solve murders that affect people in her new life. She crosses paths with Detective Sam Wilner who she starts to make a connection with, until he comes to learn there is more to Emily than meets the eye.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/mistletoe-murders"
+        }
+      ]
+    },
+    {
+      "id": "tt13589004",
+      "type": "series",
+      "name": "The Twelve",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/300825913/s718/the-twelve-2022.jpg",
+      "releaseInfo": "2022",
+      "description": "Behind the facade of their anonymity of jury duty twelve ordinary people bring with them their own histories. Lives that are as complex as the trial, full of fractured dreams, shameful secrets, hope, fears, personal trauma and prejudice.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-twelve-2022"
+        }
+      ]
+    },
+    {
+      "id": "tt31289994",
+      "type": "series",
+      "name": "The Lowdown",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/336576552/s718/the-sensitive-kind.jpg",
+      "releaseInfo": "2025",
+      "description": "A determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-sensitive-kind"
+        }
+      ]
+    },
+    {
+      "id": "tt13111078",
+      "type": "series",
+      "name": "Lioness",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348254871/s718/special-ops-lioness.jpg",
+      "releaseInfo": "2023",
+      "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/special-ops-lioness"
+        }
+      ]
+    },
+    {
+      "id": "tt0239195",
+      "type": "series",
+      "name": "Survivor",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354943607/s718/survivor.jpg",
+      "releaseInfo": "2000",
+      "description": "A reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/survivor"
+        }
+      ]
+    },
+    {
       "id": "tt33332385",
       "type": "series",
       "name": "Widow's Bay",
@@ -778,178 +746,34 @@
       ]
     },
     {
-      "id": "tt0098904",
+      "id": "tt23112594",
       "type": "series",
-      "name": "Seinfeld",
+      "name": "VisionQuest",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/88470521/s718/seinfeld.jpg",
-      "releaseInfo": "1989",
-      "description": "A stand-up comedian and his three offbeat friends weather the pitfalls and payoffs of life in New York City in the '90s. It's a show about nothing.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/seinfeld"
-        }
-      ]
-    },
-    {
-      "id": "tt1196946",
-      "type": "series",
-      "name": "The Mentalist",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/176049752/s718/the-mentalist.jpg",
-      "releaseInfo": "2008",
-      "description": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-mentalist"
-        }
-      ]
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348311748/s718/the-body-2026.jpg",
+      "poster": "https://images.justwatch.com/poster/348281318/s718/visionquest-1.jpg",
       "releaseInfo": "2026",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-body-2026"
+          "url": "https://justwatch.com/us/tv-show/visionquest-1"
         }
       ]
     },
     {
-      "id": "tt21433690",
+      "id": "tt17491088",
       "type": "series",
-      "name": "St. Denis Medical",
+      "name": "The Diplomat",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356906573/s718/st-denis-medical.jpg",
-      "releaseInfo": "2024",
-      "description": "An eclectic group of underfunded yet dedicated doctors and nurses navigates caring for patients — and each other — while keeping it all together at an Oregon hospital.",
+      "poster": "https://images.justwatch.com/poster/304992451/s718/the-diplomat.jpg",
+      "releaseInfo": "2023",
+      "description": "In the midst of an international crisis, Kate Wyler, a career diplomat, lands in a high-profile job for which she is not suited, with tectonic implications for her marriage and her political future.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/st-denis-medical"
-        }
-      ]
-    },
-    {
-      "id": "tt10946316",
-      "type": "series",
-      "name": "The Institute",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/331844524/s718/the-institute.jpg",
-      "releaseInfo": "2025",
-      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-institute"
-        }
-      ]
-    },
-    {
-      "id": "tt33049767",
-      "type": "series",
-      "name": "Adults",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/333259657/s718/adults.jpg",
-      "releaseInfo": "2025",
-      "description": "A group of twenty-somethings in New York trying to be good people, despite being neither \"good\" nor \"people\" yet.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/adults"
-        }
-      ]
-    },
-    {
-      "id": "tt0460681",
-      "type": "series",
-      "name": "Supernatural",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/243989878/s718/supernatural.jpg",
-      "releaseInfo": "2005",
-      "description": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/supernatural"
-        }
-      ]
-    },
-    {
-      "id": "tt0072562",
-      "type": "series",
-      "name": "Saturday Night Live",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/336789164/s718/saturday-night-live.jpg",
-      "releaseInfo": "1975",
-      "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/saturday-night-live"
-        }
-      ]
-    },
-    {
-      "id": "tt4158110",
-      "type": "series",
-      "name": "Mr. Robot",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/74862694/s718/mr-robot.jpg",
-      "releaseInfo": "2015",
-      "description": "A young programmer, Elliot, suffers from a debilitating anti-social disorder and decides that he can only connect to people by hacking them. He wields his skills as a weapon to protect the people that he cares about. Elliot finds himself in the intersection between a cybersecurity firm he works for and the underworld organizations that are recruiting him to bring down corporate America.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/mr-robot"
-        }
-      ]
-    },
-    {
-      "id": "tt9140554",
-      "type": "series",
-      "name": "Loki",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/245222645/s718/loki.jpg",
-      "releaseInfo": "2021",
-      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/loki"
-        }
-      ]
-    },
-    {
-      "id": "tt0387764",
-      "type": "series",
-      "name": "Peep Show",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302450992/s718/peep-show.jpg",
-      "releaseInfo": "2003",
-      "description": "Two dysfunctional flatmates reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three...",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/peep-show"
+          "url": "https://justwatch.com/us/tv-show/the-diplomat"
         }
       ]
     },
@@ -986,82 +810,34 @@
       ]
     },
     {
-      "id": "tt1634549",
+      "id": "tt0386676",
       "type": "series",
-      "name": "Millennium",
+      "name": "The Office",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354970593/s718/millennium-2010.jpg",
-      "releaseInfo": "2010",
-      "description": "Investigative journalist Mikael Blomkvist is drawn into an endlessly dark world, with enigmatic hacker Lisbeth Salander his only guide.",
+      "poster": "https://images.justwatch.com/poster/305242125/s718/the-office-2005.jpg",
+      "releaseInfo": "2005",
+      "description": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, tedium and romance.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/millennium-2010"
+          "url": "https://justwatch.com/us/tv-show/the-office-2005"
         }
       ]
     },
     {
-      "id": "tt4276618",
+      "id": "tt14466018",
       "type": "series",
-      "name": "Strike",
+      "name": "Blue Lights",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/342846578/s718/c-b-strike.jpg",
-      "releaseInfo": "2017",
-      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "poster": "https://images.justwatch.com/poster/355081093/s718/blue-lights.jpg",
+      "releaseInfo": "2023",
+      "description": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/c-b-strike"
-        }
-      ]
-    },
-    {
-      "id": "tt2149175",
-      "type": "series",
-      "name": "The Americans",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/279050194/s718/the-americans.jpg",
-      "releaseInfo": "2013",
-      "description": "Set during the Cold War period in the 1980s, The Americans is the story of Elizabeth and Philip Jennings, two Soviet KGB officers posing as an American married couple in the suburbs of Washington D.C. and their neighbor, Stan Beeman, an FBI Counterintelligence agent.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-americans"
-        }
-      ]
-    },
-    {
-      "id": "tt0475784",
-      "type": "series",
-      "name": "Westworld",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/291720671/s718/westworld.jpg",
-      "releaseInfo": "2016",
-      "description": "At the intersection of the near future and the reimagined past, waits a world in which every human appetite can be indulged without consequence.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/westworld"
-        }
-      ]
-    },
-    {
-      "id": "tt3647998",
-      "type": "series",
-      "name": "Taboo",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/91735295/s718/taboo.jpg",
-      "releaseInfo": "2017",
-      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/taboo"
+          "url": "https://justwatch.com/us/tv-show/blue-lights"
         }
       ]
     },
@@ -1082,6 +858,230 @@
       ]
     },
     {
+      "id": "tt10946316",
+      "type": "series",
+      "name": "The Institute",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/331844524/s718/the-institute.jpg",
+      "releaseInfo": "2025",
+      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-institute"
+        }
+      ]
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176049752/s718/the-mentalist.jpg",
+      "releaseInfo": "2008",
+      "description": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-mentalist"
+        }
+      ]
+    },
+    {
+      "id": "tt4158110",
+      "type": "series",
+      "name": "Mr. Robot",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/74862694/s718/mr-robot.jpg",
+      "releaseInfo": "2015",
+      "description": "A young programmer, Elliot, suffers from a debilitating anti-social disorder and decides that he can only connect to people by hacking them. He wields his skills as a weapon to protect the people that he cares about. Elliot finds himself in the intersection between a cybersecurity firm he works for and the underworld organizations that are recruiting him to bring down corporate America.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/mr-robot"
+        }
+      ]
+    },
+    {
+      "id": "tt0460681",
+      "type": "series",
+      "name": "Supernatural",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/243989878/s718/supernatural.jpg",
+      "releaseInfo": "2005",
+      "description": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/supernatural"
+        }
+      ]
+    },
+    {
+      "id": "tt33049767",
+      "type": "series",
+      "name": "Adults",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/333259657/s718/adults.jpg",
+      "releaseInfo": "2025",
+      "description": "A group of twenty-somethings in New York trying to be good people, despite being neither \"good\" nor \"people\" yet.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/adults"
+        }
+      ]
+    },
+    {
+      "id": "tt14186672",
+      "type": "series",
+      "name": "Landman",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338958118/s718/landman.jpg",
+      "releaseInfo": "2024",
+      "description": "A modern-day tale of fortune seeking in the world of West Texas oil rigs.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/landman"
+        }
+      ]
+    },
+    {
+      "id": "tt21433690",
+      "type": "series",
+      "name": "St. Denis Medical",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356906573/s718/st-denis-medical.jpg",
+      "releaseInfo": "2024",
+      "description": "An eclectic group of underfunded yet dedicated doctors and nurses navigates caring for patients — and each other — while keeping it all together at an Oregon hospital.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/st-denis-medical"
+        }
+      ]
+    },
+    {
+      "id": "tt31812476",
+      "type": "series",
+      "name": "Beast Games",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340562993/s718/beast-games.jpg",
+      "releaseInfo": "2024",
+      "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/beast-games"
+        }
+      ]
+    },
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily in Paris",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340313716/s718/emily-in-paris.jpg",
+      "releaseInfo": "2020",
+      "description": "A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/emily-in-paris"
+        }
+      ]
+    },
+    {
+      "id": "tt0072562",
+      "type": "series",
+      "name": "Saturday Night Live",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/336789164/s718/saturday-night-live.jpg",
+      "releaseInfo": "1975",
+      "description": "Actors, comedians and artists get together to perform short, hilarious skits on current, intelligent and at times ridiculous topics.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/saturday-night-live"
+        }
+      ]
+    },
+    {
+      "id": "tt2149175",
+      "type": "series",
+      "name": "The Americans",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/279050194/s718/the-americans.jpg",
+      "releaseInfo": "2013",
+      "description": "Set during the Cold War period in the 1980s, The Americans is the story of Elizabeth and Philip Jennings, two Soviet KGB officers posing as an American married couple in the suburbs of Washington D.C. and their neighbor, Stan Beeman, an FBI Counterintelligence agent.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-americans"
+        }
+      ]
+    },
+    {
+      "id": "tt15428778",
+      "type": "series",
+      "name": "Mayfair Witches",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302268558/s718/anne-rices-mayfair-witches.jpg",
+      "releaseInfo": "2023",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/anne-rices-mayfair-witches"
+        }
+      ]
+    },
+    {
+      "id": "tt3647998",
+      "type": "series",
+      "name": "Taboo",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/91735295/s718/taboo.jpg",
+      "releaseInfo": "2017",
+      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/taboo"
+        }
+      ]
+    },
+    {
+      "id": "tt31038430",
+      "type": "series",
+      "name": "The Hunting Wives",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/333611736/s718/the-hunting-wives.jpg",
+      "releaseInfo": "2025",
+      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-hunting-wives"
+        }
+      ]
+    },
+    {
       "id": "tt4602768",
       "type": "series",
       "name": "Doctor Foster",
@@ -1098,18 +1098,194 @@
       ]
     },
     {
-      "id": "tt13111078",
+      "id": "tt36937503",
       "type": "series",
-      "name": "Lioness",
+      "name": "Anna Pigeon",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348254871/s718/special-ops-lioness.jpg",
-      "releaseInfo": "2023",
-      "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives.",
+      "poster": "https://images.justwatch.com/poster/348531497/s718/anna-pigeon.jpg",
+      "releaseInfo": "2026",
+      "description": "Park ranger Anna Pigeon left city life after personal tragedy. Now she channels her pain into investigating crimes in national parks, determined to solve cases despite any obstacles.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/special-ops-lioness"
+          "url": "https://justwatch.com/us/tv-show/anna-pigeon"
+        }
+      ]
+    },
+    {
+      "id": "tt1634549",
+      "type": "series",
+      "name": "Millennium",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354970593/s718/millennium-2010.jpg",
+      "releaseInfo": "2010",
+      "description": "Investigative journalist Mikael Blomkvist is drawn into an endlessly dark world, with enigmatic hacker Lisbeth Salander his only guide.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/millennium-2010"
+        }
+      ]
+    },
+    {
+      "id": "tt0096697",
+      "type": "series",
+      "name": "The Simpsons",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307635545/s718/the-simpsons.jpg",
+      "releaseInfo": "1989",
+      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-simpsons"
+        }
+      ]
+    },
+    {
+      "id": "tt0106179",
+      "type": "series",
+      "name": "The X-Files",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/342097814/s718/the-x-files.jpg",
+      "releaseInfo": "1993",
+      "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-x-files"
+        }
+      ]
+    },
+    {
+      "id": "tt0475784",
+      "type": "series",
+      "name": "Westworld",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/291720671/s718/westworld.jpg",
+      "releaseInfo": "2016",
+      "description": "At the intersection of the near future and the reimagined past, waits a world in which every human appetite can be indulged without consequence.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/westworld"
+        }
+      ]
+    },
+    {
+      "id": "tt0387764",
+      "type": "series",
+      "name": "Peep Show",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302450992/s718/peep-show.jpg",
+      "releaseInfo": "2003",
+      "description": "Two dysfunctional flatmates reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three...",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/peep-show"
+        }
+      ]
+    },
+    {
+      "id": "tt0773262",
+      "type": "series",
+      "name": "Dexter",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/304099537/s718/dexter.jpg",
+      "releaseInfo": "2006",
+      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/dexter"
+        }
+      ]
+    },
+    {
+      "id": "tt14452776",
+      "type": "series",
+      "name": "The Bear",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346903971/s718/the-bear.jpg",
+      "releaseInfo": "2022",
+      "description": "A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-bear"
+        }
+      ]
+    },
+    {
+      "id": "tt32268630",
+      "type": "series",
+      "name": "Sheriff Country",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/336775625/s718/sheriff-country.jpg",
+      "releaseInfo": "2025",
+      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/sheriff-country"
+        }
+      ]
+    },
+    {
+      "id": "tt7829834",
+      "type": "series",
+      "name": "My Next Guest Needs No Introduction with David Letterman",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/39550734/s718/my-next-guest-needs-no-introduction-with-david-letterman.jpg",
+      "releaseInfo": "2018",
+      "description": "Late-night TV legend David Letterman hosts an intimate talk show featuring insightful conversations and fun-filled excursions with notable figures.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/my-next-guest-needs-no-introduction-with-david-letterman"
+        }
+      ]
+    },
+    {
+      "id": "tt5622316",
+      "type": "series",
+      "name": "The Chosen",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/355654334/s718/the-chosen-0.jpg",
+      "releaseInfo": "2019",
+      "description": "The life of Christ through the eyes of those who encountered him.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-chosen-0"
+        }
+      ]
+    },
+    {
+      "id": "tt1266020",
+      "type": "series",
+      "name": "Parks and Recreation",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/285318048/s718/parks-and-recreation.jpg",
+      "releaseInfo": "2009",
+      "description": "In an attempt to beautify her town — and advance her career — Leslie Knope, a mid-level bureaucrat in the Parks and Recreation Department of Pawnee, Indiana, takes on bureaucrats, cranky neighbors, and single-issue fanatics whose weapons are lawsuits, the jumble of city codes, and the democratic process she loves so much.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/parks-and-recreation"
         }
       ]
     },
@@ -1146,22 +1322,6 @@
       ]
     },
     {
-      "id": "tt14186672",
-      "type": "series",
-      "name": "Landman",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/338958118/s718/landman.jpg",
-      "releaseInfo": "2024",
-      "description": "A modern-day tale of fortune seeking in the world of West Texas oil rigs.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/landman"
-        }
-      ]
-    },
-    {
       "id": "tt7587890",
       "type": "series",
       "name": "The Rookie",
@@ -1178,219 +1338,123 @@
       ]
     },
     {
-      "id": "tt32268630",
+      "id": "tt0052504",
       "type": "series",
-      "name": "Sheriff Country",
+      "name": "Rawhide",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/336775625/s718/sheriff-country.jpg",
-      "releaseInfo": "2025",
-      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "poster": "https://images.justwatch.com/poster/258116742/s718/rawhide.jpg",
+      "releaseInfo": "1959",
+      "description": "The tale of trail boss Gil Favor and his trusty foreman Rowdy Yates as they drives cattle across the old west. Along the way they meet up with adventure and drama.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/sheriff-country"
+          "url": "https://justwatch.com/us/tv-show/rawhide"
         }
       ]
     },
     {
-      "id": "tt37522545",
+      "id": "tt35768911",
       "type": "series",
-      "name": "Matar a un oso",
+      "name": "Tip Toe",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/359072833/s718/.jpg",
+      "poster": "https://images.justwatch.com/poster/356264370/s718/tip-toe.jpg",
       "releaseInfo": "2026",
-      "description": "The death of the bear Cachou in the Aran Valley has triggered a criminal investigation—an inquiry of a scale unprecedented in the context of an animal’s death. The suspects are the valley’s own inhabitants, and the valley itself serves as the stage where two worlds collide—the global and the ancestral—and where people of integrity go to great lengths to prevent the mountains from going up in flames."
-    },
-    {
-      "id": "tt9288030",
-      "type": "series",
-      "name": "Reacher",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/326970737/s718/jack-reacher.jpg",
-      "releaseInfo": "2022",
-      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
+      "description": "An ordinary Manchester suburb becomes a minefield of lies and violence when Leo gives neighbour Clive his spare key.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/jack-reacher"
+          "url": "https://justwatch.com/us/tv-show/tip-toe"
         }
       ]
     },
     {
-      "id": "tt7412482",
+      "id": "tt2802850",
       "type": "series",
-      "name": "The First",
+      "name": "Fargo",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/79172934/s718/the-first.jpg",
-      "releaseInfo": "2018",
-      "description": "Follow the first human mission to Mars, exploring the challenges of taking the first steps toward interplanetary colonization. The story focuses not only on the astronauts, but also on their families and loved ones, as well as the ground team on Earth.",
+      "poster": "https://images.justwatch.com/poster/10122223/s718/fargo.jpg",
+      "releaseInfo": "2014",
+      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-first"
+          "url": "https://justwatch.com/us/tv-show/fargo"
         }
       ]
     },
     {
-      "id": "tt0386676",
+      "id": "tt9140554",
       "type": "series",
-      "name": "The Office",
+      "name": "Loki",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305242125/s718/the-office-2005.jpg",
-      "releaseInfo": "2005",
-      "description": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, tedium and romance.",
+      "poster": "https://images.justwatch.com/poster/245222645/s718/loki.jpg",
+      "releaseInfo": "2021",
+      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-office-2005"
+          "url": "https://justwatch.com/us/tv-show/loki"
         }
       ]
     },
     {
-      "id": "tt0773262",
+      "id": "tt8014982",
       "type": "series",
-      "name": "Dexter",
+      "name": "The Body",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/304099537/s718/dexter.jpg",
-      "releaseInfo": "2006",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/dexter"
-        }
-      ]
-    },
-    {
-      "id": "tt0106179",
-      "type": "series",
-      "name": "The X-Files",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/342097814/s718/the-x-files.jpg",
-      "releaseInfo": "1993",
-      "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-x-files"
-        }
-      ]
-    },
-    {
-      "id": "tt14452776",
-      "type": "series",
-      "name": "The Bear",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/346903971/s718/the-bear.jpg",
-      "releaseInfo": "2022",
-      "description": "A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-bear"
-        }
-      ]
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "name": "The Simpsons",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/307635545/s718/the-simpsons.jpg",
-      "releaseInfo": "1989",
-      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-simpsons"
-        }
-      ]
-    },
-    {
-      "id": "tt35926686",
-      "type": "series",
-      "name": "It Gets Worse",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/357157987/s718/it-gets-worse.jpg",
+      "poster": "https://images.justwatch.com/poster/348311748/s718/the-body-2026.jpg",
       "releaseInfo": "2026",
-      "description": "Three best friends from college face eviction in London. As they scatter across the city, they navigate friendship, dating disasters, and adulting - all while the world crumbles around them.",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/it-gets-worse"
+          "url": "https://justwatch.com/us/tv-show/the-body-2026"
         }
       ]
     },
     {
-      "id": "tt4236770",
+      "id": "tt40225961",
       "type": "series",
-      "name": "Yellowstone",
+      "name": "Infamia",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/317252620/s718/yellowstone-2018.jpg",
-      "releaseInfo": "2018",
-      "description": "Follow the violent world of the Dutton family, who controls the largest contiguous ranch in the United States. Led by their patriarch John Dutton, the family defends their property against constant attack by land developers, an Indian reservation, and America’s first National Park.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/yellowstone-2018"
-        }
-      ]
-    },
-    {
-      "id": "tt15428778",
-      "type": "series",
-      "name": "Mayfair Witches",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302268558/s718/anne-rices-mayfair-witches.jpg",
-      "releaseInfo": "2023",
-      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/anne-rices-mayfair-witches"
-        }
-      ]
-    },
-    {
-      "id": "tt36937503",
-      "type": "series",
-      "name": "Anna Pigeon",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/348531497/s718/anna-pigeon.jpg",
+      "poster": "https://images.justwatch.com/poster/356556921/s718/.jpg",
       "releaseInfo": "2026",
-      "description": "Park ranger Anna Pigeon left city life after personal tragedy. Now she channels her pain into investigating crimes in national parks, determined to solve cases despite any obstacles.",
+      "description": "Lawyer Emma Cruz becomes obsessed with two girls who vanished twenty years ago. Haunted by guilt over her sister's childhood death, she uncovers dark secrets in a suffocating town, facing those who'll do anything to keep the truth buried."
+    },
+    {
+      "id": "tt0092455",
+      "type": "series",
+      "name": "Star Trek: The Next Generation",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/290983482/s718/star-trek-the-next-generation.jpg",
+      "releaseInfo": "1987",
+      "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/anna-pigeon"
+          "url": "https://justwatch.com/us/tv-show/star-trek-the-next-generation"
         }
       ]
     },
     {
-      "id": "tt6417190",
+      "id": "tt3526078",
       "type": "series",
-      "name": "The Great Pottery Throw Down",
+      "name": "Schitt's Creek",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/244440804/s718/the-great-pottery-throw-down.jpg",
+      "poster": "https://images.justwatch.com/poster/162759783/s718/schitts-creek.jpg",
       "releaseInfo": "2015",
-      "description": "Ten home potters from around the country head to Stoke-on-Trent, the home of pottery, in their quest to become Top Potter.",
+      "description": "Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-great-pottery-throw-down"
+          "url": "https://justwatch.com/us/tv-show/schitts-creek"
         }
       ]
     },
@@ -1411,98 +1475,50 @@
       ]
     },
     {
-      "id": "tt31038430",
+      "id": "tt33343774",
       "type": "series",
-      "name": "The Hunting Wives",
+      "name": "Cabin in the Woods",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/333611736/s718/the-hunting-wives.jpg",
-      "releaseInfo": "2025",
-      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-hunting-wives"
-        }
-      ]
-    },
-    {
-      "id": "tt1266020",
-      "type": "series",
-      "name": "Parks and Recreation",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/285318048/s718/parks-and-recreation.jpg",
-      "releaseInfo": "2009",
-      "description": "In an attempt to beautify her town — and advance her career — Leslie Knope, a mid-level bureaucrat in the Parks and Recreation Department of Pawnee, Indiana, takes on bureaucrats, cranky neighbors, and single-issue fanatics whose weapons are lawsuits, the jumble of city codes, and the democratic process she loves so much.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/parks-and-recreation"
-        }
-      ]
-    },
-    {
-      "id": "tt0081859",
-      "type": "series",
-      "name": "The Fall Guy",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340617954/s718/the-fall-guy.jpg",
-      "releaseInfo": "1981",
-      "description": "Hollywood stuntman Colt Seavers picks up some extra pocket money by using his rough-and-tumble skills to track and capture bail jumpers.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-fall-guy"
-        }
-      ]
-    },
-    {
-      "id": "tt0092455",
-      "type": "series",
-      "name": "Star Trek: The Next Generation",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/290983482/s718/star-trek-the-next-generation.jpg",
-      "releaseInfo": "1987",
-      "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/star-trek-the-next-generation"
-        }
-      ]
-    },
-    {
-      "id": "tt10466872",
-      "type": "series",
-      "name": "Dune: Prophecy",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/322687929/s718/dune-the-sisterhood.jpg",
+      "poster": "https://images.justwatch.com/poster/320483574/s718/cabin-in-the-woods.jpg",
       "releaseInfo": "2024",
-      "description": "Ten thousand years before the ascension of Paul Atreides, sisters Valya and Tula Harkonnen establish the fabled sect and female order that would become known as the Bene Gesserit to control the future of humankind.",
+      "description": "In horror movies, nothing good ever happens to those in a cabin in the woods. In this series, true stories of ghastly, sometimes convoluted crimes take place in remote cabins around the country and for good reason: they allow those with evil intentions to carry out the most heinous of acts in peace and quiet away from prying eyes and ears. Combining hard-hitting investigative elements with spine-tingling thrills and chills, this true-crime-meets-true-horror series features the most terrifying crimes ever committed in isolated and otherwise picturesque cabin dwellings.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/dune-the-sisterhood"
+          "url": "https://justwatch.com/us/tv-show/cabin-in-the-woods"
         }
       ]
     },
     {
-      "id": "tt0289830",
+      "id": "tt9288030",
       "type": "series",
-      "name": "Taken",
+      "name": "Reacher",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/148598538/s718/taken-2002.jpg",
-      "releaseInfo": "2002",
-      "description": "The show takes place from 1944 to 2002 and follows the lives of three families: the Crawfords, who seek to cover up the Roswell crash and the existence of aliens; the Keys, who are subject to frequent experimentation by the aliens; and the Clarkes, who sheltered one of the surviving aliens from the crash.",
+      "poster": "https://images.justwatch.com/poster/326970737/s718/jack-reacher.jpg",
+      "releaseInfo": "2022",
+      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/taken-2002"
+          "url": "https://justwatch.com/us/tv-show/jack-reacher"
+        }
+      ]
+    },
+    {
+      "id": "tt32135296",
+      "type": "series",
+      "name": "A Ghost Story for Christmas",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/324503448/s718/a-ghost-story-for-christmas.jpg",
+      "releaseInfo": "1971",
+      "description": "A strand of annual British short television adaptations of classic ghost stories, referencing the oral tradition of telling supernatural tales at Christmas. First broadcast on BBC One from 1971 to 1978, and revived in 2005 on BBC Four.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/a-ghost-story-for-christmas"
         }
       ]
     },
@@ -1523,18 +1539,18 @@
       ]
     },
     {
-      "id": "tt38504111",
+      "id": "tt0804503",
       "type": "series",
-      "name": "Small Prophets",
+      "name": "Mad Men",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/341651287/s718/small-prophets.jpg",
-      "releaseInfo": "2026",
-      "description": "The magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural.",
+      "poster": "https://images.justwatch.com/poster/176952716/s718/mad-men.jpg",
+      "releaseInfo": "2007",
+      "description": "A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/small-prophets"
+          "url": "https://justwatch.com/us/tv-show/mad-men"
         }
       ]
     }
