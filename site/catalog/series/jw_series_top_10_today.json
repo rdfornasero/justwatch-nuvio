@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter and the Philosopher's Stone",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305443454/s718/untitled-harry-potter-series.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series"
+        }
+      ]
+    },
+    {
       "id": "tt2044056",
       "type": "series",
       "name": "The Story of Film: An Odyssey",
@@ -12,21 +27,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey"
-        }
-      ]
-    },
-    {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/nocturne"
         }
       ]
     },
@@ -61,17 +61,17 @@
       ]
     },
     {
-      "id": "tt13918446",
+      "id": "tt37022512",
       "type": "series",
-      "name": "Harry Potter and the Philosopher's Stone",
+      "name": "The Other Bennet Sister",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305443454/s718/untitled-harry-potter-series.jpg",
+      "poster": "https://images.justwatch.com/poster/340267808/s718/the-other-bennet-sister.jpg",
       "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series"
+          "url": "https://www.justwatch.com/us/tv-show/the-other-bennet-sister"
         }
       ]
     },
@@ -91,6 +91,21 @@
       ]
     },
     {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/nocturne"
+        }
+      ]
+    },
+    {
       "id": "tt36634761",
       "type": "series",
       "name": "Unaccustomed Earth",
@@ -106,47 +121,32 @@
       ]
     },
     {
-      "id": "tt11691774",
+      "id": "tt37196475",
       "type": "series",
-      "name": "Only Murders in the Building",
+      "name": "Frisco King",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
-      "releaseInfo": "2021",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
-        }
-      ]
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Bad Monkey",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/338524770/s718/bad-monkey.jpg",
-      "releaseInfo": "2024",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
-        }
-      ]
-    },
-    {
-      "id": "tt37022512",
-      "type": "series",
-      "name": "The Other Bennet Sister",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340267808/s718/the-other-bennet-sister.jpg",
+      "poster": "https://images.justwatch.com/poster/356301718/s718/frisco-king.jpg",
       "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/the-other-bennet-sister"
+          "url": "https://www.justwatch.com/us/tv-show/frisco-king"
+        }
+      ]
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/355231202/s718/dexter-resurrection.jpg",
+      "releaseInfo": "2025",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/dexter-resurrection"
         }
       ]
     }

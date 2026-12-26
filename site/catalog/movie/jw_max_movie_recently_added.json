@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt0295297",
+      "id": "tt32397687",
       "type": "movie",
       "name": "Harry Potter and the Chamber of Secrets",
       "posterShape": "poster",
@@ -13,6 +13,70 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/harry-potter-and-the-chamber-of-secrets"
+        }
+      ]
+    },
+    {
+      "id": "tt0373889",
+      "type": "movie",
+      "name": "Harry Potter and the Order of the Phoenix",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/183510958/s718/harry-potter-and-the-order-of-the-phoenix.jpg",
+      "releaseInfo": "2007",
+      "description": "Returning for his fifth year at Hogwarts, Harry is stunned to find that his warnings about the return of Lord Voldemort have been ignored. Left with no choice, Harry takes matters into his own hands, training a small group of motivated students to defend themselves against the Dark Arts.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/harry-potter-and-the-order-of-the-phoenix"
+        }
+      ]
+    },
+    {
+      "id": "tt39309420",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Fellowship of the Ring (Extended Edition)",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/343109248/s718/the-lord-of-the-rings-the-fellowship-of-the-ring-extended-edition-2002.jpg",
+      "releaseInfo": "2002",
+      "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-lord-of-the-rings-the-fellowship-of-the-ring-extended-edition-2002"
+        }
+      ]
+    },
+    {
+      "id": "tt0926084",
+      "type": "movie",
+      "name": "Harry Potter and the Deathly Hallows: Part 1",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/35403434/s718/harry-potter-7-deathly-hallows-part-1.jpg",
+      "releaseInfo": "2010",
+      "description": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality. But with Harry's beloved Dumbledore dead and Voldemort's unscrupulous Death Eaters on the loose, the world is more dangerous than ever.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/harry-potter-7-deathly-hallows-part-1"
+        }
+      ]
+    },
+    {
+      "id": "tt1201607",
+      "type": "movie",
+      "name": "Harry Potter and the Deathly Hallows: Part 2",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/35411663/s718/harry-potter-and-the-deathly-hallows-part-2.jpg",
+      "releaseInfo": "2011",
+      "description": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/harry-potter-and-the-deathly-hallows-part-2"
         }
       ]
     }

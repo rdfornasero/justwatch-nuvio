@@ -1,3 +1,20 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tt32507501",
+      "type": "movie",
+      "name": "A Charlie Brown Thanksgiving",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/182624673/s718/a-charlie-brown-thanksgiving.jpg",
+      "releaseInfo": "1973",
+      "description": "Turkey, cranberries, pumpkin pie...and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! With such good friends, Charlie Brown has many reasons to be thankful.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/a-charlie-brown-thanksgiving"
+        }
+      ]
+    }
+  ]
 }

@@ -1,23 +1,39 @@
 {
   "metas": [
     {
-      "id": "tt13918446",
+      "id": "tt38516913",
       "type": "series",
-      "name": "Harry Potter and the Philosopher's Stone",
+      "name": "The Pacific",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/305443454/s718/untitled-harry-potter-series.jpg",
-      "releaseInfo": "2026",
-      "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "poster": "https://images.justwatch.com/poster/176974986/s718/the-pacific.jpg",
+      "releaseInfo": "2010",
+      "description": "Track the intertwined real-life stories of three U.S. Marines – Robert Leckie, John Basilone, and Eugene Sledge – across the vast canvas of the Pacific Theater during World War II. A companion piece to the 2001 miniseries Band of Brothers.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/untitled-harry-potter-series"
+          "url": "https://justwatch.com/us/tv-show/the-pacific"
         }
       ]
     },
     {
-      "id": "tt31495262",
+      "id": "tt48360139",
+      "type": "series",
+      "name": "90 Day: Hunt for Love",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/333103459/s718/90-day-hunt-for-love.jpg",
+      "releaseInfo": "2025",
+      "description": "Features eight singles from the 90 Day universe who are ready to embark on a quest for love once again, joined by fresh, new faces and romantic hopefuls.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/90-day-hunt-for-love"
+        }
+      ]
+    },
+    {
+      "id": "tt9425082",
       "type": "series",
       "name": "Body Cam",
       "posterShape": "poster",
@@ -33,66 +49,98 @@
       ]
     },
     {
-      "id": "tt1303337",
+      "id": "tt38632472",
       "type": "series",
-      "name": "Deadly Women",
+      "name": "24 in 24: Last Chef Standing",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/81769899/s718/deadly-women.jpg",
+      "poster": "https://images.justwatch.com/poster/322965102/s718/24-in-24-last-chef-standing.jpg",
+      "releaseInfo": "2024",
+      "description": "Food Network's most ambitious and grueling culinary competition to date. Featuring 24 talented and fearless chefs who take on 24 food challenges in 24 consecutive, non-stop hours, the 24-hour competition takes the chefs to the extreme, demanding they display the skills, creativity and stamina needed to be an elite chef. At the end of the 24 hours, there can be only one true master left standing.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/24-in-24-last-chef-standing"
+        }
+      ]
+    },
+    {
+      "id": "tt39173811",
+      "type": "series",
+      "name": "Suddenly Amish",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340406028/s718/suddenly-amish.jpg",
+      "releaseInfo": "2026",
+      "description": "Follows six non-Amish individuals on a rare journey as they leave behind their modern \"English\" lifestyle and step into a deeply traditional Amish community in Lancaster, Pennsylvania.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/suddenly-amish"
+        }
+      ]
+    },
+    {
+      "id": "tt41338263",
+      "type": "series",
+      "name": "U.S. Against the World: Four Years with the Men's National Soccer Team",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344751857/s718/u-s-against-the-world-four-years-with-the-mens-national-soccer-team.jpg",
+      "releaseInfo": "2026",
+      "description": "A look inside the United States Men’s National Soccer Team in the leadup to the 2026 FIFA World Cup in North America in June. Filmed over the course of four years, the series follows Christian Pulisic, Tyler Adams, Tim Weah, Weston McKennie, and an array of U.S. players on their personal and collective journeys toward their sport’s biggest stage.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/u-s-against-the-world-four-years-with-the-mens-national-soccer-team"
+        }
+      ]
+    },
+    {
+      "id": "tt13530014",
+      "type": "series",
+      "name": "Signs of a Psychopath",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/204095638/s718/signs-of-a-psychopath.jpg",
+      "releaseInfo": "2020",
+      "description": "This harrowing half-hour archive series revisits some of the most brutal killers in modern history, reviewing news footage and the words of the killers themselves to see which terrifying traits each killer exhibited. What are the signs...of evil?",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/signs-of-a-psychopath"
+        }
+      ]
+    },
+    {
+      "id": "tt0484243",
+      "type": "series",
+      "name": "A Haunting",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/244601774/s718/a-haunting.jpg",
       "releaseInfo": "2005",
-      "description": "This compelling series investigates the motives and m.o. of female murderers. While males are often driven by anger, impulse and destruction, women usually have more complex, long-term reasons to kill.",
+      "description": "These are the true stories of the innocent and the unimaginable. Based on true events, A Haunting dramatises some of the scariest stories, revealing a world in which tragedy, suicide and murder have left psychic impressions so powerful that innocent people become forced to deal with them decades later. Through mesmerizing first-person accounts, the mystery and origin of each haunting is powerfully revealed and leaves a lingering sense that life—and death—are much stronger then anyone could have possibly imagined.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/deadly-women"
+          "url": "https://justwatch.com/us/tv-show/a-haunting"
         }
       ]
     },
     {
-      "id": "tt10081386",
+      "id": "tt11852724",
       "type": "series",
-      "name": "Very Scary People",
+      "name": "Stanley Tucci: Searching for Italy",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/118133165/s718/very-scary-people.jpg",
-      "releaseInfo": "2019",
-      "description": "A chronicle of the twisted lives of some of the most frightening, diabolical characters in recent history. Each two-hour episode traces the heinous, criminal acts of these elusive miscreants and the eventual road to justice.",
+      "poster": "https://images.justwatch.com/poster/307160132/s718/stanley-tucci-searching-for-italy.jpg",
+      "releaseInfo": "2021",
+      "description": "Stanley Tucci travels across Italy to discover the secrets and delights of the country's regional cuisines.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/very-scary-people"
-        }
-      ]
-    },
-    {
-      "id": "tt32327588",
-      "type": "series",
-      "name": "Rage (Furia)",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355575035/s718/furia-2025.jpg",
-      "releaseInfo": "2025",
-      "description": "Five women face extreme situations that will unleash their rage.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/furia-2025"
-        }
-      ]
-    },
-    {
-      "id": "tt38866478",
-      "type": "series",
-      "name": "Who Hired the Hitman?",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/338647014/s718/who-hired-the-hitman.jpg",
-      "releaseInfo": "2025",
-      "description": "The mystery isn’t who pulls the trigger, but who pulls the strings. In these twisted whodunit investigations, solid alibis and crime scene forensics mean nothing when detectives are on the hunt for an evil mastermind.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/who-hired-the-hitman"
+          "url": "https://justwatch.com/us/tv-show/stanley-tucci-searching-for-italy"
         }
       ]
     }
