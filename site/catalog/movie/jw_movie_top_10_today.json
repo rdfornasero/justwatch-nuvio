@@ -1,17 +1,62 @@
 {
   "metas": [
     {
-      "id": "tt0085334",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "A Christmas Story",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/238965112/s718/a-christmas-story-1983.jpg",
-      "releaseInfo": "1983",
+      "poster": "https://images.justwatch.com/poster/356577653/s718/the-adventures-of-cliff-booth.jpg",
+      "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/movie/a-christmas-story-1983"
+          "url": "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth"
+        }
+      ]
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346361087/s718/heart-of-the-beast.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/movie/heart-of-the-beast"
+        }
+      ]
+    },
+    {
+      "id": "tt1756855",
+      "type": "movie",
+      "name": "Coyote vs. Acme",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/348247945/s718/coyote-vs-acme.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/movie/coyote-vs-acme"
+        }
+      ]
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/249473713/s718/dune-2021.jpg",
+      "releaseInfo": "2021",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/movie/dune-2021"
         }
       ]
     },
@@ -31,6 +76,21 @@
       ]
     },
     {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/345873745/s718/verity.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/movie/verity"
+        }
+      ]
+    },
+    {
       "id": "tt0038650",
       "type": "movie",
       "name": "It's a Wonderful Life",
@@ -46,107 +106,47 @@
       ]
     },
     {
-      "id": "tt0099785",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Home Alone",
+      "name": "Ray Gunn",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/263107555/s718/home-alone.jpg",
-      "releaseInfo": "1990",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/movie/home-alone"
-        }
-      ]
-    },
-    {
-      "id": "tt0097958",
-      "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/271349733/s718/national-lampoons-christmas-vacation.jpg",
-      "releaseInfo": "1989",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation"
-        }
-      ]
-    },
-    {
-      "id": "tt0170016",
-      "type": "movie",
-      "name": "How the Grinch Stole Christmas",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/215523604/s718/how-the-grinch-stole-christmas.jpg",
-      "releaseInfo": "2000",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/movie/how-the-grinch-stole-christmas"
-        }
-      ]
-    },
-    {
-      "id": "tt0319343",
-      "type": "movie",
-      "name": "Elf",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/301531135/s718/elf.jpg",
-      "releaseInfo": "2003",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/movie/elf"
-        }
-      ]
-    },
-    {
-      "id": "tt0058536",
-      "type": "movie",
-      "name": "Rudolph the Red-Nosed Reindeer",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/249948822/s718/rudolph-the-red-nosed-reindeer.jpg",
-      "releaseInfo": "1964",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/movie/rudolph-the-red-nosed-reindeer"
-        }
-      ]
-    },
-    {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356577653/s718/the-adventures-of-cliff-booth.jpg",
+      "poster": "https://images.justwatch.com/poster/345465159/s718/ray-gunn.jpg",
       "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth"
+          "url": "https://www.justwatch.com/us/movie/ray-gunn"
         }
       ]
     },
     {
-      "id": "tt0104940",
+      "id": "tt14173636",
       "type": "movie",
-      "name": "The Muppet Christmas Carol",
+      "name": "The Invite",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/240241908/s718/the-muppet-christmas-carol.jpg",
-      "releaseInfo": "1992",
+      "poster": "https://images.justwatch.com/poster/346669746/s718/the-invite-2026.jpg",
+      "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol"
+          "url": "https://www.justwatch.com/us/movie/the-invite-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "The Holdovers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/309896363/s718/the-holdovers.jpg",
+      "releaseInfo": "2023",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/movie/the-holdovers"
         }
       ]
     }

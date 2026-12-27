@@ -1,7 +1,54 @@
 {
   "metas": [
     {
-      "id": "tt43904969",
+      "id": "tt50930548",
+      "type": "series",
+      "name": "Animal Oddballs",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/animal-oddballs"
+        }
+      ]
+    },
+    {
+      "id": "tt0122815",
+      "type": "series",
+      "name": "Doug",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/158788588/s718/doug.jpg",
+      "releaseInfo": "1991",
+      "description": "Doug Funnie experiences common predicaments while attending school in his new hometown of Bluffington, Virginia.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/doug"
+        }
+      ]
+    },
+    {
+      "id": "tt39150449",
+      "type": "series",
+      "name": "The Beatles Anthology",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/339039712/s718/the-beatles-anthology.jpg",
+      "releaseInfo": "1995",
+      "description": "A documentary series on the career of The Beatles.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-beatles-anthology"
+        }
+      ]
+    },
+    {
+      "id": "tt21057046",
       "type": "series",
       "name": "The Doomies",
       "posterShape": "poster",
@@ -17,18 +64,34 @@
       ]
     },
     {
-      "id": "tt4549142",
+      "id": "tt26345409",
       "type": "series",
-      "name": "Elena of Avalor",
+      "name": "Voices Rising: The Music of Wakanda Forever",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355516131/s718/elena-of-avalor.jpg",
-      "releaseInfo": "2016",
-      "description": "The story of a brave teenager who has saved her kingdom from an evil sorceress and must now learn to rule as a crown princess until she’s old enough to be queen.",
+      "poster": "https://images.justwatch.com/poster/304285620/s718/voices-rising-the-music-of-wakanda-forever.jpg",
+      "releaseInfo": "2023",
+      "description": "A documentary series focusing on the music from Marvel Studios’ Black Panther: Wakanda Forever. The show centers on the songs and score from the movie and features interview with director Ryan Coogler, composer Ludwig Göransson, among others.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/elena-of-avalor"
+          "url": "https://justwatch.com/us/tv-show/voices-rising-the-music-of-wakanda-forever"
+        }
+      ]
+    },
+    {
+      "id": "tt28550655",
+      "type": "series",
+      "name": "Animals Up Close with Bertie Gregory",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/307668669/s718/animals-up-close-with-bertie-gregory.jpg",
+      "releaseInfo": "2023",
+      "description": "Bertie Gregory travels the world to show animals' lives like never before.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/animals-up-close-with-bertie-gregory"
         }
       ]
     }
