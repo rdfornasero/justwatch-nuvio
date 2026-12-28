@@ -3,7 +3,7 @@
     {
       "id": "tt13918446",
       "type": "series",
-      "name": "Harry Potter and the Philosopher's Stone",
+      "name": "Harry Potter",
       "posterShape": "poster",
       "poster": "https://images.justwatch.com/poster/305443454/s718/untitled-harry-potter-series.jpg",
       "releaseInfo": "2026",
@@ -61,32 +61,17 @@
       ]
     },
     {
-      "id": "tt37022512",
+      "id": "tt11691774",
       "type": "series",
-      "name": "The Other Bennet Sister",
+      "name": "Only Murders in the Building",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340267808/s718/the-other-bennet-sister.jpg",
-      "releaseInfo": "2026",
+      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
+      "releaseInfo": "2021",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/the-other-bennet-sister"
-        }
-      ]
-    },
-    {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356301718/s718/frisco-king.jpg",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/frisco-king"
+          "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
         }
       ]
     },
@@ -106,47 +91,62 @@
       ]
     },
     {
-      "id": "tt11691774",
+      "id": "tt37022512",
       "type": "series",
-      "name": "Only Murders in the Building",
+      "name": "The Other Bennet Sister",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
-      "releaseInfo": "2021",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
-        }
-      ]
-    },
-    {
-      "id": "tt4406178",
-      "type": "series",
-      "name": "The Gilded Age",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/356995562/s718/the-gilded-age.jpg",
-      "releaseInfo": "2022",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/the-gilded-age"
-        }
-      ]
-    },
-    {
-      "id": "tt36634761",
-      "type": "series",
-      "name": "Unaccustomed Earth",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/359572934/s718/unaccustomed-earth.jpg",
+      "poster": "https://images.justwatch.com/poster/340267808/s718/the-other-bennet-sister.jpg",
       "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/unaccustomed-earth"
+          "url": "https://www.justwatch.com/us/tv-show/the-other-bennet-sister"
+        }
+      ]
+    },
+    {
+      "id": "tt14379784",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358533267/s718/the-devils-hour.jpg",
+      "releaseInfo": "2022",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/the-devils-hour"
+        }
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338524770/s718/bad-monkey.jpg",
+      "releaseInfo": "2024",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
+        }
+      ]
+    },
+    {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/356301718/s718/frisco-king.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/frisco-king"
         }
       ]
     }

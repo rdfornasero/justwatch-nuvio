@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt2081144",
+      "id": "tt32126621",
+      "type": "movie",
+      "name": "Scary Movie",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/320716743/s718/scary-movie-6.jpg",
+      "releaseInfo": "2026",
+      "description": "Two friends find themselves caught up in mayhem involving killers, monsters and supernatural creatures once again.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/scary-movie-6"
+        }
+      ]
+    },
+    {
+      "id": "tt0463854",
       "type": "movie",
       "name": "28 Weeks Later",
       "posterShape": "poster",
@@ -13,22 +29,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/movie/twenty-eight-weeks-later"
-        }
-      ]
-    },
-    {
-      "id": "tt0337741",
-      "type": "movie",
-      "name": "Something's Gotta Give",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/331525046/s718/somethings-gotta-give.jpg",
-      "releaseInfo": "2003",
-      "description": "When perpetually single, aging music industry exec Harry Sanborn, and his latest trophy girlfriend, Marin, arrive at her mother's beach house in the Hamptons, they find that her mother, playwright Erica Barry, also plans to stay for the weekend. Erica is scandalized by the relationship and Harry's sexist ways. But when Harry has a heart attack while there, and the doctor prescribes bedrest, his only option is to stay at the Barry home. Left in the care of Erica and his doctor, a love triangle starts to take shape.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/movie/somethings-gotta-give"
         }
       ]
     }
