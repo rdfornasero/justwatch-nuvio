@@ -1,9 +1,9 @@
 {
   "metas": [
     {
-      "id": "tt39555283",
+      "id": "tt26743760",
       "type": "series",
-      "name": "The Apothecary Diaries",
+      "name": "Kusuriya no hitorigoto",
       "posterShape": "poster",
       "poster": "https://images.justwatch.com/poster/353462385/s718/the-apothecary-diaries.jpg",
       "releaseInfo": "2023",
@@ -17,7 +17,23 @@
       ]
     },
     {
-      "id": "tt37679070",
+      "id": "tt2740338",
+      "type": "series",
+      "name": "WWE Raw",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/327354552/s718/wwe-raw.jpg",
+      "releaseInfo": "1993",
+      "description": "The superstars of World Wrestling Entertainment's \"RAW\" brand collide each and every week on WWE Monday Night.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/wwe-raw"
+        }
+      ]
+    },
+    {
+      "id": "tt0106064",
       "type": "series",
       "name": "Power Rangers",
       "posterShape": "poster",
@@ -33,66 +49,34 @@
       ]
     },
     {
-      "id": "tt2071645",
+      "id": "tt37439410",
       "type": "series",
-      "name": "The Following",
+      "name": "The Perfect Lie",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340568886/s718/the-following.jpg",
-      "releaseInfo": "2013",
-      "description": "A brilliant, charismatic, and psychotic serial killer communicates with other active serial killers and activates a cult of believers who follow his every command.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/the-following"
-        }
-      ]
-    },
-    {
-      "id": "tt23055142",
-      "type": "series",
-      "name": "Black Rabbit",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/335265352/s718/black-rabbit.jpg",
-      "releaseInfo": "2025",
-      "description": "When the owner of a New York City hotspot allows his turbulent brother back in his life, he opens the door to escalating dangers that threaten to bring down everything he's built.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/black-rabbit"
-        }
-      ]
-    },
-    {
-      "id": "tt31710822",
-      "type": "series",
-      "name": "UNTAMED",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/330898947/s718/untamed.jpg",
-      "releaseInfo": "2025",
-      "description": "In the vast expanse of Yosemite National Park, a woman's death draws a federal agent into lawless terrain — where nature obeys no rules but its own.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/untamed"
-        }
-      ]
-    },
-    {
-      "id": "tt38681811",
-      "type": "series",
-      "name": "Toos: The Van der Valk Kidnapping",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358328570/s718/toos-the-van-der-valk-kidnapping.jpg",
+      "poster": "https://images.justwatch.com/poster/350610296/s718/the-perfect-lie.jpg",
       "releaseInfo": "2026",
-      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "description": "When one of their own is killed in a house fire, four picture-perfect couples are forced to question everything they thought they knew about each other.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/toos-the-van-der-valk-kidnapping"
+          "url": "https://justwatch.com/us/tv-show/the-perfect-lie"
+        }
+      ]
+    },
+    {
+      "id": "tt21621494",
+      "type": "series",
+      "name": "Delicious in Dungeon",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/310172497/s718/delicious-in-dungeon.jpg",
+      "releaseInfo": "2024",
+      "description": "Dungeons, dragons... and delicious monster stew!? Adventurers foray into a cursed buried kingdom to save their friend, cooking up a storm along the way.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/delicious-in-dungeon"
         }
       ]
     }

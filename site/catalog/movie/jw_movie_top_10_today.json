@@ -3,7 +3,7 @@
     {
       "id": "tt36408401",
       "type": "movie",
-      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "name": "The Further Mis-Adventures of Cliff Booth",
       "posterShape": "poster",
       "poster": "https://images.justwatch.com/poster/356577653/s718/the-adventures-of-cliff-booth.jpg",
       "releaseInfo": "2026",
@@ -42,6 +42,21 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://www.justwatch.com/us/movie/coyote-vs-acme"
+        }
+      ]
+    },
+    {
+      "id": "tt27706593",
+      "type": "movie",
+      "name": "The Rivals of Amziah King",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/357093093/s718/the-rivals-of-amziah-king.jpg",
+      "releaseInfo": "2026",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/movie/the-rivals-of-amziah-king"
         }
       ]
     },
@@ -132,21 +147,6 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://www.justwatch.com/us/movie/obsession-2026"
-        }
-      ]
-    },
-    {
-      "id": "tt35511966",
-      "type": "movie",
-      "name": "LA BOLA NEGRA",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354475807/s718/la-bola-negra.jpg",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/movie/la-bola-negra"
         }
       ]
     }

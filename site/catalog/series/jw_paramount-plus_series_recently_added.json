@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "tt35961123",
+      "id": "tt0083399",
       "type": "series",
       "name": "Cheers",
       "posterShape": "poster",
@@ -13,6 +13,22 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://justwatch.com/us/tv-show/cheers-1983"
+        }
+      ]
+    },
+    {
+      "id": "tt28981044",
+      "type": "series",
+      "name": "Happy Days",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/249164125/s718/happy-days.jpg",
+      "releaseInfo": "1974",
+      "description": "In Milwaukee Wisconsin, hardware store owner Howard Cunningham, his wife Marion, and their children Richard and Joanie live through the 1950s with help and guidance from lovable and almost superhuman greaser Fonzie.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/happy-days"
         }
       ]
     }

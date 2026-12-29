@@ -49,22 +49,6 @@
       "description": "Daisy is perfect. Ramona is not perfect. Therefore, Daisy must watch Ramona. Daisy must follow Ramona. Daisy must perfect Ramona."
     },
     {
-      "id": "tt0212720",
-      "type": "movie",
-      "name": "A.I. Artificial Intelligence",
-      "posterShape": "poster",
-      "links": [
-        {
-          "name": "Blu-ray.com",
-          "category": "other",
-          "url": "https://www.blu-ray.com/movies/AI-Artificial-Intelligence-4K-Blu-ray/418652/"
-        }
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
-      "releaseInfo": "2001",
-      "description": "David, a robotic boy—the first of his kind programmed to love—is adopted as a test case by a Cybertronics employee and his wife. Though he gradually becomes their child, a series of unexpected circumstances make this life impossible for David."
-    },
-    {
       "id": "tt12042730",
       "type": "movie",
       "name": "Project Hail Mary",
@@ -79,6 +63,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
       "releaseInfo": "2026",
       "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
+    },
+    {
+      "id": "tt0212720",
+      "type": "movie",
+      "name": "A.I. Artificial Intelligence",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/AI-Artificial-Intelligence-4K-Blu-ray/418652/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
+      "releaseInfo": "2001",
+      "description": "David, a robotic boy—the first of his kind programmed to love—is adopted as a test case by a Cybertronics employee and his wife. Though he gradually becomes their child, a series of unexpected circumstances make this life impossible for David."
     },
     {
       "id": "tt1312221",
@@ -113,22 +113,6 @@
       "description": "In the 23rd century, inhabitants of a domed city freely experience all of life's pleasures — but no one is allowed to live past 30. Citizens can try for a chance at being \"renewed\" in a civic ceremony on their 30th birthday. Escape is the only other option."
     },
     {
-      "id": "tt0096933",
-      "type": "movie",
-      "name": "Black Rain",
-      "posterShape": "poster",
-      "links": [
-        {
-          "name": "Blu-ray.com",
-          "category": "other",
-          "url": "https://www.blu-ray.com/movies/Black-Rain-4K-Blu-ray/341692/"
-        }
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/funhGWt9ee3Uwb6Ar8SGCCvbJdV.jpg",
-      "releaseInfo": "1989",
-      "description": "Two New York cops get involved in a gang war between members of the Yakuza, the Japanese Mafia. They arrest one of their killers and are ordered to escort him back to Japan. However, in Japan he manages to escape, and as they try to track him down, they get deeper and deeper into the Japanese Mafia scene and they have to learn that they can only win by playing the game—the Japanese way."
-    },
-    {
       "id": "tt14205554",
       "type": "movie",
       "name": "KPop Demon Hunters",
@@ -143,6 +127,38 @@
       "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
       "releaseInfo": "2025",
       "description": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats."
+    },
+    {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/Backrooms-4K-Blu-ray/416786/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "releaseInfo": "2026",
+      "description": "A strange doorway appears in the basement of a furniture showroom."
+    },
+    {
+      "id": "tt1756855",
+      "type": "movie",
+      "name": "Coyote vs. Acme",
+      "posterShape": "poster",
+      "links": [
+        {
+          "name": "Blu-ray.com",
+          "category": "other",
+          "url": "https://www.blu-ray.com/movies/Coyote-vs-Acme-4K-Blu-ray/420785/"
+        }
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "releaseInfo": "2026",
+      "description": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation."
     }
   ]
 }
