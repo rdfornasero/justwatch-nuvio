@@ -16,6 +16,21 @@
       ]
     },
     {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
+      "releaseInfo": "2021",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
+        }
+      ]
+    },
+    {
       "id": "tt9813792",
       "type": "series",
       "name": "FROM",
@@ -61,17 +76,32 @@
       ]
     },
     {
-      "id": "tt11691774",
+      "id": "tt31710249",
       "type": "series",
-      "name": "Only Murders in the Building",
+      "name": "Stick",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
-      "releaseInfo": "2021",
+      "poster": "https://images.justwatch.com/poster/332253389/s718/stick.jpg",
+      "releaseInfo": "2025",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
+          "url": "https://www.justwatch.com/us/tv-show/stick"
+        }
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338524770/s718/bad-monkey.jpg",
+      "releaseInfo": "2024",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
         }
       ]
     },
@@ -106,47 +136,17 @@
       ]
     },
     {
-      "id": "tt14379784",
+      "id": "tt8962124",
       "type": "series",
-      "name": "The Devil's Hour",
+      "name": "Emily in Paris",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358533267/s718/the-devils-hour.jpg",
-      "releaseInfo": "2022",
+      "poster": "https://images.justwatch.com/poster/340313716/s718/emily-in-paris.jpg",
+      "releaseInfo": "2020",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/the-devils-hour"
-        }
-      ]
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Bad Monkey",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/338524770/s718/bad-monkey.jpg",
-      "releaseInfo": "2024",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
-        }
-      ]
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/355231202/s718/dexter-resurrection.jpg",
-      "releaseInfo": "2025",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/dexter-resurrection"
+          "url": "https://www.justwatch.com/us/tv-show/emily-in-paris"
         }
       ]
     }

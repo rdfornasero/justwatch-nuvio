@@ -1,3 +1,36 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tt9073564",
+      "type": "movie",
+      "name": "Fantastic Beasts and Where to Find Them",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176229212/s718/fantastic-beasts-and-where-to-find-them.jpg",
+      "releaseInfo": "2016",
+      "description": "In 1926, Newt Scamander arrives at the Magical Congress of the United States of America with a magically expanded briefcase, which houses a number of dangerous creatures and their habitats. When the creatures escape from the briefcase, it sends the American wizarding authorities after Newt, and threatens to strain even further the state of magical and non-magical relations.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/fantastic-beasts-and-where-to-find-them"
+        }
+      ]
+    },
+    {
+      "id": "tt3544112",
+      "type": "movie",
+      "name": "Sing Street",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/106449611/s718/sing-street.jpg",
+      "releaseInfo": "2016",
+      "description": "A boy growing up in Dublin during the 1980s escapes his strained family life by starting a band to impress the mysterious girl he likes.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/sing-street"
+        }
+      ]
+    }
+  ]
 }
