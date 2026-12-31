@@ -1,18 +1,66 @@
 {
   "metas": [
     {
-      "id": "tt0311289",
+      "id": "tt10794054",
       "type": "movie",
-      "name": "Holes",
+      "name": "The Weight",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/215730126/s718/holes.jpg",
-      "releaseInfo": "2003",
-      "description": "After being wrongfully convicted for stealing a pair of shoes, Stanley Yelnats is sent away to Camp Green Lake, a boys detention facility where inmates are forced to dig holes all day in the hot desert sun as a form of character building. As he endures the brutal routine, Stanley begins to uncover a hidden truth behind the camp, one that connects to a dangerous secret—and possibly Stanley’s family itself.",
+      "poster": "https://images.justwatch.com/poster/348767639/s718/the-weight.jpg",
+      "releaseInfo": "2026",
+      "description": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/holes"
+          "url": "https://justwatch.com/us/movie/the-weight"
+        }
+      ]
+    },
+    {
+      "id": "tt29868974",
+      "type": "movie",
+      "name": "Terminator 2: Judgment Day",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301019966/s718/terminator-2-judgment-day.jpg",
+      "releaseInfo": "1991",
+      "description": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/terminator-2-judgment-day"
+        }
+      ]
+    },
+    {
+      "id": "tt27621970",
+      "type": "movie",
+      "name": "Avatar Aang: The Last Airbender",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/347109062/s718/aang-the-last-airbender-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/aang-the-last-airbender-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt3021122",
+      "type": "movie",
+      "name": "Argo",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/245598844/s718/escape-from-tehran.jpg",
+      "releaseInfo": "2012",
+      "description": "As the Iranian revolution reaches a boiling point, a CIA 'exfiltration' specialist concocts a risky plan to free six Americans who have found shelter at the home of the Canadian ambassador.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/escape-from-tehran"
         }
       ]
     }

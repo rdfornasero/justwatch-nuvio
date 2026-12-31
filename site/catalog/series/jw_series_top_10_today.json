@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
-      "releaseInfo": "2021",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
-        }
-      ]
-    },
-    {
       "id": "tt9813792",
       "type": "series",
       "name": "FROM",
@@ -61,21 +46,6 @@
       ]
     },
     {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
-      "releaseInfo": "2026",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/nocturne"
-        }
-      ]
-    },
-    {
       "id": "tt31710249",
       "type": "series",
       "name": "Stick",
@@ -87,6 +57,21 @@
           "name": "JustWatch",
           "category": "other",
           "url": "https://www.justwatch.com/us/tv-show/stick"
+        }
+      ]
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
+      "releaseInfo": "2021",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
         }
       ]
     },
@@ -106,17 +91,17 @@
       ]
     },
     {
-      "id": "tt11041332",
+      "id": "tt26598805",
       "type": "series",
-      "name": "Yellowjackets",
+      "name": "Nocturne",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/326089463/s718/yellowjackets.jpg",
-      "releaseInfo": "2021",
+      "poster": "https://images.justwatch.com/poster/354518072/s718/nocturne.jpg",
+      "releaseInfo": "2026",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/yellowjackets"
+          "url": "https://www.justwatch.com/us/tv-show/nocturne"
         }
       ]
     },
@@ -136,17 +121,32 @@
       ]
     },
     {
-      "id": "tt8962124",
+      "id": "tt11041332",
       "type": "series",
-      "name": "Emily in Paris",
+      "name": "Yellowjackets",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/340313716/s718/emily-in-paris.jpg",
-      "releaseInfo": "2020",
+      "poster": "https://images.justwatch.com/poster/326089463/s718/yellowjackets.jpg",
+      "releaseInfo": "2021",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://www.justwatch.com/us/tv-show/emily-in-paris"
+          "url": "https://www.justwatch.com/us/tv-show/yellowjackets"
+        }
+      ]
+    },
+    {
+      "id": "tt6151526",
+      "type": "series",
+      "name": "The Rainmaker",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/358307797/s718/the-rainmaker.jpg",
+      "releaseInfo": "2025",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://www.justwatch.com/us/tv-show/the-rainmaker"
         }
       ]
     }

@@ -1,98 +1,82 @@
 {
   "metas": [
     {
-      "id": "tt4477976",
+      "id": "tt0445883",
       "type": "series",
-      "name": "Superstore",
+      "name": "Koffee with Karan",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/157132094/s718/superstore.jpg",
-      "releaseInfo": "2015",
-      "description": "A hilarious workplace comedy about a unique family of employees at a super-sized mega store. From the bright-eyed newbies and the seen-it-all veterans to the clueless summer hires and the in-it-for-life managers, together they hilariously tackle the day-to-day grind of rabid bargain hunters, riot-causing sales and nap-worthy training sessions.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/superstore"
-        }
-      ]
-    },
-    {
-      "id": "tt1587678",
-      "type": "series",
-      "name": "Happy Endings",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/306395489/s718/happy-endings.jpg",
-      "releaseInfo": "2011",
-      "description": "A fresh and funny take on modern friendship and what one urban family will do to stay friends after the perfect couple who brought them all together break up on their wedding day. The failed wedding forces them all to question their life choices. Then there are Alex and Dave themselves, who strike a truce and must learn to live with the changes their breakup has brought.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/happy-endings"
-        }
-      ]
-    },
-    {
-      "id": "tt0105929",
-      "type": "series",
-      "name": "Absolutely Fabulous",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/323440614/s718/absolutely-fabulous.jpg",
-      "releaseInfo": "1992",
-      "description": "Set in the world of fashion and PR, immature fun-loving mother Edina Monsoon and her best friend Patsy drive Eddie's sensible daughter, Saffron, up the wall with their constant drug abuse and outrageous selfishness. Numerous in-jokes and heavy doses of cruel humour have made this series a cult hit in the UK and abroad.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/absolutely-fabulous"
-        }
-      ]
-    },
-    {
-      "id": "tt4680444",
-      "type": "series",
-      "name": "Forged in Fire",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302429579/s718/forged-in-fire.jpg",
-      "releaseInfo": "2015",
-      "description": "Four custom knife makers compete to make the best usable knife through a series of challenges.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/forged-in-fire"
-        }
-      ]
-    },
-    {
-      "id": "tt35728748",
-      "type": "series",
-      "name": "Alice and Steve",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/345653880/s718/alice-and-steve.jpg",
-      "releaseInfo": "2026",
-      "description": "Alice is devastated when her best friend Steve starts dating her 26-year-old daughter Izzy. She's going to lose her best friend and her daughter in one fell swoop. Alice tries everything she can to end the relationship. Unfortunately for her, Steve's more than ready for the attack, and what begins as a perfect friendship, devolves into an all-out feud.",
-      "links": [
-        {
-          "name": "JustWatch",
-          "category": "other",
-          "url": "https://justwatch.com/us/tv-show/alice-and-steve"
-        }
-      ]
-    },
-    {
-      "id": "tt0429434",
-      "type": "series",
-      "name": "Snapped",
-      "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/321268161/s718/snapped.jpg",
+      "poster": "https://images.justwatch.com/poster/301087689/s718/coffee-with-karan.jpg",
       "releaseInfo": "2004",
-      "description": "The fascinating cases of every day, seemingly average moms, wives and girlfriends accused of murder. Did they really do it? And if so, why?",
+      "description": "Celebrity host Karan Johar gets up close and personal with various Bollywood personalities and discusses their major career milestones.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/snapped"
+          "url": "https://justwatch.com/us/tv-show/coffee-with-karan"
+        }
+      ]
+    },
+    {
+      "id": "tt15232564",
+      "type": "series",
+      "name": "Love Story",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/343817458/s718/love-story-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "An anthology of sweeping true love stories that captured the world’s attention.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/love-story-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt4305162",
+      "type": "series",
+      "name": "Expedition Unknown",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305714947/s718/expedition-unknown.jpg",
+      "releaseInfo": "2015",
+      "description": "An archeologist travels around the world looking for unknown and missing artifacts from throughout time.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/expedition-unknown"
+        }
+      ]
+    },
+    {
+      "id": "tt15574312",
+      "type": "series",
+      "name": "The Patient",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/293891745/s718/the-patient.jpg",
+      "releaseInfo": "2022",
+      "description": "A psychotherapist finds himself held prisoner by a serial killer who demands he help him curb his homicidal urges.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/the-patient"
+        }
+      ]
+    },
+    {
+      "id": "tt1643266",
+      "type": "series",
+      "name": "Ancient Aliens",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/320936797/s718/ancient-aliens.jpg",
+      "releaseInfo": "2009",
+      "description": "Science and mythology - and how they are the same thing.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/ancient-aliens"
         }
       ]
     }
