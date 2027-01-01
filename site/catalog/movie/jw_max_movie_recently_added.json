@@ -1,34 +1,690 @@
 {
   "metas": [
     {
-      "id": "tt43704183",
+      "id": "tt0113497",
       "type": "movie",
-      "name": "They're Here",
+      "name": "Jumanji",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/359161972/s718/theyre-here.jpg",
-      "releaseInfo": "2026",
-      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti.",
+      "poster": "https://images.justwatch.com/poster/152551438/s718/jumanji.jpg",
+      "releaseInfo": "1995",
+      "description": "When siblings Judy and Peter discover an enchanted board game that opens the door to a magical world, they unwittingly invite Alan -- an adult who's been trapped inside the game for 26 years -- into their living room. Alan's only hope for freedom is to finish the game, which proves risky as all three find themselves running from giant rhinoceroses, evil monkeys and other terrifying creatures.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/theyre-here"
+          "url": "https://justwatch.com/us/movie/jumanji"
         }
       ]
     },
     {
-      "id": "tt3183660",
+      "id": "tt0102057",
       "type": "movie",
-      "name": "Fantastic Beasts and Where to Find Them",
+      "name": "Hook",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/176229212/s718/fantastic-beasts-and-where-to-find-them.jpg",
-      "releaseInfo": "2016",
-      "description": "In 1926, Newt Scamander arrives at the Magical Congress of the United States of America with a magically expanded briefcase, which houses a number of dangerous creatures and their habitats. When the creatures escape from the briefcase, it sends the American wizarding authorities after Newt, and threatens to strain even further the state of magical and non-magical relations.",
+      "poster": "https://images.justwatch.com/poster/177134056/s718/capitaine-crochet.jpg",
+      "releaseInfo": "1991",
+      "description": "The boy who wasn't supposed to grow up—Peter Pan—does just that, becoming a soulless corporate lawyer whose workaholism could cost him his wife and kids. During his trip to see Granny Wendy in London, the vengeful Capt. Hook kidnaps Peter's kids and forces Peter to return to Neverland.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/fantastic-beasts-and-where-to-find-them"
+          "url": "https://justwatch.com/us/movie/capitaine-crochet"
+        }
+      ]
+    },
+    {
+      "id": "tt17156134",
+      "type": "movie",
+      "name": "Mickey 17",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/329446335/s718/mickey-17.jpg",
+      "releaseInfo": "2025",
+      "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/mickey-17"
+        }
+      ]
+    },
+    {
+      "id": "tt1790864",
+      "type": "movie",
+      "name": "The Maze Runner",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/35052295/s718/the-maze-runner.jpg",
+      "releaseInfo": "2014",
+      "description": "A teenager with no memory of his past finds himself among a group of boys living in a walled enclosure surrounded by a massive, ever-changing maze. As he struggles to adapt to their rules and society, he begins to uncover clues that may lead to escape and the truth behind their confinement.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-maze-runner"
+        }
+      ]
+    },
+    {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Hereditary",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/66952648/s718/hereditary.jpg",
+      "releaseInfo": "2018",
+      "description": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/hereditary"
+        }
+      ]
+    },
+    {
+      "id": "tt0082971",
+      "type": "movie",
+      "name": "Raiders of the Lost Ark",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/181660620/s718/indiana-jones-and-the-raiders-of-the-lost-ark.jpg",
+      "releaseInfo": "1981",
+      "description": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/indiana-jones-and-the-raiders-of-the-lost-ark"
+        }
+      ]
+    },
+    {
+      "id": "tt0470752",
+      "type": "movie",
+      "name": "Ex Machina",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/183412567/s718/ex-machina.jpg",
+      "releaseInfo": "2015",
+      "description": "Caleb, a coder at the world's largest internet company, wins a competition to spend a week at a private mountain retreat belonging to Nathan, the reclusive CEO of the company. But when Caleb arrives at the remote location he finds that he will have to participate in a strange and fascinating experiment in which he must interact with the world's first true artificial intelligence, housed in the body of a beautiful robot girl.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/ex-machina"
+        }
+      ]
+    },
+    {
+      "id": "tt1598822",
+      "type": "movie",
+      "name": "New Year's Eve",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/304253586/s718/new-years-eve.jpg",
+      "releaseInfo": "2011",
+      "description": "The lives of several couples and singles in New York intertwine over the course of New Year's Eve.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/new-years-eve"
+        }
+      ]
+    },
+    {
+      "id": "tt0095489",
+      "type": "movie",
+      "name": "The Land Before Time",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/241797578/s718/the-land-before-time.jpg",
+      "releaseInfo": "1988",
+      "description": "An orphaned brontosaurus named Littlefoot sets off in search of the legendary Great Valley. A land of lush vegetation where the dinosaurs can thrive and live in peace. Along the way he meets four other young dinosaurs, each one a different species, and they encounter several obstacles as they learn to work together in order to survive.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-land-before-time"
+        }
+      ]
+    },
+    {
+      "id": "tt5727208",
+      "type": "movie",
+      "name": "Uncut Gems",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/167545815/s718/uncut-gems.jpg",
+      "releaseInfo": "2019",
+      "description": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and encroaching adversaries on all sides in his relentless pursuit of the ultimate win.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/uncut-gems"
+        }
+      ]
+    },
+    {
+      "id": "tt0132477",
+      "type": "movie",
+      "name": "October Sky",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344016344/s718/october-sky.jpg",
+      "releaseInfo": "1999",
+      "description": "The true story of Homer Hickam, a coal miner's son who was inspired by the first Sputnik launch to take up rocketry against his father's wishes.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/october-sky"
+        }
+      ]
+    },
+    {
+      "id": "tt1327194",
+      "type": "movie",
+      "name": "The Lucky One",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176300827/s718/the-lucky-one.jpg",
+      "releaseInfo": "2012",
+      "description": "A Marine travels to Louisiana after serving three tours in Iraq and searches for the unknown woman he believes was his good luck charm during the war.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-lucky-one"
+        }
+      ]
+    },
+    {
+      "id": "tt0080678",
+      "type": "movie",
+      "name": "The Elephant Man",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/289444456/s718/the-elephant-man.jpg",
+      "releaseInfo": "1980",
+      "description": "A Victorian surgeon rescues a heavily disfigured man being mistreated by his \"owner\" as a side-show freak. Behind his monstrous façade, there is revealed a person of great intelligence and sensitivity.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-elephant-man"
+        }
+      ]
+    },
+    {
+      "id": "tt0040725",
+      "type": "movie",
+      "name": "The Red Shoes",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/243842321/s718/the-red-shoes-1948.jpg",
+      "releaseInfo": "1948",
+      "description": "A fledgling ballerina falls in love with a brilliant composer, but the jealous head of the ballet company plots to drive them apart.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-red-shoes-1948"
+        }
+      ]
+    },
+    {
+      "id": "tt0358273",
+      "type": "movie",
+      "name": "Walk the Line",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/10090107/s718/walk-the-line.jpg",
+      "releaseInfo": "2005",
+      "description": "A chronicle of country music legend Johnny Cash's life, from his early days on an Arkansas cotton farm to his rise to fame with Sun Records in Memphis, where he recorded alongside Elvis Presley, Jerry Lee Lewis and Carl Perkins.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/walk-the-line"
+        }
+      ]
+    },
+    {
+      "id": "tt7737786",
+      "type": "movie",
+      "name": "Greenland",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/353462879/s718/greenland-2020.jpg",
+      "releaseInfo": "2020",
+      "description": "John Garrity, his estranged wife and their young son embark on a perilous journey to find sanctuary as a planet-killing comet hurtles toward Earth. Amid terrifying accounts of cities getting levelled, the Garritys experience the best and worst in humanity. As the countdown to the global apocalypse approaches zero, their incredible trek culminates in a desperate and last-minute flight to a possible safe haven.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/greenland-2020"
+        }
+      ]
+    },
+    {
+      "id": "tt15552142",
+      "type": "movie",
+      "name": "Caddo Lake",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346163139/s718/caddo-lake.jpg",
+      "releaseInfo": "2024",
+      "description": "When an 8-year-old girl disappears on Caddo Lake, a series of past deaths and disappearances begin to link together, altering a broken family's history.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/caddo-lake"
+        }
+      ]
+    },
+    {
+      "id": "tt2854926",
+      "type": "movie",
+      "name": "Tag",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/67219536/s718/tag-2018.jpg",
+      "releaseInfo": "2018",
+      "description": "For one month every year, five highly competitive friends hit the ground running in a no-holds-barred game of tag they’ve been playing since the first grade. This year, the game coincides with the wedding of their only undefeated player, which should finally make him an easy target. But he knows they’re coming...and he’s ready.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/tag-2018"
+        }
+      ]
+    },
+    {
+      "id": "tt5278832",
+      "type": "movie",
+      "name": "The Lure",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354476012/s718/the-lure.jpg",
+      "releaseInfo": "2015",
+      "description": "Two mermaid sisters, who end up performing at a nightclub, face cruel and bloody choices when one of them falls in love with a beautiful young man.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-lure"
+        }
+      ]
+    },
+    {
+      "id": "tt0094889",
+      "type": "movie",
+      "name": "Cocktail",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/291669247/s718/cocktail-1988.jpg",
+      "releaseInfo": "1988",
+      "description": "After being discharged from the Army, Brian Flanagan moves back to Queens and takes a job in a bar run by Doug Coughlin, who teaches Brian the fine art of bar-tending. Brian quickly becomes a patron favorite with his flashy drink-mixing style, and Brian adopts his mentor's cynical philosophy on life and goes for the money.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/cocktail-1988"
+        }
+      ]
+    },
+    {
+      "id": "tt13651462",
+      "type": "movie",
+      "name": "Lurker",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/342162786/s718/lurker.jpg",
+      "releaseInfo": "2025",
+      "description": "When a twenty-something retail clerk encounters a rising pop star, he takes the opportunity to edge his way into the in-crowd. But as the line between friend and fan blurs beyond recognition, access and proximity become a matter of life and death.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/lurker"
+        }
+      ]
+    },
+    {
+      "id": "tt0386792",
+      "type": "movie",
+      "name": "Something the Lord Made",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/334681203/s718/something-the-lord-made.jpg",
+      "releaseInfo": "2004",
+      "description": "A dramatization of the relationship between heart surgery pioneers Alfred Blalock and Vivien Thomas.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/something-the-lord-made"
+        }
+      ]
+    },
+    {
+      "id": "tt6133466",
+      "type": "movie",
+      "name": "The First Purge",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/65742340/s718/the-first-purge.jpg",
+      "releaseInfo": "2018",
+      "description": "To push the crime rate below one percent for the rest of the year, the New Founding Fathers of America test a sociological theory that vents aggression for one night in one isolated community. But when the violence of oppressors meets the rage of the others, the contagion will explode from the trial-city borders and spread across the nation.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-first-purge"
+        }
+      ]
+    },
+    {
+      "id": "tt5164214",
+      "type": "movie",
+      "name": "Ocean's Eight",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/65357126/s718/oceans-8.jpg",
+      "releaseInfo": "2018",
+      "description": "Debbie Ocean, a criminal mastermind, gathers a crew of female thieves to pull off the heist of the century at New York's annual Met Gala.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/oceans-8"
+        }
+      ]
+    },
+    {
+      "id": "tt0062229",
+      "type": "movie",
+      "name": "Le samouraï",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/289053994/s718/le-samourai.jpg",
+      "releaseInfo": "1967",
+      "description": "After carrying out a flawlessly planned hit, Jef Costello, a contract killer with samurai instincts, finds himself caught between a persistent police investigator and a ruthless employer, and not even his armor of fedora and trench coat can protect him.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/le-samourai"
+        }
+      ]
+    },
+    {
+      "id": "tt0119167",
+      "type": "movie",
+      "name": "Funny Games",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/317207838/s718/funny-games-1997.jpg",
+      "releaseInfo": "1997",
+      "description": "Two psychotic young men take a mother, father, and son hostage in their vacation cabin and force them to play sadistic \"games\" with one another for their own amusement.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/funny-games-1997"
+        }
+      ]
+    },
+    {
+      "id": "tt5814060",
+      "type": "movie",
+      "name": "The Nun",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/72883254/s718/the-nun-2018.jpg",
+      "releaseInfo": "2018",
+      "description": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-nun-2018"
+        }
+      ]
+    },
+    {
+      "id": "tt0087538",
+      "type": "movie",
+      "name": "The Karate Kid",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/257231753/s718/the-karate-kid-1984.jpg",
+      "releaseInfo": "1984",
+      "description": "New Jersey teen Daniel LaRusso moves to Los Angeles with his mother, and soon strikes up a relationship with Ali. He quickly finds himself the target of bullying by a group of thugs, led by Ali's ex-boyfriend Johnny, who study karate at the Cobra Kai dojo under ruthless sensei John Kreese. Fortunately, Daniel befriends Mr. Miyagi, an unassuming repairman who just happens to be a martial arts master himself. Miyagi takes Daniel under his wing, training him in a more compassionate form of karate for self-defense and, later, preparing him to compete against the brutal Cobra Kai.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-karate-kid-1984"
+        }
+      ]
+    },
+    {
+      "id": "tt0072962",
+      "type": "movie",
+      "name": "F for Fake",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/241005523/s718/f-for-fake.jpg",
+      "releaseInfo": "1973",
+      "description": "Documents the lives of infamous fakers Elmyr de Hory and Clifford Irving. De Hory, who later committed suicide to avoid more prison time, made his name by selling forged works of art by painters like Picasso and Matisse. Irving was infamous for writing a fake autobiography of Howard Hughes. Welles moves between documentary and fiction as he examines the fundamental elements of fraud and the people who commit fraud at the expense of others.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/f-for-fake"
+        }
+      ]
+    },
+    {
+      "id": "tt1636826",
+      "type": "movie",
+      "name": "Project X",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/215289295/s718/project-x-2012.jpg",
+      "releaseInfo": "2012",
+      "description": "Three high school seniors throw a party to make a name for themselves. As the night progresses, things spiral out of control as word of the party spreads.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/project-x-2012"
+        }
+      ]
+    },
+    {
+      "id": "tt0040522",
+      "type": "movie",
+      "name": "Bicycle Thieves",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301899306/s718/bicycle-thieves.jpg",
+      "releaseInfo": "1948",
+      "description": "Unemployed Antonio is elated when he finally finds work hanging posters around war-torn Rome. However on his first day, his bicycle—essential to his work—gets stolen. His job is doomed unless he can find the thief. With the help of his son, Antonio combs the city, becoming desperate for justice.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/bicycle-thieves"
+        }
+      ]
+    },
+    {
+      "id": "tt1727824",
+      "type": "movie",
+      "name": "Bohemian Rhapsody",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/88921723/s718/bohemian-rhapsody.jpg",
+      "releaseInfo": "2018",
+      "description": "Singer Freddie Mercury, guitarist Brian May, drummer Roger Taylor and bass guitarist John Deacon take the music world by storm when they form the rock 'n' roll band Queen in 1970. Hit songs become instant classics. When Mercury's increasingly wild lifestyle starts to spiral out of control, Queen soon faces its greatest challenge yet – finding a way to keep the band together amid the success and excess.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/bohemian-rhapsody"
+        }
+      ]
+    },
+    {
+      "id": "tt5104604",
+      "type": "movie",
+      "name": "Isle of Dogs",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/51070303/s718/isle-of-dogs-2018.jpg",
+      "releaseInfo": "2018",
+      "description": "In the future, an outbreak of canine flu leads the mayor of a Japanese city to banish all dogs to an island used as a garbage dump. The outcasts must soon embark on an epic journey when a 12-year-old boy arrives on the island to find his beloved pet.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/isle-of-dogs-2018"
+        }
+      ]
+    },
+    {
+      "id": "tt36464353",
+      "type": "movie",
+      "name": "My Mom Jayne",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/332433004/s718/my-mom-jayne-a-film-by-mariska-hargitay.jpg",
+      "releaseInfo": "2025",
+      "description": "Through deeply personal interviews with her siblings and an examination of the photographs, letters, and belongings left behind, Mariska assembles a new portrait of her mother Jayne Mansfield, an extraordinary and complex woman.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/my-mom-jayne-a-film-by-mariska-hargitay"
+        }
+      ]
+    },
+    {
+      "id": "tt11015214",
+      "type": "movie",
+      "name": "Class Action Park",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/202185448/s718/class-action-park.jpg",
+      "releaseInfo": "2020",
+      "description": "A documentary that focuses on a dangerously legendary water park and its slew of injuries and crimes along with child safety concerns.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/class-action-park"
+        }
+      ]
+    },
+    {
+      "id": "tt0082783",
+      "type": "movie",
+      "name": "My Dinner with Andre",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/309959403/s718/my-dinner-with-andre.jpg",
+      "releaseInfo": "1981",
+      "description": "Wally, a struggling playwright and actor, reluctantly agrees to catch up with his old friend Andre, a theater director who disappeared several years prior in order to travel the world. Meeting at a posh Manhattan restaurant, the two share life stories, anecdotes and philosophical musings over the course of an evening meal.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/my-dinner-with-andre"
+        }
+      ]
+    },
+    {
+      "id": "tt1318514",
+      "type": "movie",
+      "name": "Rise of the Planet of the Apes",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/270557822/s718/rise-of-the-planet-of-the-apes.jpg",
+      "releaseInfo": "2011",
+      "description": "A highly intelligent chimpanzee named Caesar has been living a peaceful suburban life ever since he was born. But when he gets taken to a cruel primate facility, Caesar decides to revolt against those who have harmed him.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/rise-of-the-planet-of-the-apes"
+        }
+      ]
+    },
+    {
+      "id": "tt0081573",
+      "type": "movie",
+      "name": "Superman II",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305205273/s718/superman-ii.jpg",
+      "releaseInfo": "1980",
+      "description": "Three Kryptonian criminals led by General Zod team up with Lex Luthor to conquer Earth, forcing a depowered Superman to regain his strength and stop them.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/superman-ii"
+        }
+      ]
+    },
+    {
+      "id": "tt7713068",
+      "type": "movie",
+      "name": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/148192043/s718/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn.jpg",
+      "releaseInfo": "2020",
+      "description": "Harley Quinn joins forces with a singer, an assassin and a police detective to help a young girl who had a hit placed on her after she stole a rare diamond from a crime lord.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn"
+        }
+      ]
+    },
+    {
+      "id": "tt0388795",
+      "type": "movie",
+      "name": "Brokeback Mountain",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/286423279/s718/bbm.jpg",
+      "releaseInfo": "2005",
+      "description": "In 1960s Wyoming, two men develop a strong emotional and sexual relationship that endures as a lifelong connection complicating their lives as they get married and start families of their own.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/bbm"
+        }
+      ]
+    },
+    {
+      "id": "tt11389872",
+      "type": "movie",
+      "name": "Kingdom of the Planet of the Apes",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/314299423/s718/kingdom-of-the-planet-of-the-apes.jpg",
+      "releaseInfo": "2024",
+      "description": "Several generations following Caesar's reign, apes – now the dominant species – live harmoniously while humans have been reduced to living in the shadows. As a new tyrannical ape leader builds his empire, one young ape undertakes a harrowing journey that will cause him to question all he's known about the past and to make choices that will define a future for apes and humans alike.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/kingdom-of-the-planet-of-the-apes"
+        }
+      ]
+    },
+    {
+      "id": "tt41702551",
+      "type": "movie",
+      "name": "Bang My Box: The Robin Byrd Story",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/345769467/s718/bang-my-box-the-robin-byrd-story.jpg",
+      "releaseInfo": "2026",
+      "description": "Robin Byrd pioneered NYC public access with her cult sex-positive call-in show.  Now the larger-than-life 70-year-old champion of free speech, queer visibility, and safe sex reflects on her unique legacy and her hidden, decades-long marriage behind the scenes.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/bang-my-box-the-robin-byrd-story"
+        }
+      ]
+    },
+    {
+      "id": "tt5140878",
+      "type": "movie",
+      "name": "Annabelle: Creation",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/9906840/s718/annabelle-creation.jpg",
+      "releaseInfo": "2017",
+      "description": "Twelve years after the tragic death of their little girl, a doll-maker and his wife welcome a nun and several girls from a shuttered orphanage into their home, where they become the target of the doll-maker's possessed creation, Annabelle.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/annabelle-creation"
         }
       ]
     }

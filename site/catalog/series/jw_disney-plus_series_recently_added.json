@@ -1,7 +1,23 @@
 {
   "metas": [
     {
-      "id": "tt0111893",
+      "id": "tt9140560",
+      "type": "series",
+      "name": "WandaVision",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/206863394/s718/wandavision.jpg",
+      "releaseInfo": "2021",
+      "description": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/tv-show/wandavision"
+        }
+      ]
+    },
+    {
+      "id": "tt39150449",
       "type": "series",
       "name": "The Beatles Anthology",
       "posterShape": "poster",
@@ -17,18 +33,18 @@
       ]
     },
     {
-      "id": "tt8328608",
+      "id": "tt6337766",
       "type": "series",
-      "name": "Arranged",
+      "name": "Muppet Babies",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/302743592/s718/arranged.jpg",
-      "releaseInfo": "2016",
-      "description": "Viewers follow couples from different backgrounds that have one thing in common – the belief in arranged marriages. From a young Jewish modern Orthodox couple in New York City, to a southern couple from Texas, to a couple raised by traditional East Indian parents living in California – each have a unique journey to marriage.",
+      "poster": "https://images.justwatch.com/poster/46091384/s718/muppet-babies.jpg",
+      "releaseInfo": "2018",
+      "description": "The reimagined playroom antics and wacky adventures of the young Kermit the Frog, Piggy, Fozzie Bear, Gonzo, Animal, Summer Penguin, and Miss Nanny.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/tv-show/arranged"
+          "url": "https://justwatch.com/us/tv-show/muppet-babies"
         }
       ]
     }

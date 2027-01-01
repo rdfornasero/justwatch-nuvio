@@ -1,66 +1,1122 @@
 {
   "metas": [
     {
-      "id": "tt3908142",
+      "id": "tt2283362",
       "type": "movie",
-      "name": "The Love Witch",
+      "name": "Jumanji: Welcome to the Jungle",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/10096733/s718/the-love-witch.jpg",
+      "poster": "https://images.justwatch.com/poster/42956120/s718/jumanji-welcome-to-the-jungle.jpg",
+      "releaseInfo": "2017",
+      "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/jumanji-welcome-to-the-jungle"
+        }
+      ]
+    },
+    {
+      "id": "tt2194499",
+      "type": "movie",
+      "name": "About Time",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/9568757/s718/about-time.jpg",
+      "releaseInfo": "2013",
+      "description": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/about-time"
+        }
+      ]
+    },
+    {
+      "id": "tt1853728",
+      "type": "movie",
+      "name": "Django Unchained",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/179849102/s718/django-unchained.jpg",
+      "releaseInfo": "2012",
+      "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/django-unchained"
+        }
+      ]
+    },
+    {
+      "id": "tt3605418",
+      "type": "movie",
+      "name": "Knock Knock",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176279473/s718/knock-knock-2015.jpg",
+      "releaseInfo": "2015",
+      "description": "When a devoted husband and father is left home alone for the weekend, two stranded young women unexpectedly knock on his door for help. What starts out as a kind gesture results in a dangerous seduction and a deadly game of cat and mouse.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/knock-knock-2015"
+        }
+      ]
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/39511872/s718/eternal-sunshine-of-the-spotless-mind.jpg",
+      "releaseInfo": "2004",
+      "description": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/eternal-sunshine-of-the-spotless-mind"
+        }
+      ]
+    },
+    {
+      "id": "tt1262416",
+      "type": "movie",
+      "name": "Scream 4",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/141701881/s718/scream-4.jpg",
+      "releaseInfo": "2011",
+      "description": "Fifteen years after the original Woodsboro murders, Sidney Prescott returns home to promote her new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/scream-4"
+        }
+      ]
+    },
+    {
+      "id": "tt1232829",
+      "type": "movie",
+      "name": "21 Jump Street",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/129665685/s718/21-jump-street.jpg",
+      "releaseInfo": "2012",
+      "description": "When cops Schmidt and Jenko join the secret Jump Street unit, they use their youthful appearances to go undercover as high school students. They trade in their guns and badges for backpacks, and set out to shut down a dangerous drug ring. But, as time goes on, Schmidt and Jenko discover that high school is nothing like it was just a few years earlier -- and, what's more, they must again confront the teenage terror and anxiety they thought they had left behind.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/21-jump-street"
+        }
+      ]
+    },
+    {
+      "id": "tt1985949",
+      "type": "movie",
+      "name": "The Angry Birds Movie",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/814728/s718/the-angry-birds-movie.jpg",
       "releaseInfo": "2016",
-      "description": "A modern-day witch uses spells and magic to get men to fall in love with her, with deadly consequences.",
+      "description": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-love-witch"
+          "url": "https://justwatch.com/us/movie/the-angry-birds-movie"
         }
       ]
     },
     {
-      "id": "tt11127680",
+      "id": "tt0107048",
       "type": "movie",
-      "name": "Boiling Point",
+      "name": "Groundhog Day",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/256245946/s718/boiling-point-2021.jpg",
-      "releaseInfo": "2021",
-      "description": "A chef must deal with pressures in and out of the kitchen of a high end restaurant in the Christmas rush.",
+      "poster": "https://images.justwatch.com/poster/93229861/s718/groundhog-day.jpg",
+      "releaseInfo": "1993",
+      "description": "A cynical TV weatherman, along with his idealistic producer and his sardonic cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/boiling-point-2021"
+          "url": "https://justwatch.com/us/movie/groundhog-day"
         }
       ]
     },
     {
-      "id": "tt32903867",
+      "id": "tt2397535",
       "type": "movie",
-      "name": "Traumatika",
+      "name": "Predestination",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/336827741/s718/traumatika.jpg",
+      "poster": "https://images.justwatch.com/poster/270062751/s718/predestination.jpg",
+      "releaseInfo": "2014",
+      "description": "Predestination chronicles the life of a Temporal Agent sent on an intricate series of time-travel journeys designed to prevent future killers from committing their crimes. Now, on his final assignment, the Agent must stop the one criminal that has eluded him throughout time and prevent a devastating attack in which thousands of lives will be lost.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/predestination"
+        }
+      ]
+    },
+    {
+      "id": "tt0450385",
+      "type": "movie",
+      "name": "1408",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/244040016/s718/1408.jpg",
+      "releaseInfo": "2007",
+      "description": "A man specializing in debunking paranormal occurrences checks into the fabled room 1408 at the Dolphin Hotel. Soon after settling in, he confronts genuine terror.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/1408"
+        }
+      ]
+    },
+    {
+      "id": "tt0092991",
+      "type": "movie",
+      "name": "Evil Dead II",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/201519677/s718/evil-dead-ii.jpg",
+      "releaseInfo": "1987",
+      "description": "Ash Williams and his girlfriend Linda find a log cabin in the woods with a voice recording from an archeologist who had recorded himself reciting ancient chants from \"The Book of the Dead.\" As they play the recording an evil power is unleashed taking over Linda's body.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/evil-dead-ii"
+        }
+      ]
+    },
+    {
+      "id": "tt0122690",
+      "type": "movie",
+      "name": "Ronin",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/100302082/s718/ronin.jpg",
+      "releaseInfo": "1998",
+      "description": "A briefcase with undisclosed contents – sought by Irish terrorists and the Russian mob – makes its way into criminals' hands. An Irish liaison assembles a squad of mercenaries, or 'ronin', and gives them the thorny task of recovering the case.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/ronin"
+        }
+      ]
+    },
+    {
+      "id": "tt1259521",
+      "type": "movie",
+      "name": "The Cabin in the Woods",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/15596200/s718/the-cabin-in-the-woods.jpg",
+      "releaseInfo": "2012",
+      "description": "Five teens visit a remote cabin and explore its cellar, finding strange items. When Dana reads from a book there, she unleashes zombie killers. But the situation is more complex than it appears.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-cabin-in-the-woods"
+        }
+      ]
+    },
+    {
+      "id": "tt5294550",
+      "type": "movie",
+      "name": "All the Money in the World",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/53301023/s718/all-the-money-in-the-world.jpg",
+      "releaseInfo": "2017",
+      "description": "The story of the kidnapping of 16-year-old John Paul Getty III and the desperate attempt by his devoted mother to convince his billionaire grandfather Jean Paul Getty to pay the ransom.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/all-the-money-in-the-world"
+        }
+      ]
+    },
+    {
+      "id": "tt0093870",
+      "type": "movie",
+      "name": "RoboCop",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/19366911/s718/robocop-1.jpg",
+      "releaseInfo": "1987",
+      "description": "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force. To test their crime-eradicating cyborgs, the company leads street cop Alex Murphy into an armed confrontation with crime lord Boddicker so they can use his body to support their untested RoboCop prototype. But when RoboCop learns of the company's nefarious plans, he turns on his masters.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/robocop-1"
+        }
+      ]
+    },
+    {
+      "id": "tt0090180",
+      "type": "movie",
+      "name": "To Live and Die in L.A.",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/72190617/s718/to-live-and-die-in-l-a.jpg",
+      "releaseInfo": "1985",
+      "description": "When his longtime partner on the force is killed, reckless U.S. Secret Service agent Richard Chance vows revenge, setting out to nab dangerous counterfeit artist Eric Masters.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/to-live-and-die-in-l-a"
+        }
+      ]
+    },
+    {
+      "id": "tt0119177",
+      "type": "movie",
+      "name": "Gattaca",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/215752651/s718/gattaca.jpg",
+      "releaseInfo": "1997",
+      "description": "Vincent is an all-too-human man who dares to defy a system obsessed with genetic perfection. He is an \"In-Valid\" who assumes the identity of a member of the genetic elite to pursue his goal of traveling into space with the Gattaca Aerospace Corporation.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/gattaca"
+        }
+      ]
+    },
+    {
+      "id": "tt0107616",
+      "type": "movie",
+      "name": "Much Ado About Nothing",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/305346731/s718/much-ado-about-nothing.jpg",
+      "releaseInfo": "1993",
+      "description": "In this Shakespearean farce, Hero and her groom-to-be, Claudio, team up with Claudio's commanding officer, Don Pedro, the week before their wedding to hatch a matchmaking scheme. Their targets are sharp-witted duo Benedick and Beatrice -- a tough task indeed, considering their corresponding distaste for love and each other. Meanwhile, meddling Don John plots to ruin the wedding.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/much-ado-about-nothing"
+        }
+      ]
+    },
+    {
+      "id": "tt0187393",
+      "type": "movie",
+      "name": "The Patriot",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176219259/s718/the-patriot.jpg",
+      "releaseInfo": "2000",
+      "description": "After proving himself on the field of battle in the French and Indian War, Benjamin Martin wants nothing more to do with such things, preferring the simple life of a farmer. But when his son Gabriel enlists in the army to defend their new nation, America, against the British, Benjamin reluctantly returns to his old life to protect his son.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-patriot"
+        }
+      ]
+    },
+    {
+      "id": "tt6535880",
+      "type": "movie",
+      "name": "Haunt",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/320920976/s718/haunt-2019.jpg",
+      "releaseInfo": "2019",
+      "description": "On Halloween, a group of friends encounter an \"extreme\" haunted house that promises to feed on their darkest fears. The night turns deadly as they come to the horrifying realization that some nightmares are real.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/haunt-2019"
+        }
+      ]
+    },
+    {
+      "id": "tt0067093",
+      "type": "movie",
+      "name": "Fiddler on the Roof",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/180203503/s718/fiddler-on-the-roof.jpg",
+      "releaseInfo": "1971",
+      "description": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/fiddler-on-the-roof"
+        }
+      ]
+    },
+    {
+      "id": "tt5688932",
+      "type": "movie",
+      "name": "Sorry to Bother You",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/49084457/s718/sorry-to-bother-you.jpg",
+      "releaseInfo": "2018",
+      "description": "In an alternate present-day version of Oakland, black telemarketer Cassius Green discovers a magical key to professional success – which propels him into a macabre universe.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/sorry-to-bother-you"
+        }
+      ]
+    },
+    {
+      "id": "tt5168832",
+      "type": "movie",
+      "name": "After Porn Ends 2",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/8797689/s718/after-porn-ends-2.jpg",
+      "releaseInfo": "2017",
+      "description": "After Porn Ends 2 picks up where its predecessor left off and not only turns back the clock to meet the oldest living stars in adult film's history, but goes in depth with some of Its most current retirees and juxtaposes their experiences in a life after porn. Delving deeper into society's ongoing stigmas of race, misogyny, and the reality of decreasing opportunities for these former VHS box cover stars. For some, their careers in adult entertainment is accepted proudly and without regret. In fact, it seems to have proven to be the pathway to their current happiness and inner peace. For others, however, a career in porn has proven to be a conduit to certain despair as they struggle to find a way to bury their past and emerge with a new career or calling.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/after-porn-ends-2"
+        }
+      ]
+    },
+    {
+      "id": "tt0112896",
+      "type": "movie",
+      "name": "Dracula: Dead and Loving It",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/163827637/s718/dracula-dead-and-loving-it.jpg",
+      "releaseInfo": "1995",
+      "description": "When a lawyer shows up at the vampire's doorstep, he falls prey to his charms and joins him in his search for fresh blood. Enter Professor Van Helsing, who may be the only one able to vanquish the Count.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/dracula-dead-and-loving-it"
+        }
+      ]
+    },
+    {
+      "id": "tt10288566",
+      "type": "movie",
+      "name": "Another Round",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/239936805/s718/another-round.jpg",
+      "releaseInfo": "2020",
+      "description": "Four stagnant high school teachers decide to test out a theory that maintaining a constant level of intoxication will improve their overall lives.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/another-round"
+        }
+      ]
+    },
+    {
+      "id": "tt3359350",
+      "type": "movie",
+      "name": "Road House",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/326227174/s718/road-house-2024.jpg",
+      "releaseInfo": "2024",
+      "description": "Ex-UFC fighter Dalton takes a job as a bouncer at a Florida Keys roadhouse, only to discover that this paradise is not all it seems.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/road-house-2024"
+        }
+      ]
+    },
+    {
+      "id": "tt0311648",
+      "type": "movie",
+      "name": "Pieces of April",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/176118291/s718/pieces-of-april.jpg",
+      "releaseInfo": "2003",
+      "description": "Quirky and rebellious April Burns lives with her boyfriend in a low-rent New York City apartment miles away from her emotionally distant family. But when she discovers that her mother has a fatal form of breast cancer, she invites the clan to her place for Thanksgiving. While her father struggles to drive her family into the city, April -- an inexperienced cook -- runs into kitchen trouble and must ask a neighbor for help.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/pieces-of-april"
+        }
+      ]
+    },
+    {
+      "id": "tt33318732",
+      "type": "movie",
+      "name": "Jailer 2",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/344289025/s718/jailer-2.jpg",
+      "releaseInfo": "2026",
+      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/jailer-2"
+        }
+      ]
+    },
+    {
+      "id": "tt0460740",
+      "type": "movie",
+      "name": "Cashback",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/314095071/s718/cashback.jpg",
+      "releaseInfo": "2007",
+      "description": "After a painful breakup, Ben develops insomnia. To kill time, he starts working the late night shift at the local supermarket, where his artistic imagination runs wild.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/cashback"
+        }
+      ]
+    },
+    {
+      "id": "tt36870725",
+      "type": "movie",
+      "name": "Terrestrial",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/355507367/s718/terrestrial.jpg",
+      "releaseInfo": "2026",
+      "description": "A reunion weekend spirals out of control for four college friends when the host - a science fiction writer on the verge of newfound success - fights to maintain his sense of reality in the face of sudden, uncanny dangers.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/terrestrial"
+        }
+      ]
+    },
+    {
+      "id": "tt0181852",
+      "type": "movie",
+      "name": "Terminator 3: Rise of the Machines",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/44327972/s718/terminator-3-rise-of-the-machines.jpg",
+      "releaseInfo": "2003",
+      "description": "It's been 10 years since John Connor saved Earth from Judgment Day, and he's now living under the radar, steering clear of using anything Skynet can trace. That is, until he encounters T-X, a robotic assassin ordered to finish what T-1000 started. Good thing Connor's former nemesis, the Terminator, is back to aid the now-adult Connor … just like he promised.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/terminator-3-rise-of-the-machines"
+        }
+      ]
+    },
+    {
+      "id": "tt6662736",
+      "type": "movie",
+      "name": "What They Had",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/73657849/s718/what-they-had.jpg",
+      "releaseInfo": "2018",
+      "description": "A woman must fly back to her hometown when her Alzheimer's-stricken mother wanders into a blizzard. The return home forces her to confront her past.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/what-they-had"
+        }
+      ]
+    },
+    {
+      "id": "tt2105044",
+      "type": "movie",
+      "name": "V/H/S",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/357197449/s718/vhs.jpg",
+      "releaseInfo": "2012",
+      "description": "When a group of misfits is hired by an unknown third party to burglarize a desolate house and acquire one rare VHS tape, they discover more found footage than they had bargained for.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/vhs"
+        }
+      ]
+    },
+    {
+      "id": "tt8119752",
+      "type": "movie",
+      "name": "Gonjiam: Haunted Asylum",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/81573490/s718/gonjiam-haunted-asylum.jpg",
+      "releaseInfo": "2018",
+      "description": "The crew of a horror web series travels to an abandoned asylum for a live broadcast, but they encounter much more than expected as they move deeper inside the nightmarish old building.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/gonjiam-haunted-asylum"
+        }
+      ]
+    },
+    {
+      "id": "tt33363428",
+      "type": "movie",
+      "name": "DRAGN",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/346585352/s718/dragn.jpg",
+      "releaseInfo": "2026",
+      "description": "During a team-building retreat in a remote forest, a group of colleagues unwittingly becomes the prey of a rogue AI-driven drone.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/dragn"
+        }
+      ]
+    },
+    {
+      "id": "tt36073210",
+      "type": "movie",
+      "name": "Enfrentados: Marfil",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354109600/s718/drawn-together-2026.jpg",
+      "releaseInfo": "2026",
+      "description": "After her mysterious kidnapping in NYC, Spanish tycoon's daughter Marfil Cortés gets bodyguard Sebastián Moore. Despite clashing personalities, attraction grows as they face escalating threats in Spain, where appearances deceive.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/drawn-together-2026"
+        }
+      ]
+    },
+    {
+      "id": "tt5665256",
+      "type": "movie",
+      "name": "Infinity Baby",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/317906098/s718/infinity-baby.jpg",
+      "releaseInfo": "2017",
+      "description": "Owing to a genetic mix-up involving stem cell research, the recently founded company Infinity Baby is able to offer a service for aspiring parents who never want to leave the baby bubble — infants that do not age.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/infinity-baby"
+        }
+      ]
+    },
+    {
+      "id": "tt1139797",
+      "type": "movie",
+      "name": "Let the Right One In",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/309794892/s718/let-the-right-one-in.jpg",
+      "releaseInfo": "2008",
+      "description": "When Oskar, a sensitive, bullied 12-year-old boy, meets his new neighbor, the mysterious and moody Eli, they strike up a friendship. Initially reserved with each other, Oskar and Eli slowly form a close bond, but it soon becomes apparent that she is no ordinary young girl.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/let-the-right-one-in"
+        }
+      ]
+    },
+    {
+      "id": "tt10168670",
+      "type": "movie",
+      "name": "Bones and All",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/353469159/s718/bones-and-all.jpg",
+      "releaseInfo": "2022",
+      "description": "Abandoned by her father, a young woman embarks on a thousand-mile odyssey through the backroads of America where she meets a disenfranchised drifter. But despite their best efforts, all roads lead back to their terrifying pasts and to a final stand that will determine whether their love can survive their otherness.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/bones-and-all"
+        }
+      ]
+    },
+    {
+      "id": "tt32768323",
+      "type": "movie",
+      "name": "The Assessment",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/327571546/s718/the-assessment.jpg",
       "releaseInfo": "2025",
-      "description": "Mikey's night terrors become reality when his mother begins showing signs of demonic possession. What he's about to experience will haunt him for the rest of his life and claim countless lives across generations.",
+      "description": "In the near future where parenthood is strictly controlled, a couple's seven-day assessment for the right to have a child unravels into a psychological nightmare.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/traumatika"
+          "url": "https://justwatch.com/us/movie/the-assessment"
         }
       ]
     },
     {
-      "id": "tt0085794",
+      "id": "tt0185371",
       "type": "movie",
-      "name": "The King of Comedy",
+      "name": "House on Haunted Hill",
       "posterShape": "poster",
-      "poster": "https://images.justwatch.com/poster/134233976/s718/the-king-of-comedy.jpg",
-      "releaseInfo": "1982",
-      "description": "Aspiring comic Rupert Pupkin attempts to achieve success in show business by stalking his idol, a late night talk-show host who craves his own privacy.",
+      "poster": "https://images.justwatch.com/poster/191624112/s718/house-on-haunted-hill.jpg",
+      "releaseInfo": "1999",
+      "description": "An amusement park mogul offers a random group of diverse people $1 million to spend the night in a decrepit former mental institution.",
       "links": [
         {
           "name": "JustWatch",
           "category": "other",
-          "url": "https://justwatch.com/us/movie/the-king-of-comedy"
+          "url": "https://justwatch.com/us/movie/house-on-haunted-hill"
+        }
+      ]
+    },
+    {
+      "id": "tt0108002",
+      "type": "movie",
+      "name": "Rudy",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/63882099/s718/rudy.jpg",
+      "releaseInfo": "1993",
+      "description": "Rudy grew up in a steel mill town where most people ended up working, but wanted to play football at Notre Dame instead. There were only a couple of problems. His grades were a little low, his athletic skills were poor, and he was only half the size of the other players. But he had the drive and the spirit of 5 people and has set his sights upon joining the team.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/rudy"
+        }
+      ]
+    },
+    {
+      "id": "tt8647310",
+      "type": "movie",
+      "name": "Buffaloed",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/169032167/s718/buffaloed.jpg",
+      "releaseInfo": "2020",
+      "description": "Set in the underworld of debt-collecting, homegrown hustler Peg Dahl will do anything to escape Buffalo, NY.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/buffaloed"
+        }
+      ]
+    },
+    {
+      "id": "tt11271800",
+      "type": "movie",
+      "name": "Mayday",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/252387635/s718/mayday-2021-0.jpg",
+      "releaseInfo": "2021",
+      "description": "Ana is transported to a dreamlike and dangerous land where she joins an army of girls engaged in a never-ending war. Even though she finds strength in this exhilarating world, she realizes that she's not the killer they want her to be, and time is running out for her to get home.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/mayday-2021-0"
+        }
+      ]
+    },
+    {
+      "id": "tt2404435",
+      "type": "movie",
+      "name": "The Magnificent Seven",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/972579/s718/the-magnificent-seven-2016.jpg",
+      "releaseInfo": "2016",
+      "description": "Looking to mine for gold, greedy industrialist Bartholomew Bogue seizes control of the Old West town of Rose Creek. With their lives in jeopardy, Emma Cullen and other desperate residents turn to bounty hunter Sam Chisolm for help. Chisolm recruits an eclectic group of gunslingers to take on Bogue and his ruthless henchmen. With a deadly showdown on the horizon, the seven mercenaries soon find themselves fighting for more than just money once the bullets start to fly.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-magnificent-seven-2016"
+        }
+      ]
+    },
+    {
+      "id": "tt0111464",
+      "type": "movie",
+      "name": "Terrified",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/61776234/s718/terrified-1995.jpg",
+      "releaseInfo": "1995",
+      "description": "Traumatized after witnessing her jealous husband kill her adulterous lover and then himself, an unbalanced, nymphomaniac young woman finds herself stalked by an unknown assailant, but she cannot make anyone believe her desperate situation.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/terrified-1995"
+        }
+      ]
+    },
+    {
+      "id": "tt10403420",
+      "type": "movie",
+      "name": "Terrifier 2",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/302428848/s718/terrifier-2-2022.jpg",
+      "releaseInfo": "2022",
+      "description": "Resurrected by a sinister entity, Art the Clown returns to Miles County to terrorize a teenage girl and her younger brother on Halloween night.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/terrifier-2-2022"
+        }
+      ]
+    },
+    {
+      "id": "tt0050825",
+      "type": "movie",
+      "name": "Paths of Glory",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/301794033/s718/paths-of-glory.jpg",
+      "releaseInfo": "1957",
+      "description": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/paths-of-glory"
+        }
+      ]
+    },
+    {
+      "id": "tt0047834",
+      "type": "movie",
+      "name": "Animal Farm",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/19059098/s718/animal-farm.jpg",
+      "releaseInfo": "1954",
+      "description": "Animals on a farm lead a revolution against the farmers to put their destiny in their own hands. However this revolution eats their own children and they cannot avoid corruption.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/animal-farm"
+        }
+      ]
+    },
+    {
+      "id": "tt26452616",
+      "type": "movie",
+      "name": "Giant",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/340817716/s718/giant-2025.jpg",
+      "releaseInfo": "2026",
+      "description": "Follows Prince Naseem Hamed from his humble beginnings on the tough working-class streets of Sheffield and his discovery by Ingle, himself a steel industry worker turned boxing trainer. Their unlikely partnership, Naz’s unorthodox style, cocky persona, and sheer dominance in the ring propelled them to the top of boxing’s elite and unprecedented levels of global superstardom, all in the face of the rampant Islamophobia and racism of ’80s and 90’s Britain.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/giant-2025"
+        }
+      ]
+    },
+    {
+      "id": "tt0091217",
+      "type": "movie",
+      "name": "Hoosiers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/137349584/s718/hoosiers.jpg",
+      "releaseInfo": "1986",
+      "description": "Failed college coach Norman Dale gets a chance at redemption when he is hired to coach a high school basketball team in a tiny Indiana town. After a teacher persuades star player Jimmy Chitwood to quit and focus on his long-neglected studies, Dale struggles to develop a winning team in the face of community criticism for his temper and his unconventional choice of assistant coach: Shooter, a notorious alcoholic.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/hoosiers"
+        }
+      ]
+    },
+    {
+      "id": "tt0077745",
+      "type": "movie",
+      "name": "Invasion of the Body Snatchers",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/54426725/s718/invasion-of-the-body-snatchers.jpg",
+      "releaseInfo": "1978",
+      "description": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/invasion-of-the-body-snatchers"
+        }
+      ]
+    },
+    {
+      "id": "tt0093624",
+      "type": "movie",
+      "name": "Night of the Demons",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338490752/s718/night-of-the-demons.jpg",
+      "releaseInfo": "1988",
+      "description": "When partygoers at a deserted funeral home decide to have a séance on Halloween night, they awaken something evil with a thirst for blood.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/night-of-the-demons"
+        }
+      ]
+    },
+    {
+      "id": "tt0077651",
+      "type": "movie",
+      "name": "Halloween",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/253432919/s718/halloween.jpg",
+      "releaseInfo": "1978",
+      "description": "Fifteen years after murdering his sister on Halloween Night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois to kill again.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/halloween"
+        }
+      ]
+    },
+    {
+      "id": "tt0805564",
+      "type": "movie",
+      "name": "Lars and the Real Girl",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/36011253/s718/lars-and-the-real-girl.jpg",
+      "releaseInfo": "2007",
+      "description": "Extremely shy Lars finds it impossible to make friends or socialize. His brother and sister-in-law worry about him, so when he announces that he has a girlfriend he met on the Internet, they are overjoyed. But Lars' new lady is a life-size plastic woman. On the advice of a doctor, his family and the rest of the community go along with his delusion.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/lars-and-the-real-girl"
+        }
+      ]
+    },
+    {
+      "id": "tt0348333",
+      "type": "movie",
+      "name": "Waiting...",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/178985826/s718/waiting-2005.jpg",
+      "releaseInfo": "2005",
+      "description": "Young employees at Shenaniganz restaurant collectively stave off boredom and adulthood with their antics.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/waiting-2005"
+        }
+      ]
+    },
+    {
+      "id": "tt33088452",
+      "type": "movie",
+      "name": "Regretting You",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/334037963/s718/regretting-you.jpg",
+      "releaseInfo": "2025",
+      "description": "Morgan Grant and her daughter Clara explore what's left behind after a devastating accident reveals a shocking betrayal and forces them to confront family secrets, redefine love, and rediscover each other.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/regretting-you"
+        }
+      ]
+    },
+    {
+      "id": "tt11649338",
+      "type": "movie",
+      "name": "Black Friday",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/256350919/s718/black-friday-2021.jpg",
+      "releaseInfo": "2021",
+      "description": "A group of toy store employees must protect each other from a horde of parasite infected shoppers.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/black-friday-2021"
+        }
+      ]
+    },
+    {
+      "id": "tt28224861",
+      "type": "movie",
+      "name": "Knightfall",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354470361/s718/knightfall.jpg",
+      "releaseInfo": "2026",
+      "description": "Charles Knight, an infamous former spy catcher, must work with his estranged daughter to avert a homeland security bloodbath and survive a terrifying home invasion.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/knightfall"
+        }
+      ]
+    },
+    {
+      "id": "tt0114563",
+      "type": "movie",
+      "name": "Street Fighter II: The Animated Movie",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/248123063/s718/street-fighter-ii-the-animated-movie.jpg",
+      "releaseInfo": "1994",
+      "description": "Bison, the ruthless leader of the international terrorist organization Shadowlaw, has been desperately searching for the greatest fighter on the planet for years. He finds it in Ryu, a young wanderer who never stays in one place long enough for Bison to find him. He does, however, get a fix on Ken Masters, an American martial arts champion who studied with Ryu as a child under the same master. Meanwhile, Major Guile of the United States Army is forced to team up with Chun Li from China in hopes of apprehending Bison and putting a stop his international ring of crime.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/street-fighter-ii-the-animated-movie"
+        }
+      ]
+    },
+    {
+      "id": "tt17024450",
+      "type": "movie",
+      "name": "The Equalizer 3",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/306061192/s718/the-equalizer-3.jpg",
+      "releaseInfo": "2023",
+      "description": "Robert McCall finds himself at home in Southern Italy but he discovers his friends are under the control of local crime bosses. As events turn deadly, McCall knows what he has to do: become his friends' protector by taking on the mafia.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-equalizer-3"
+        }
+      ]
+    },
+    {
+      "id": "tt0091605",
+      "type": "movie",
+      "name": "The Name of the Rose",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/179851803/s718/the-name-of-the-rose.jpg",
+      "releaseInfo": "1986",
+      "description": "An intellectually nonconformist friar investigates a series of mysterious deaths in an isolated abbey.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-name-of-the-rose"
+        }
+      ]
+    },
+    {
+      "id": "tt36958376",
+      "type": "movie",
+      "name": "Your Fault: London",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/345976798/s718/your-fault-london.jpg",
+      "releaseInfo": "2026",
+      "description": "Nick and Noah are both embarking on life-changing adventures that are threatening to pull them apart—Nick in business with his father and Noah starting a fresh chapter at Oxford University. Now living separate lives, and meeting new people, they find themselves entangled in temptations, rivalries, and betrayals and their bond is tested like never before. As secrets unravel and temptation rises, they must fight to hold onto each other—or risk losing everything.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/your-fault-london"
+        }
+      ]
+    },
+    {
+      "id": "tt37593831",
+      "type": "movie",
+      "name": "Dark Hollow",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/354273076/s718/dark-hollow.jpg",
+      "releaseInfo": "2026",
+      "description": "When a nightmarish monster emerges from the depths of an Appalachian coal mine, a young mother must hunt down the creature to protect her home and save her family.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/dark-hollow"
+        }
+      ]
+    },
+    {
+      "id": "tt30505578",
+      "type": "movie",
+      "name": "Feed",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/359590844/s718/feed-2026-1.jpg",
+      "releaseInfo": "2026",
+      "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/feed-2026-1"
+        }
+      ]
+    },
+    {
+      "id": "tt0087909",
+      "type": "movie",
+      "name": "Phenomena",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/125823552/s718/phenomena.jpg",
+      "releaseInfo": "1985",
+      "description": "A young girl, with an amazing ability to communicate with insects, is transferred to an exclusive Swiss boarding school, where her unusual capability might help solve a string of murders.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/phenomena"
+        }
+      ]
+    },
+    {
+      "id": "tt31281659",
+      "type": "movie",
+      "name": "Merv",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/338574691/s718/merv.jpg",
+      "releaseInfo": "2025",
+      "description": "When their beloved dog Merv loses his spark after their split, Anna and Russ are forced into the world's most awkward co-parenting arrangement. Hoping to shake Merv out of his funk, Russ takes him to Florida for a much-needed getaway-only for Anna to show up unexpectedly. As Merv slowly gets his groove back, turns out fixing their dog's broken heart may lead to a few sparks of their own.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/merv"
+        }
+      ]
+    },
+    {
+      "id": "tt38133398",
+      "type": "movie",
+      "name": "The Kink",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/359816391/s718/the-kink-2025.jpg",
+      "releaseInfo": "2025",
+      "description": "Secrets, lies, sex games and the making of a serial killer are unearthed when a jealous mother hires a hapless conman to murder her daughter-in-law.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/the-kink-2025"
+        }
+      ]
+    },
+    {
+      "id": "tt5886440",
+      "type": "movie",
+      "name": "Marrowbone",
+      "posterShape": "poster",
+      "poster": "https://images.justwatch.com/poster/79413112/s718/marrowbone.jpg",
+      "releaseInfo": "2017",
+      "description": "A young man and his three younger siblings are plagued by a sinister presence in the sprawling manor in which they live.",
+      "links": [
+        {
+          "name": "JustWatch",
+          "category": "other",
+          "url": "https://justwatch.com/us/movie/marrowbone"
         }
       ]
     }
